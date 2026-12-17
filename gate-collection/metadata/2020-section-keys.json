@@ -1,0 +1,1519 @@
+[
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "GA",
+    "printed_number": "1",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "D",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "D"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "GA",
+    "printed_number": "2",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "A",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "A"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "GA",
+    "printed_number": "3",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "A",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "A"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "GA",
+    "printed_number": "4",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "D",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "D"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "GA",
+    "printed_number": "5",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "B",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "B"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "GA",
+    "printed_number": "6",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "D",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "D"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "GA",
+    "printed_number": "7",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "C",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "C"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "GA",
+    "printed_number": "8",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "A",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "A"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "GA",
+    "printed_number": "9",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "B",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "B"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "GA",
+    "printed_number": "10",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "C",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "C"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "1",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "A",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "A"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "2",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "A",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "A"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "3",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "C",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "C"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "4",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "C",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "C"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "5",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "B",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "B"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "6",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "C",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "C"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "7",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "MTA",
+    "answer": {
+      "kind": "marks_to_all"
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "8",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "D",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "D"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "9",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "D",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "D"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "10",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "C",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "C"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "11",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "C",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "C"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "12",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "C",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "C"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "13",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "A",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "A"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "14",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "A",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "A"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "15",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "D",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "D"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "16",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 1,
+    "official_key_raw": "C",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "C"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "17",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 1,
+    "official_key_raw": "0.125 to 0.125",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "0.125",
+          "0.125"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "18",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 1,
+    "official_key_raw": "7 to 7",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "7",
+          "7"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "19",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 1,
+    "official_key_raw": "5 to 5",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "5",
+          "5"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "20",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 1,
+    "official_key_raw": "1034 to 1034",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "1034",
+          "1034"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "21",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 1,
+    "official_key_raw": "13.3 to 13.3 OR 13.5 to 13.5",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "13.3",
+          "13.3"
+        ],
+        [
+          "13.5",
+          "13.5"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "22",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 1,
+    "official_key_raw": "19 to 19",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "19",
+          "19"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "23",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 1,
+    "official_key_raw": "13 to 13",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "13",
+          "13"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "24",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 1,
+    "official_key_raw": "7 to 7",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "7",
+          "7"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "25",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 1,
+    "official_key_raw": "6 to 6",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "6",
+          "6"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "26",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "A",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "A"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "27",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "C",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "C"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "28",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "B",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "B"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "29",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "B",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "B"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "30",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "B",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "B"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "31",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "D",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "D"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "32",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "A",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "A"
+        ]
+      ]
+    },
+    "key_page": 17,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "33",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "B",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "B"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "34",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "A",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "A"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "35",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "B",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "B"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "36",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "A",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "A"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "37",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "A",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "A"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "38",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "B",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "B"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "39",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "C",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "C"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "40",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "A",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "A"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "41",
+    "subpart": null,
+    "type": "MCQ",
+    "marks": 2,
+    "official_key_raw": "B",
+    "answer": {
+      "kind": "accepted_choices",
+      "alternatives": [
+        [
+          "B"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "42",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 2,
+    "official_key_raw": "12 to 12",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "12",
+          "12"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "43",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 2,
+    "official_key_raw": "2.15 to 2.18",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "2.15",
+          "2.18"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "44",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 2,
+    "official_key_raw": "14 to 14",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "14",
+          "14"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "45",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 2,
+    "official_key_raw": "0.5 to 0.5",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "0.5",
+          "0.5"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "46",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 2,
+    "official_key_raw": "55 to 55",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "55",
+          "55"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "47",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 2,
+    "official_key_raw": "511 to 511",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "511",
+          "511"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "48",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 2,
+    "official_key_raw": "81 to 81",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "81",
+          "81"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "49",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 2,
+    "official_key_raw": "99 to 99",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "99",
+          "99"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "50",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 2,
+    "official_key_raw": "5.25 to 5.25",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "5.25",
+          "5.25"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "51",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 2,
+    "official_key_raw": "6 to 6",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "6",
+          "6"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "52",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 2,
+    "official_key_raw": "7 to 7",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "7",
+          "7"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "53",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 2,
+    "official_key_raw": "154.5 to 155.5",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "154.5",
+          "155.5"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "54",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 2,
+    "official_key_raw": "4 to 4",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "4",
+          "4"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  },
+  {
+    "year": 2020,
+    "paper": "CS",
+    "session": 6,
+    "section": "CS",
+    "printed_number": "55",
+    "subpart": null,
+    "type": "NAT",
+    "marks": 2,
+    "official_key_raw": "44 to 44",
+    "answer": {
+      "kind": "accepted_ranges",
+      "ranges": [
+        [
+          "44",
+          "44"
+        ]
+      ]
+    },
+    "key_page": 18,
+    "source": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+    "sha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+    "status": "transcribed; independent review pending"
+  }
+]

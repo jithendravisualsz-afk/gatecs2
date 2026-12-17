@@ -1,0 +1,521 @@
+year,paper,official_number,page,candidate,issues,source
+2026,CS1,1,1,GATE-2026-CS-Set1-Q56,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,2,2,GATE-2026-CS-Set1-Q57,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,3,3,GATE-2026-CS-Set1-Q58,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,4,4,GATE-2026-CS-Set1-Q59,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,5,4,GATE-2026-CS-Set1-Q60,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,6,5,GATE-2026-CS-Set1-Q61,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,7,6,GATE-2026-CS-Set1-Q62,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,8,7,GATE-2026-CS-Set1-Q63,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,9,8,GATE-2026-CS-Set1-Q64,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,10,9,GATE-2026-CS-Set1-Q65,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,11,10,GATE-2026-CS-Set1-Q1,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,12,10,GATE-2026-CS-Set1-Q2,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,13,11,GATE-2026-CS-Set1-Q3,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,14,11,GATE-2026-CS-Set1-Q4,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,15,12,GATE-2026-CS-Set1-Q5,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,16,13,GATE-2026-CS-Set1-Q6,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,17,14,GATE-2026-CS-Set1-Q7,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,18,15,GATE-2026-CS-Set1-Q8,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,19,15,GATE-2026-CS-Set1-Q9,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,20,16,GATE-2026-CS-Set1-Q10,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,21,16,GATE-2026-CS-Set1-Q11,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,22,17,GATE-2026-CS-Set1-Q12,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,23,18,GATE-2026-CS-Set1-Q13,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,24,19,GATE-2026-CS-Set1-Q14,original_number_differs | type_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,25,20,GATE-2026-CS-Set1-Q15,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,26,20,GATE-2026-CS-Set1-Q16,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,27,21,GATE-2026-CS-Set1-Q17,original_number_differs | type_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,28,21,GATE-2026-CS-Set1-Q21,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,29,22,GATE-2026-CS-Set1-Q19,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,30,22,GATE-2026-CS-Set1-Q20,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,31,23,GATE-2026-CS-Set1-Q21,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,32,23,GATE-2026-CS-Set1-Q22,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,33,23,GATE-2026-CS-Set1-Q23,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,34,24,GATE-2026-CS-Set1-Q24,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,35,24,GATE-2026-CS-Set1-Q25,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,36,25,GATE-2026-CS-Set1-Q26,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,37,26,GATE-2026-CS-Set1-Q27,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,38,27,GATE-2026-CS-Set1-Q28,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,39,28,GATE-2026-CS-Set1-Q29,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,40,29,GATE-2026-CS-Set1-Q30,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,41,30,GATE-2026-CS-Set1-Q31,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,42,31,GATE-2026-CS-Set1-Q32,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,43,32,GATE-2026-CS-Set1-Q33,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,44,33,GATE-2026-CS-Set1-Q34,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,45,34,GATE-2026-CS-Set1-Q35,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,46,35,GATE-2026-CS-Set1-Q36,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,47,35,GATE-2026-CS-Set1-Q37,original_number_differs | type_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,48,36,GATE-2026-CS-Set1-Q38,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,49,37,GATE-2026-CS-Set1-Q39,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,50,38,GATE-2026-CS-Set1-Q40,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,51,39,GATE-2026-CS-Set1-Q41,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,52,40,GATE-2026-CS-Set1-Q42,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,53,41,GATE-2026-CS-Set1-Q15,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,54,42,GATE-2026-CS-Set1-Q44,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,55,43,GATE-2026-CS-Set1-Q45,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,56,43,GATE-2026-CS-Set1-Q46,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,57,44,GATE-2026-CS-Set1-Q47,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,58,44,GATE-2026-CS-Set1-Q56,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,59,44,GATE-2026-CS-Set1-Q49,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,60,44,GATE-2026-CS-Set1-Q50,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,61,45,GATE-2026-CS-Set1-Q51,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,62,45,GATE-2026-CS-Set1-Q52,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,63,46,GATE-2026-CS-Set1-Q53,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,64,46,GATE-2026-CS-Set1-Q54,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS1,65,46,GATE-2026-CS-Set1-Q55,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf
+2026,CS2,1,1,GATE-2026-CS-Set2-Q56,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,2,2,GATE-2026-CS-Set2-Q57,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,3,3,GATE-2026-CS-Set2-Q58,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,4,4,GATE-2026-CS-Set2-Q59,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,5,4,GATE-2026-CS-Set2-Q60,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,6,5,GATE-2026-CS-Set2-Q61,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,7,6,GATE-2026-CS-Set2-Q62,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,8,7,GATE-2026-CS-Set2-Q63,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,9,8,GATE-2026-CS-Set2-Q64,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,10,9,GATE-2026-CS-Set2-Q65,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,11,10,GATE-2026-CS-Set2-Q1,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,12,11,GATE-2026-CS-Set2-Q2,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,13,12,GATE-2026-CS-Set2-Q3,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,14,12,GATE-2026-CS-Set2-Q4,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,15,13,GATE-2026-CS-Set2-Q5,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,16,14,GATE-2026-CS-Set2-Q6,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,17,14,GATE-2026-CS-Set2-Q7,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,18,15,GATE-2026-CS-Set2-Q8,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,19,16,GATE-2026-CS-Set2-Q50,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,20,17,GATE-2026-CS-Set2-Q10,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,21,17,GATE-2026-CS-Set2-Q11,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,22,18,GATE-2026-CS-Set2-Q12,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,23,18,GATE-2026-CS-Set2-Q13,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,24,19,GATE-2026-CS-Set2-Q14,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,25,20,GATE-2026-CS-Set2-Q15,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,26,20,GATE-2026-CS-Set2-Q16,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,27,21,GATE-2026-CS-Set2-Q17,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,28,21,GATE-2026-CS-Set2-Q18,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,29,22,GATE-2026-CS-Set2-Q19,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,30,22,GATE-2026-CS-Set2-Q20,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,31,22,GATE-2026-CS-Set2-Q21,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,32,22,GATE-2026-CS-Set2-Q22,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,33,23,GATE-2026-CS-Set2-Q23,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,34,23,GATE-2026-CS-Set2-Q24,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,35,23,GATE-2026-CS-Set2-Q25,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,36,24,GATE-2026-CS-Set2-Q26,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,37,25,GATE-2026-CS-Set2-Q27,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,38,25,GATE-2026-CS-Set2-Q28,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,39,26,GATE-2026-CS-Set2-Q29,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,40,27,GATE-2026-CS-Set2-Q30,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,41,28,GATE-2026-CS-Set2-Q31,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,42,29,GATE-2026-CS-Set2-Q32,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,43,30,GATE-2026-CS-Set2-Q33,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,44,30,GATE-2026-CS-Set2-Q34,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,45,31,GATE-2026-CS-Set2-Q35,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,46,32,GATE-2026-CS-Set2-Q36,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,47,33,GATE-2026-CS-Set2-Q37,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,48,34,GATE-2026-CS-Set2-Q38,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,49,35,GATE-2026-CS-Set2-Q39,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,50,36,GATE-2026-CS-Set2-Q40,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,51,37,GATE-2026-CS-Set2-Q41,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,52,38,GATE-2026-CS-Set2-Q42,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,53,38,GATE-2026-CS-Set2-Q43,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,54,39,GATE-2026-CS-Set2-Q44,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,55,39,GATE-2026-CS-Set2-Q45,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,56,39,GATE-2026-CS-Set2-Q46,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,57,39,GATE-2026-CS-Set2-Q47,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,58,40,GATE-2026-CS-Set2-Q48,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,59,40,GATE-2026-CS-Set2-Q49,original_number_differs | archive_answer_empty | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,60,40,GATE-2026-CS-Set2-Q50,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,61,41,GATE-2026-CS-Set2-Q51,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,62,41,GATE-2026-CS-Set2-Q52,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,63,41,GATE-2026-CS-Set2-Q53,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,64,41,GATE-2026-CS-Set2-Q54,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2026,CS2,65,42,GATE-2026-CS-Set2-Q55,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf
+2025,CS1,1,1,GATE-2025-CS-Set1-Q56,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,2,2,GATE-2025-CS-Set1-Q57,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,3,3,GATE-2025-CS-Set1-Q58,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,4,4,GATE-2025-CS-Set1-Q59,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,5,5,GATE-2025-CS-Set1-Q60,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,6,6,GATE-2025-CS-Set1-Q61,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,7,7,GATE-2025-CS-Set1-Q62,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,8,8,GATE-2025-CS-Set1-Q63,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,9,9,GATE-2025-CS-Set1-Q64,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,10,10,GATE-2025-CS-Set1-Q65,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,11,10,GATE-2025-CS-Set1-Q1,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,12,12,GATE-2025-CS-Set1-Q2,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,13,13,GATE-2025-CS-Set1-Q3,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,14,14,GATE-2025-CS-Set1-Q4,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,15,15,GATE-2025-CS-Set1-Q5,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,16,16,GATE-2025-CS-Set1-Q6,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,17,17,GATE-2025-CS-Set1-Q7,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,18,18,GATE-2025-CS-Set1-Q8,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,19,19,GATE-2025-CS-Set1-Q9,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,20,20,GATE-2025-CS-Set1-Q10,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,21,21,GATE-2025-CS-Set1-Q11,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,22,22,GATE-2025-CS-Set1-Q12,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,23,23,GATE-2025-CS-Set1-Q13,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,24,24,GATE-2025-CS-Set1-Q14,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,25,25,GATE-2025-CS-Set1-Q15,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,26,26,GATE-2025-CS-Set1-Q16,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,27,27,GATE-2025-CS-Set1-Q17,original_number_differs | archive_answer_empty | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,28,28,GATE-2025-CS-Set1-Q18,original_number_differs | type_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,29,29,GATE-2025-CS-Set1-Q19,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,30,30,GATE-2025-CS-Set1-Q20,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,31,31,GATE-2025-CS-Set1-Q21,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,32,32,GATE-2025-CS-Set1-Q22,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,33,33,GATE-2025-CS-Set1-Q23,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,34,34,GATE-2025-CS-Set1-Q24,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,35,35,GATE-2025-CS-Set1-Q25,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,36,36,GATE-2025-CS-Set1-Q26,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,37,37,GATE-2025-CS-Set1-Q27,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,38,38,GATE-2025-CS-Set1-Q28,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,39,39,GATE-2025-CS-Set1-Q29,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,40,40,GATE-2025-CS-Set1-Q30,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,41,41,GATE-2025-CS-Set1-Q31,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,42,42,GATE-2025-CS-Set1-Q32,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,43,43,GATE-2025-CS-Set1-Q33,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,44,44,GATE-2025-CS-Set1-Q34,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,45,45,GATE-2025-CS-Set1-Q35,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,46,46,GATE-2025-CS-Set1-Q36,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,47,47,GATE-2025-CS-Set1-Q37,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,48,48,GATE-2025-CS-Set1-Q38,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,49,49,GATE-2025-CS-Set1-Q39,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,50,50,GATE-2025-CS-Set1-Q40,original_number_differs | type_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,51,51,GATE-2025-CS-Set1-Q41,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,52,52,GATE-2025-CS-Set1-Q42,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,53,53,GATE-2025-CS-Set1-Q43,original_number_differs | archive_answer_empty | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,54,54,GATE-2025-CS-Set1-Q44,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,55,55,GATE-2025-CS-Set1-Q45,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,56,56,GATE-2025-CS-Set1-Q46,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,57,57,GATE-2025-CS-Set1-Q47,original_number_differs | archive_answer_empty | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,58,58,GATE-2025-CS-Set1-Q48,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,59,59,GATE-2025-CS-Set1-Q49,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,60,60,GATE-2025-CS-Set1-Q50,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,61,61,GATE-2025-CS-Set1-Q51,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,62,62,GATE-2025-CS-Set1-Q52,original_number_differs | archive_answer_empty | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,63,63,GATE-2025-CS-Set1-Q53,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,64,64,GATE-2025-CS-Set1-Q54,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS1,65,64,GATE-2025-CS-Set1-Q55,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf
+2025,CS2,1,1,GATE-2025-CS-Set2-Q56,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,2,2,GATE-2025-CS-Set2-Q57,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,3,3,GATE-2025-CS-Set2-Q58,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,4,4,GATE-2025-CS-Set2-Q59,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,5,5,GATE-2025-CS-Set2-Q60,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,6,6,GATE-2025-CS-Set2-Q61,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,7,7,GATE-2025-CS-Set2-Q62,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,8,8,GATE-2025-CS-Set2-Q63,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,9,9,GATE-2025-CS-Set2-Q64,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,10,10,GATE-2025-CS-Set2-Q65,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,11,11,GATE-2025-CS-Set2-Q1,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,12,11,GATE-2025-CS-Set2-Q2,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,13,12,GATE-2025-CS-Set2-Q3,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,14,13,GATE-2025-CS-Set2-Q4,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,15,13,GATE-2025-CS-Set2-Q5,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,16,14,GATE-2025-CS-Set2-Q6,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,17,15,GATE-2025-CS-Set2-Q7,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,18,16,GATE-2025-CS-Set2-Q8,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,19,17,GATE-2025-CS-Set2-Q9,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,20,18,GATE-2025-CS-Set2-Q10,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,21,18,GATE-2025-CS-Set2-Q11,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,22,19,GATE-2025-CS-Set2-Q12,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,23,20,GATE-2025-CS-Set2-Q13,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,24,20,GATE-2025-CS-Set2-Q14,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,25,21,GATE-2025-CS-Set2-Q15,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,26,21,GATE-2025-CS-Set2-Q16,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,27,22,GATE-2025-CS-Set2-Q17,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,28,22,GATE-2025-CS-Set2-Q18,original_number_differs | type_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,29,23,GATE-2025-CS-Set2-Q19,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,30,24,GATE-2025-CS-Set2-Q20,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,31,25,GATE-2025-CS-Set2-Q21,original_number_differs | archive_answer_empty | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,32,25,GATE-2025-CS-Set2-Q22,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,33,26,GATE-2025-CS-Set2-Q23,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,34,26,GATE-2025-CS-Set2-Q24,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,35,26,GATE-2025-CS-Set2-Q25,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,36,27,GATE-2025-CS-Set2-Q26,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,37,28,GATE-2025-CS-Set2-Q27,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,38,29,GATE-2025-CS-Set2-Q28,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,39,30,GATE-2025-CS-Set2-Q29,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,40,30,GATE-2025-CS-Set2-Q30,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,41,31,GATE-2025-CS-Set2-Q31,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,42,31,GATE-2025-CS-Set2-Q32,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,43,32,GATE-2025-CS-Set2-Q33,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,44,33,GATE-2025-CS-Set2-Q34,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,45,34,GATE-2025-CS-Set2-Q35,original_number_differs | type_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,46,35,GATE-2025-CS-Set2-Q36,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,47,36,GATE-2025-CS-Set2-Q37,original_number_differs | type_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,48,37,GATE-2025-CS-Set2-Q38,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,49,38,GATE-2025-CS-Set2-Q39,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,50,38,GATE-2025-CS-Set2-Q40,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,51,39,GATE-2025-CS-Set2-Q41,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,52,40,GATE-2025-CS-Set2-Q42,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,53,41,GATE-2025-CS-Set2-Q43,original_number_differs | type_differs,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,54,42,GATE-2025-CS-Set2-Q44,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,55,43,GATE-2025-CS-Set2-Q45,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,56,43,GATE-2025-CS-Set2-Q46,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,57,43,GATE-2025-CS-Set2-Q47,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,58,44,GATE-2025-CS-Set2-Q48,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,59,44,GATE-2025-CS-Set2-Q49,original_number_differs | archive_answer_empty | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,60,45,GATE-2025-CS-Set2-Q50,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,61,45,GATE-2025-CS-Set2-Q51,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,62,46,GATE-2025-CS-Set2-Q52,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,63,47,GATE-2025-CS-Set2-Q53,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,64,47,GATE-2025-CS-Set2-Q54,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2025,CS2,65,48,GATE-2025-CS-Set2-Q55,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf
+2024,CS1,1,1,GATE-2024-CS-Set1-Q56,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,2,1,GATE-2024-CS-Set1-Q57,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,3,2,GATE-2024-CS-Set1-Q58,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,4,2,GATE-2024-CS-Set1-Q59,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,5,3,GATE-2024-CS-Set1-Q60,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,6,4,GATE-2024-CS-Set1-Q61,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,7,5,GATE-2024-CS-Set1-Q62,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,8,6,GATE-2024-CS-Set1-Q63,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,9,7,GATE-2024-CS-Set1-Q64,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,10,7,GATE-2024-CS-Set1-Q65,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,11,8,GATE-2024-CS-Set1-Q1,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,12,8,GATE-2024-CS-Set1-Q2,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,13,9,GATE-2024-CS-Set1-Q3,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,14,9,GATE-2024-CS-Set1-Q4,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,15,10,GATE-2024-CS-Set1-Q14,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,16,11,GATE-2024-CS-Set1-Q6,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,17,11,GATE-2024-CS-Set1-Q7,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,18,12,GATE-2024-CS-Set1-Q8,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,19,13,GATE-2024-CS-Set1-Q9,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,20,14,GATE-2024-CS-Set1-Q10,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,21,15,GATE-2024-CS-Set1-Q11,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,22,15,GATE-2024-CS-Set1-Q12,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,23,16,GATE-2024-CS-Set1-Q13,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,24,16,GATE-2024-CS-Set1-Q14,original_number_differs | type_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,25,17,GATE-2024-CS-Set1-Q15,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,26,17,GATE-2024-CS-Set1-Q16,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,27,18,GATE-2024-CS-Set1-Q17,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,28,18,GATE-2024-CS-Set1-Q18,original_number_differs | archive_answer_empty | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,29,19,GATE-2024-CS-Set1-Q19,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,30,19,GATE-2024-CS-Set1-Q20,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,31,20,GATE-2024-CS-Set1-Q21,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,32,20,GATE-2024-CS-Set1-Q22,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,33,20,GATE-2024-CS-Set1-Q23,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,34,21,GATE-2024-CS-Set1-Q24,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,35,21,GATE-2024-CS-Set1-Q25,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,36,22,GATE-2024-CS-Set1-Q26,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,37,23,GATE-2024-CS-Set1-Q27,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,38,24,GATE-2024-CS-Set1-Q28,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,39,25,GATE-2024-CS-Set1-Q29,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,40,26,GATE-2024-CS-Set1-Q30,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,41,26,GATE-2024-CS-Set1-Q31,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,42,27,GATE-2024-CS-Set1-Q32,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,43,27,GATE-2024-CS-Set1-Q33,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,44,28,GATE-2024-CS-Set1-Q34,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,45,28,GATE-2024-CS-Set1-Q35,original_number_differs | type_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,46,29,GATE-2024-CS-Set1-Q36,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,47,29,GATE-2024-CS-Set1-Q37,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,48,30,GATE-2024-CS-Set1-Q38,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,49,30,GATE-2024-CS-Set1-Q39,original_number_differs | type_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,50,31,GATE-2024-CS-Set1-Q40,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,51,32,GATE-2024-CS-Set1-Q41,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,52,32,GATE-2024-CS-Set1-Q42,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,53,33,GATE-2024-CS-Set1-Q43,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,54,33,GATE-2024-CS-Set1-Q44,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,55,33,GATE-2024-CS-Set1-Q45,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,56,33,GATE-2024-CS-Set1-Q46,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,57,34,GATE-2024-CS-Set1-Q47,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,58,34,GATE-2024-CS-Set1-Q48,original_number_differs | archive_answer_empty | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,59,34,GATE-2024-CS-Set1-Q49,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,60,35,GATE-2024-CS-Set1-Q50,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,61,35,GATE-2024-CS-Set1-Q51,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,62,35,GATE-2024-CS-Set1-Q52,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,63,35,GATE-2024-CS-Set1-Q53,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,64,36,GATE-2024-CS-Set1-Q54,original_number_differs | archive_answer_empty | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS1,65,36,GATE-2024-CS-Set1-Q55,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf
+2024,CS2,1,1,GATE-2024-CS-Set2-Q56,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,2,1,GATE-2024-CS-Set2-Q57,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,3,2,GATE-2024-CS-Set2-Q58,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,4,2,GATE-2024-CS-Set2-Q59,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,5,3,GATE-2024-CS-Set2-Q60,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,6,4,GATE-2024-CS-Set2-Q61,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,7,5,GATE-2024-CS-Set2-Q62,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,8,6,GATE-2024-CS-Set2-Q63,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,9,7,GATE-2024-CS-Set2-Q64,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,10,8,GATE-2024-CS-Set2-Q65,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,11,9,GATE-2024-CS-Set2-Q1,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,12,9,GATE-2024-CS-Set2-Q2,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,13,10,GATE-2024-CS-Set2-Q3,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,14,11,GATE-2024-CS-Set2-Q4,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,15,12,GATE-2024-CS-Set2-Q5,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,16,12,GATE-2024-CS-Set2-Q6,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,17,13,GATE-2024-CS-Set2-Q7,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,18,13,GATE-2024-CS-Set2-Q8,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,19,14,GATE-2024-CS-Set2-Q9,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,20,14,GATE-2024-CS-Set2-Q10,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,21,15,GATE-2024-CS-Set2-Q11,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,22,16,GATE-2024-CS-Set2-Q12,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,23,17,GATE-2024-CS-Set2-Q13,original_number_differs | type_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,24,17,GATE-2024-CS-Set2-Q14,original_number_differs | type_differs | key_label_differs_check_option_order,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,25,18,GATE-2024-CS-Set2-Q15,original_number_differs | type_differs | key_label_differs_check_option_order,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,26,18,GATE-2024-CS-Set2-Q16,original_number_differs | type_differs | key_label_differs_check_option_order,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,27,19,GATE-2024-CS-Set2-Q17,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,28,19,GATE-2024-CS-Set2-Q18,original_number_differs | type_differs | key_label_differs_check_option_order,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,29,20,GATE-2024-CS-Set2-Q19,original_number_differs | type_differs | key_label_differs_check_option_order,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,30,20,GATE-2024-CS-Set2-Q20,original_number_differs | type_differs | key_label_differs_check_option_order,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,31,21,GATE-2024-CS-Set2-Q21,original_number_differs | type_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,32,22,GATE-2024-CS-Set2-Q22,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,33,22,GATE-2024-CS-Set2-Q23,original_number_differs | type_differs | key_label_differs_check_option_order,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,34,23,GATE-2024-CS-Set2-Q24,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,35,23,GATE-2024-CS-Set2-Q25,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,36,24,GATE-2024-CS-Set2-Q26,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,37,25,GATE-2024-CS-Set2-Q27,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,38,25,GATE-2024-CS-Set2-Q28,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,39,26,GATE-2024-CS-Set2-Q29,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,40,27,GATE-2024-CS-Set2-Q30,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,41,28,GATE-2024-CS-Set2-Q31,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,42,29,GATE-2024-CS-Set2-Q32,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,43,30,GATE-2024-CS-Set2-Q33,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,44,31,GATE-2024-CS-Set2-Q34,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,45,31,GATE-2024-CS-Set2-Q35,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,46,32,GATE-2024-CS-Set2-Q36,original_number_differs | type_differs | key_label_differs_check_option_order,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,47,32,GATE-2024-CS-Set2-Q37,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,48,33,GATE-2024-CS-Set2-Q38,original_number_differs | type_differs | key_label_differs_check_option_order | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,49,34,GATE-2024-CS-Set2-Q39,original_number_differs | type_differs | key_label_differs_check_option_order,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,50,35,GATE-2024-CS-Set2-Q40,original_number_differs | type_differs | key_label_differs_check_option_order,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,51,36,GATE-2024-CS-Set2-Q41,original_number_differs | type_differs,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,52,36,GATE-2024-CS-Set2-Q42,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,53,37,GATE-2024-CS-Set2-Q43,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,54,37,GATE-2024-CS-Set2-Q44,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,55,37,GATE-2024-CS-Set2-Q45,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,56,37,GATE-2024-CS-Set2-Q46,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,57,37,GATE-2024-CS-Set2-Q47,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,58,38,GATE-2024-CS-Set2-Q48,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,59,38,GATE-2024-CS-Set2-Q49,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,60,38,GATE-2024-CS-Set2-Q50,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,61,39,GATE-2024-CS-Set2-Q51,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,62,39,GATE-2024-CS-Set2-Q52,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,63,39,GATE-2024-CS-Set2-Q53,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,64,40,GATE-2024-CS-Set2-Q54,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2024,CS2,65,40,GATE-2024-CS-Set2-Q49,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf
+2023,CS,1,1,GATE-2023-CS-Q56,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,2,1,GATE-2023-CS-Q57,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,3,2,GATE-2023-CS-Q58,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,4,3,GATE-2023-CS-Q59,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,5,3,GATE-2023-CS-Q60,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,6,4,GATE-2023-CS-Q61,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,7,5,GATE-2023-CS-Q62,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,8,6,GATE-2023-CS-Q63,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,9,6,GATE-2023-CS-Q64,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,10,7,GATE-2023-CS-Q65,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,11,8,GATE-2023-CS-Q1,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,12,9,GATE-2023-CS-Q2,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,13,10,GATE-2023-CS-Q3,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,14,11,GATE-2023-CS-Q4,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,15,12,GATE-2023-CS-Q5,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,16,13,GATE-2023-CS-Q6,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,17,14,GATE-2023-CS-Q7,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,18,15,GATE-2023-CS-Q8,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,19,16,GATE-2023-CS-Q9,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,20,18,GATE-2023-CS-Q10,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,21,19,GATE-2023-CS-Q11,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,22,20,GATE-2023-CS-Q12,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,23,21,GATE-2023-CS-Q13,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,24,22,GATE-2023-CS-Q14,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,25,23,GATE-2023-CS-Q15,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,26,24,GATE-2023-CS-Q16,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,27,25,GATE-2023-CS-Q17,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,28,26,GATE-2023-CS-Q18,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,29,27,GATE-2023-CS-Q19,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,30,28,GATE-2023-CS-Q20,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,31,29,GATE-2023-CS-Q21,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,32,30,GATE-2023-CS-Q22,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,33,31,GATE-2023-CS-Q23,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,34,32,GATE-2023-CS-Q24,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,35,33,GATE-2023-CS-Q25,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,36,35,GATE-2023-CS-Q26,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,37,37,GATE-2023-CS-Q27,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,38,39,GATE-2023-CS-Q28,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,39,40,GATE-2023-CS-Q29,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,40,41,GATE-2023-CS-Q30,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,41,42,GATE-2023-CS-Q31,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,42,43,GATE-2023-CS-Q32,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,43,45,GATE-2023-CS-Q33,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,44,46,GATE-2023-CS-Q34,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,45,48,GATE-2023-CS-Q35,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,46,49,GATE-2023-CS-Q36,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,47,50,GATE-2023-CS-Q37,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,48,51,GATE-2023-CS-Q38,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,49,52,GATE-2023-CS-Q39,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,50,53,GATE-2023-CS-Q40,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,51,54,GATE-2023-CS-Q41,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,52,55,GATE-2023-CS-Q42,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,53,56,GATE-2023-CS-Q43,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,54,57,GATE-2023-CS-Q44,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,55,58,GATE-2023-CS-Q45,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,56,59,GATE-2023-CS-Q46,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,57,60,GATE-2023-CS-Q47,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,58,61,GATE-2023-CS-Q48,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,59,62,GATE-2023-CS-Q49,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,60,63,GATE-2023-CS-Q50,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,61,64,GATE-2023-CS-Q51,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,62,65,GATE-2023-CS-Q52,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,63,67,GATE-2023-CS-Q53,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,64,68,GATE-2023-CS-Q54,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2023,CS,65,69,GATE-2023-CS-Q55,original_number_differs | archive_answer_empty | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf
+2022,CS,1,1,GATE-2022-CS-Q56,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,2,2,GATE-2022-CS-Q57,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,3,3,GATE-2022-CS-Q58,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,4,4,GATE-2022-CS-Q59,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,5,5,GATE-2022-CS-Q60,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,6,6,GATE-2022-CS-Q61,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,7,7,GATE-2022-CS-Q62,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,8,8,GATE-2022-CS-Q63,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,9,9,GATE-2022-CS-Q64,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,10,10,GATE-2022-CS-Q65,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,11,11,GATE-2022-CS-Q1,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,12,11,GATE-2022-CS-Q2,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,13,12,GATE-2022-CS-Q13,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,14,12,GATE-2022-CS-Q4,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,15,13,GATE-2022-CS-Q5,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,16,13,GATE-2022-CS-Q6,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,17,14,GATE-2022-CS-Q7,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,18,14,GATE-2022-CS-Q8,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,19,15,GATE-2022-CS-Q9,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,20,16,GATE-2022-CS-Q10,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,21,17,GATE-2022-CS-Q11,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,22,18,GATE-2022-CS-Q12,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,23,19,GATE-2022-CS-Q13,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,24,19,GATE-2022-CS-Q14,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,25,20,GATE-2022-CS-Q15,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,26,20,GATE-2022-CS-Q16,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,27,21,GATE-2022-CS-Q17,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,28,22,GATE-2022-CS-Q18,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,29,22,GATE-2022-CS-Q19,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,30,22,GATE-2022-CS-Q20,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,31,22,GATE-2022-CS-Q21,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,32,22,GATE-2022-CS-Q22,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,33,23,GATE-2022-CS-Q23,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,34,23,GATE-2022-CS-Q56,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,35,23,GATE-2022-CS-Q25,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,36,24,GATE-2022-CS-Q26,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,37,24,GATE-2022-CS-Q27,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,38,25,GATE-2022-CS-Q13,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,39,25,GATE-2022-CS-Q29,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,40,26,GATE-2022-CS-Q30,original_number_differs | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,41,27,GATE-2022-CS-Q31,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,42,27,GATE-2022-CS-Q32,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,43,28,GATE-2022-CS-Q33,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,44,29,GATE-2022-CS-Q34,original_number_differs,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,45,30,GATE-2022-CS-Q35,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,46,31,GATE-2022-CS-Q36,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,47,31,GATE-2022-CS-Q37,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,48,32,GATE-2022-CS-Q38,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,49,32,GATE-2022-CS-Q39,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,50,33,GATE-2022-CS-Q40,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,51,34,GATE-2022-CS-Q13,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,52,34,GATE-2022-CS-Q42,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,53,35,GATE-2022-CS-Q43,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,54,36,GATE-2022-CS-Q44,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,55,37,GATE-2022-CS-Q45,original_number_differs | archive_answer_empty | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,56,38,GATE-2022-CS-Q46,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,57,38,GATE-2022-CS-Q47,original_number_differs | archive_answer_empty | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,58,39,GATE-2022-CS-Q48,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,59,39,GATE-2022-CS-Q49,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,60,39,GATE-2022-CS-Q50,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,61,39,GATE-2022-CS-Q51,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,62,40,GATE-2022-CS-Q52,original_number_differs | archive_answer_empty | figure_asset_review,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,63,40,GATE-2022-CS-Q53,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,64,40,GATE-2022-CS-Q54,original_number_differs | archive_answer_empty,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf
+2022,CS,65,41,GATE-2022-CS-Q33,compare_original_page_manually,https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf

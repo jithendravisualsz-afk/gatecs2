@@ -1,0 +1,102 @@
+[
+  {
+    "year": 2018,
+    "role": "paper",
+    "url": "https://gate2024.iisc.ac.in/wp-content/uploads/2018/cs_2018.pdf",
+    "index": "https://gate2026.iitg.ac.in/download.html",
+    "discovery": "IISc archive URL pattern; validated by download; bulk index at IITG",
+    "error": "404 Client Error: Not Found for url: https://gate2024.iisc.ac.in/wp-content/uploads/2018/cs_2018.pdf"
+  },
+  {
+    "year": 2017,
+    "role": "paper",
+    "url": "https://gate2024.iisc.ac.in/wp-content/uploads/2017/cs_2017.pdf",
+    "index": "https://gate2026.iitg.ac.in/download.html",
+    "discovery": "IISc archive URL pattern; validated by download; bulk index at IITG",
+    "error": "404 Client Error: Not Found for url: https://gate2024.iisc.ac.in/wp-content/uploads/2017/cs_2017.pdf"
+  },
+  {
+    "year": 2016,
+    "role": "paper",
+    "url": "https://gate2024.iisc.ac.in/wp-content/uploads/2016/cs_2016.pdf",
+    "index": "https://gate2026.iitg.ac.in/download.html",
+    "discovery": "IISc archive URL pattern; validated by download; bulk index at IITG",
+    "error": "404 Client Error: Not Found for url: https://gate2024.iisc.ac.in/wp-content/uploads/2016/cs_2016.pdf"
+  },
+  {
+    "year": 2015,
+    "role": "paper",
+    "url": "https://gate2024.iisc.ac.in/wp-content/uploads/2015/cs_2015.pdf",
+    "index": "https://gate2026.iitg.ac.in/download.html",
+    "discovery": "IISc archive URL pattern; validated by download; bulk index at IITG",
+    "error": "404 Client Error: Not Found for url: https://gate2024.iisc.ac.in/wp-content/uploads/2015/cs_2015.pdf"
+  },
+  {
+    "year": 2014,
+    "role": "paper",
+    "url": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/cs_2014.pdf",
+    "index": "https://gate2026.iitg.ac.in/download.html",
+    "discovery": "IISc archive URL pattern; validated by download; bulk index at IITG",
+    "path": "documents/2014-paper-cs_2014.pdf",
+    "id": "2014-paper-cs_2014.pdf",
+    "sha256": "ffff763b2bde2242dfb7bac952947e2fee791ce99c23642907e76cd6b22641c9",
+    "bytes": 2494424,
+    "observed": "2026-12-17T06:42:28.246598+00:00"
+  },
+  {
+    "year": 2013,
+    "role": "paper",
+    "url": "https://gate2024.iisc.ac.in/wp-content/uploads/2013/cs_2013.pdf",
+    "index": "https://gate2026.iitg.ac.in/download.html",
+    "discovery": "IISc archive URL pattern; validated by download; bulk index at IITG",
+    "error": "404 Client Error: Not Found for url: https://gate2024.iisc.ac.in/wp-content/uploads/2013/cs_2013.pdf"
+  },
+  {
+    "year": 2012,
+    "role": "paper",
+    "url": "https://gate2024.iisc.ac.in/wp-content/uploads/2012/cs_2012.pdf",
+    "index": "https://gate2026.iitg.ac.in/download.html",
+    "discovery": "IISc archive URL pattern; validated by download; bulk index at IITG",
+    "error": "404 Client Error: Not Found for url: https://gate2024.iisc.ac.in/wp-content/uploads/2012/cs_2012.pdf"
+  },
+  {
+    "year": 2011,
+    "role": "paper",
+    "url": "https://gate2024.iisc.ac.in/wp-content/uploads/2011/cs_2011.pdf",
+    "index": "https://gate2026.iitg.ac.in/download.html",
+    "discovery": "IISc archive URL pattern; validated by download; bulk index at IITG",
+    "error": "404 Client Error: Not Found for url: https://gate2024.iisc.ac.in/wp-content/uploads/2011/cs_2011.pdf"
+  },
+  {
+    "year": 2010,
+    "role": "paper",
+    "url": "https://gate2024.iisc.ac.in/wp-content/uploads/2010/cs_2010.pdf",
+    "index": "https://gate2026.iitg.ac.in/download.html",
+    "discovery": "IISc archive URL pattern; validated by download; bulk index at IITG",
+    "error": "404 Client Error: Not Found for url: https://gate2024.iisc.ac.in/wp-content/uploads/2010/cs_2010.pdf"
+  },
+  {
+    "year": 2009,
+    "role": "paper",
+    "url": "https://gate2024.iisc.ac.in/wp-content/uploads/2009/cs_2009.pdf",
+    "index": "https://gate2026.iitg.ac.in/download.html",
+    "discovery": "IISc archive URL pattern; validated by download; bulk index at IITG",
+    "error": "404 Client Error: Not Found for url: https://gate2024.iisc.ac.in/wp-content/uploads/2009/cs_2009.pdf"
+  },
+  {
+    "year": 2008,
+    "role": "paper",
+    "url": "https://gate2024.iisc.ac.in/wp-content/uploads/2008/cs_2008.pdf",
+    "index": "https://gate2026.iitg.ac.in/download.html",
+    "discovery": "IISc archive URL pattern; validated by download; bulk index at IITG",
+    "error": "404 Client Error: Not Found for url: https://gate2024.iisc.ac.in/wp-content/uploads/2008/cs_2008.pdf"
+  },
+  {
+    "year": 2007,
+    "role": "paper",
+    "url": "https://gate2024.iisc.ac.in/wp-content/uploads/2007/cs_2007.pdf",
+    "index": "https://gate2026.iitg.ac.in/download.html",
+    "discovery": "IISc archive URL pattern; validated by download; bulk index at IITG",
+    "error": "404 Client Error: Not Found for url: https://gate2024.iisc.ac.in/wp-content/uploads/2007/cs_2007.pdf"
+  }
+]

@@ -1,0 +1,9 @@
+year,set,session,expected,archive_rows,archive_GA,expected_GA,strong_candidates,unresolved_official_numbers,archive_number_gaps,missing_official_key_numbers,figure_review_numbers,confirmed_missing_diagrams,status
+2026,Set 1,3,65,64,10,10,52,8 14 17 28 32 37 43 46 50 51 52 53 58,18,none,2 7 42,undetermined,official paper/key indexed; candidate matches require review
+2026,Set 2,4,65,65,10,10,58,15 19 27 35 39 41 48,,none,9 59,undetermined,official paper/key indexed; candidate matches require review
+2025,Set 1,1,65,65,10,10,59,15 20 40 41 49 58,,none,5 7 9 27 53 57 62,undetermined,official paper/key indexed; candidate matches require review
+2025,Set 2,2,65,65,10,10,54,3 8 11 12 14 30 42 44 51 52 60,,none,4 9 10 31 59,undetermined,official paper/key indexed; candidate matches require review
+2024,Set 1,5,65,64,10,10,53,5 11 12 15 27 35 37 38 39 40 42 46,5,none,10 28 58 64,undetermined,official paper/key indexed; candidate matches require review
+2024,Set 2,6,65,65,10,10,56,4 14 15 16 21 40 52 62 65,,none,10 41 48,undetermined,official paper/key indexed; candidate matches require review
+2023,Standard Set,1,65,65,10,10,61,3 15 30 31,,none,10 14 37 38 65,undetermined,official paper/key indexed; candidate matches require review
+2022,Standard Set,1,65,63,10,10,51,2 3 13 29 31 34 36 38 45 47 51 53 56 65,3 28,none,10 22 40 55 57 62,undetermined,official paper/key indexed; candidate matches require review

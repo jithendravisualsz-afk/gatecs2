@@ -1,0 +1,148 @@
+/**
+ * Centralized Learning Resource Directory & External Search Shortcuts
+ * Designed for direct Supabase table replacement in Phase 2.
+ */
+
+export const RESOURCES = [
+  {
+    id: 'res-1',
+    title: 'MIT 18.06 Linear Algebra — Gilbert Strang',
+    type: 'Video Lecture',
+    subjectId: 'eng-math',
+    topicId: 'em-la-eigen',
+    provider: 'MIT OCW / YouTube',
+    durationOrFormat: '35 Lectures · Video',
+    description: 'Visual and conceptual foundations of matrices, column spaces, rank, and eigenvalues.',
+    url: 'https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/',
+  },
+  {
+    id: 'res-2',
+    title: 'NPTEL Digital Circuits & Systems',
+    type: 'Video Lecture',
+    subjectId: 'digital-logic',
+    topicId: 'dl-comb-mux',
+    provider: 'NPTEL IIT Madras',
+    durationOrFormat: 'Course Series · Video',
+    description: 'Complete coverage of Boolean minimization, K-Maps, combinational multiplexers, decoders, and sequential circuits.',
+    url: 'https://nptel.ac.in/',
+  },
+  {
+    id: 'res-3',
+    title: 'Official GATE Previous Question Papers & Answer Keys',
+    type: 'Official Paper',
+    subjectId: 'aptitude',
+    topicId: 'ga-q-numbers',
+    provider: 'IIT / IISc GATE Portal',
+    durationOrFormat: 'PDF Archive · 2007–Present',
+    description: 'Authentic official GATE CSE question papers, official keys, and syllabus brochures published by organizing institutes.',
+    url: 'https://gate2025.iitr.ac.in/',
+  },
+  {
+    id: 'res-4',
+    title: 'GATE Overflow Community Question & Discussion Archive',
+    type: 'Article',
+    subjectId: 'algorithms',
+    topicId: 'algo-comp-asymptotic',
+    provider: 'GATE Overflow',
+    durationOrFormat: 'Community Q&A',
+    description: 'Detailed peer-reviewed discussions, edge-case clarifications, and multiple solution methods for past GATE CSE problems.',
+    url: 'https://gateoverflow.in/',
+  },
+  {
+    id: 'res-5',
+    title: 'Morris Mano — Digital Design (Combinational & Sequential Reference)',
+    type: 'Reference Material',
+    subjectId: 'digital-logic',
+    topicId: 'dl-comb-adders',
+    provider: 'Standard Textbook',
+    durationOrFormat: 'Chapters 3–6',
+    description: 'Authoritative textbook reference for K-Maps, adders, carry look-ahead logic, multiplexers, and FSM design.',
+    url: 'https://www.google.com/search?q=Morris+Mano+Digital+Design+combinational+circuits',
+  },
+  {
+    id: 'res-6',
+    title: 'Cormen (CLRS) — Introduction to Algorithms Notes',
+    type: 'Reference Material',
+    subjectId: 'algorithms',
+    topicId: 'algo-par-dp',
+    provider: 'Standard Textbook',
+    durationOrFormat: 'Reference Guide',
+    description: 'Rigorous proofs and recurrences for divide-and-conquer, greedy choice, DP, and shortest-path algorithms.',
+    url: 'https://www.google.com/search?q=CLRS+Introduction+to+Algorithms+MIT+Press',
+  },
+  {
+    id: 'res-7',
+    title: 'Operating System Concepts (Galvin) — Paging & Synchronization Summary',
+    type: 'Article',
+    subjectId: 'os',
+    topicId: 'os-mem-paging',
+    provider: 'Study Reference',
+    durationOrFormat: 'Summary Notes',
+    description: 'Concise walkthrough of multi-level page tables, TLB hit-rate math, and semaphore invariants.',
+    url: 'https://www.google.com/search?q=Silberschatz+Operating+System+Concepts+paging+TLB',
+  },
+  {
+    id: 'res-8',
+    title: 'NPTEL Computer Organization & Architecture',
+    type: 'Video Lecture',
+    subjectId: 'coa',
+    topicId: 'coa-pipe-hazards',
+    provider: 'NPTEL IIT Kharagpur',
+    durationOrFormat: 'Video Series',
+    description: 'Deep dive into instruction pipelining, data hazards, operand forwarding, and cache memory mapping.',
+    url: 'https://nptel.ac.in/',
+  },
+  {
+    id: 'res-9',
+    title: 'Linear Algebra Cheat Sheet: Rank, Systems & Eigenvalues',
+    type: 'Recommended',
+    subjectId: 'eng-math',
+    topicId: 'em-la-rank',
+    provider: 'GATEOS Curated',
+    durationOrFormat: 'Quick Reference',
+    description: 'High-yield summary of rank inequalities, Rouché–Capelli conditions, and Cayley–Hamilton shortcuts.',
+    url: 'https://gateoverflow.in/tag/linear-algebra',
+  },
+  {
+    id: 'res-10',
+    title: 'K-Map & Combinational Circuit Practice Sheet',
+    type: 'Recommended',
+    subjectId: 'digital-logic',
+    topicId: 'dl-comb-kmap',
+    provider: 'GATEOS Curated',
+    durationOrFormat: 'Practice Guide',
+    description: 'Structured drills on prime implicants, essential prime implicants, and minimal NAND/NOR realizations.',
+    url: 'https://gateoverflow.in/tag/combinational-circuits',
+  },
+];
+
+export const EXTERNAL_SEARCH_PROVIDERS = [
+  {
+    id: 'youtube',
+    name: 'YouTube',
+    description: 'Search video lectures & walkthroughs',
+    buildUrl: (query) =>
+      `https://www.youtube.com/results?search_query=${encodeURIComponent(`GATE CSE ${query}`)}`,
+  },
+  {
+    id: 'nptel',
+    name: 'NPTEL',
+    description: 'Search IIT/IISc NPTEL course lectures',
+    buildUrl: (query) =>
+      `https://www.google.com/search?q=${encodeURIComponent(`site:nptel.ac.in ${query}`)}`,
+  },
+  {
+    id: 'gateoverflow',
+    name: 'GATE Overflow',
+    description: 'Search past GATE discussions & keys',
+    buildUrl: (query) =>
+      `https://gateoverflow.in/search?q=${encodeURIComponent(query)}`,
+  },
+  {
+    id: 'google',
+    name: 'Google',
+    description: 'Search articles, PDFs & notes',
+    buildUrl: (query) =>
+      `https://www.google.com/search?q=${encodeURIComponent(`GATE CSE ${query}`)}`,
+  },
+];

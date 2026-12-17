@@ -1,0 +1,11 @@
+[
+ {"source":"GitHub archive","url":"https://github.com/mandalejayesh10-stack/gate-cse-pyq-archive/tree/3f0f51038abd72319665c1b043c9965c2ee7943c","role":"audit target","snapshot":"temporary private inspection","license":"no repository license file found"},
+ {"source":"IIT Guwahati master papers","url":"https://gate2026.iitg.ac.in/QPs-answer-keys.html","role":"2026 primary paper and key"},
+ {"source":"IIT Guwahati downloads","url":"https://gate2026.iitg.ac.in/download.html","role":"primary historical index"},
+ {"source":"IIT Guwahati CS and GA syllabi","url":"https://gate2026.iitg.ac.in/exam-papers-and-syllabus.html","role":"official syllabus edition"},
+ {"source":"organizer bulk archive","url":"https://drive.google.com/drive/folders/1sV6FgtOUDl_PGjc36Zdc0eJwK1zZ_2OF","cs_zip":"https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view","role":"2007–2025 official bulk link, automated binary download disallowed"},
+ {"source":"IISc downloads","url":"https://gate2024.iisc.ac.in/download/","role":"historical official source; one merged 2014 PDF recovered"},
+ {"source":"GATE Overflow","url":"https://gateoverflow.in/previous-years","terms":"https://gateoverflow.in/copyright","role":"secondary historical/session leads only"},
+ {"source":"NL Plug","url":"https://gate.nlplug.com/","about":"https://gate.nlplug.com/about/","inventory":"https://gate.nlplug.com/papers/","role":"secondary expected counts and links only"},
+ {"source":"SmartAI catalog","url":"https://www.smartailabs.in/previous-year-papers/gate_cs/","role":"secondary discovery of original/archived organizer links only"}
+]
