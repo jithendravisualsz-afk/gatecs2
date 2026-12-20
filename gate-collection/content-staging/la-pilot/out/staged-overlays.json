@@ -1,0 +1,394 @@
+[
+  {
+    "overlayVersion": "1.0.0",
+    "questionId": "gate-2023-cs-q30",
+    "statement": {
+      "markdown": "The inline SVG schematic below illustrates the real symmetric $2 \\times 2$ matrix $A = \\begin{bmatrix} 3 & 1 \\\\ 1 & 3 \\end{bmatrix}$ and its invariant eigen-directions.\n\nEnter **any** valid eigenvalue $\\lambda$ of $A$.",
+      "sourceMode": "original_rewritten_problem",
+      "hasCodeBlock": false,
+      "hasTable": false
+    },
+    "options": [],
+    "katexValidation": {
+      "engine": "katex",
+      "delimitersNormalized": true,
+      "errorCount": 0,
+      "validatedAt": "2026-12-18T02:17:31.062821+00:00"
+    },
+    "diagram": {
+      "required": true,
+      "dependencyType": "vector_diagram_detected",
+      "renderMode": "recreated_original_svg",
+      "assetPath": null,
+      "inlineSvg": "<svg viewBox=\"0 0 360 150\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <marker id=\"eigArrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\">\n      <path d=\"M0,0 L0,6 L7,3 z\" fill=\"currentColor\" />\n    </marker>\n  </defs>\n  <rect x=\"14\" y=\"24\" width=\"128\" height=\"96\" rx=\"8\" fill=\"none\" stroke=\"#4F46E5\" stroke-width=\"1.8\" />\n  <text x=\"78\" y=\"48\" text-anchor=\"middle\" font-size=\"11\" font-family=\"monospace\" fill=\"currentColor\">Matrix A (2x2)</text>\n  <text x=\"78\" y=\"76\" text-anchor=\"middle\" font-size=\"13\" font-family=\"monospace\" fill=\"currentColor\">[ 3   1 ]</text>\n  <text x=\"78\" y=\"98\" text-anchor=\"middle\" font-size=\"13\" font-family=\"monospace\" fill=\"currentColor\">[ 1   3 ]</text>\n  <line x1=\"158\" y1=\"120\" x2=\"338\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1\" opacity=\"0.35\" />\n  <line x1=\"210\" y1=\"138\" x2=\"210\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"1\" opacity=\"0.35\" />\n  <line x1=\"210\" y1=\"120\" x2=\"294\" y2=\"36\" stroke=\"#10B981\" stroke-width=\"2.4\" marker-end=\"url(#eigArrow)\" />\n  <text x=\"298\" y=\"38\" font-size=\"11\" font-family=\"monospace\" fill=\"#10B981\">v1=(1,1), scale=4</text>\n  <line x1=\"210\" y1=\"120\" x2=\"174\" y2=\"84\" stroke=\"#F59E0B\" stroke-width=\"2.4\" marker-end=\"url(#eigArrow)\" />\n  <text x=\"150\" y=\"76\" font-size=\"11\" font-family=\"monospace\" fill=\"#F59E0B\">v2=(-1,1), scale=2</text>\n</svg>",
+      "altText": "Symmetric 2x2 transformation matrix A scaling eigenvector v1=(1,1) by 4 and v2=(-1,1) by 2",
+      "caption": "Original SVG Diagram: Invariant eigen-directions of A = [[3,1],[1,3]]",
+      "sourcePage": null,
+      "copyrightBasis": "original_redrawn_svg"
+    },
+    "hint": "Use $\\lambda^2 - \\text{tr}(A)\\lambda + \\det(A) = 0$ with $\\text{tr}(A) = 6$ and $\\det(A) = 8$ (note this demo uses a disjoint two-point NAT key: $2$ or $4$).",
+    "explanation": "For $A = \\begin{bmatrix} 3 & 1 \\\\ 1 & 3 \\end{bmatrix}$, $\\text{tr}(A) = 6$ and $\\det(A) = 9 - 1 = 8$. Solving $\\lambda^2 - 6\\lambda + 8 = (\\lambda - 2)(\\lambda - 4) = 0$ gives eigenvalues $\\lambda = 2$ and $\\lambda = 4$. Either `2` or `4` is accepted.",
+    "detailedSolution": {
+      "approachSummary": "For $A = \\begin{bmatrix} 3 & 1 \\\\ 1 & 3 \\end{bmatrix}$, $\\text{tr}(A) = 6$ and $\\det(A) = 9 - 1 = 8$. Solving $\\lambda^2 - 6\\lambda + 8 = (\\lambda - 2)(\\lambda - 4) = 0$ gives eigenvalues $\\lambda = 2$ and $\\lambda = 4$. Either `2` or `4` is accepted.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Form 2x2 characteristic equation",
+          "content": "$\\lambda^2 - 6\\lambda + 8 = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Extract exact roots",
+          "content": "$(\\lambda - 2)(\\lambda - 4) = 0 \\implies \\lambda \\in \\{2, 4\\}$."
+        }
+      ],
+      "commonPitfalls": [
+        "Adding instead of multiplying diagonal entries in $\\det(A) = 3\\cdot 3 - 1\\cdot 1 = 8$."
+      ],
+      "referenceResponse": 2,
+      "derivedAnswerMatchesReference": true
+    },
+    "difficulty": {
+      "level": "hard",
+      "score": 4,
+      "estimatedSeconds": 180,
+      "rationale": "Tests SVG inline rendering plus disjoint multi-range NAT grading (2 OR 4)."
+    },
+    "answerSeparation": {
+      "officialKeyVerified": true,
+      "officialKeySource": "official_text_layer",
+      "communitySupportUsed": false,
+      "eligibleForOfficialScore": true,
+      "displayBadge": "Official GATE Answer Key"
+    },
+    "clearanceGate": {
+      "permissionStatus": "non_infringing_original_recreation",
+      "permissionReference": "la-pilot-original-demo-v1",
+      "sourceTextBasis": "original_authored",
+      "diagramBasis": "original_redrawn_svg",
+      "explanationBasis": "original_authored_verified",
+      "approvedForProductionMerge": false
+    }
+  },
+  {
+    "overlayVersion": "1.0.0",
+    "questionId": "gate-2026-cs1-q12",
+    "statement": {
+      "markdown": "Consider the real $3 \\times 3$ matrix $A$ initialized below and computed via a diagonal trace accumulator:\n\n```c\nint A[3][3] = {{1, 2, 0}, {0, 3, -1}, {2, 1, 2}};\nint tr = 0;\nfor (int i = 0; i < 3; i++) tr += A[i][i];\n```\n\nWhat is the value of $\\text{tr}(A^T + 2I_3)$?",
+      "sourceMode": "original_rewritten_problem",
+      "hasCodeBlock": true,
+      "hasTable": false
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$12$"
+      },
+      {
+        "id": "B",
+        "text": "$8$"
+      },
+      {
+        "id": "C",
+        "text": "$10$"
+      },
+      {
+        "id": "D",
+        "text": "$6$"
+      }
+    ],
+    "katexValidation": {
+      "engine": "katex",
+      "delimitersNormalized": true,
+      "errorCount": 0,
+      "validatedAt": "2026-12-18T02:17:31.056430+00:00"
+    },
+    "diagram": {
+      "required": false,
+      "dependencyType": "none",
+      "renderMode": "none",
+      "assetPath": null,
+      "inlineSvg": null,
+      "altText": null,
+      "caption": null,
+      "sourcePage": null,
+      "copyrightBasis": "none"
+    },
+    "hint": "Remember $\\text{tr}(A^T) = \\text{tr}(A)$ and trace is linear: $\\text{tr}(X + Y) = \\text{tr}(X) + \\text{tr}(Y)$.",
+    "explanation": "The diagonal of $A$ is $(1, 3, 2)$, so $\\text{tr}(A) = 6$ and $\\text{tr}(A^T) = 6$. Since $\\text{tr}(2I_3) = 2 + 2 + 2 = 6$, we obtain $\\text{tr}(A^T + 2I_3) = 6 + 6 = 12$ (Option **A**).",
+    "detailedSolution": {
+      "approachSummary": "The diagonal of $A$ is $(1, 3, 2)$, so $\\text{tr}(A) = 6$ and $\\text{tr}(A^T) = 6$. Since $\\text{tr}(2I_3) = 2 + 2 + 2 = 6$, we obtain $\\text{tr}(A^T + 2I_3) = 6 + 6 = 12$ (Option **A**).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Trace from loop",
+          "content": "The C loop sums $A[0][0] + A[1][1] + A[2][2] = 1 + 3 + 2 = 6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply linearity and transpose invariance",
+          "content": "$$\\text{tr}(A^T + 2I_3) = \\text{tr}(A) + 2\\,\\text{tr}(I_3) = 6 + 2(3) = 12$$"
+        }
+      ],
+      "commonPitfalls": [
+        "Multiplying $2I_3$ trace as $2$ instead of $2n = 6$."
+      ],
+      "referenceResponse": "A",
+      "derivedAnswerMatchesReference": true
+    },
+    "difficulty": {
+      "level": "easy",
+      "score": 2,
+      "estimatedSeconds": 90,
+      "rationale": "1-mark trace linearity check over a 3x3 array."
+    },
+    "answerSeparation": {
+      "officialKeyVerified": true,
+      "officialKeySource": "official_text_layer",
+      "communitySupportUsed": false,
+      "eligibleForOfficialScore": true,
+      "displayBadge": "Official GATE Answer Key"
+    },
+    "clearanceGate": {
+      "permissionStatus": "non_infringing_original_recreation",
+      "permissionReference": "la-pilot-original-demo-v1",
+      "sourceTextBasis": "original_authored",
+      "diagramBasis": "none",
+      "explanationBasis": "original_authored_verified",
+      "approvedForProductionMerge": false
+    }
+  },
+  {
+    "overlayVersion": "1.0.0",
+    "questionId": "gate-2026-cs1-q20",
+    "statement": {
+      "markdown": "A $4 \\times 5$ real matrix $A$ is reduced to Row Echelon Form, yielding the structural profile below:\n\n| Metric | Value |\n|---|---|\n| Rows ($m$) | $4$ |\n| Columns ($n$) | $5$ |\n| Non-zero pivots ($r$) | $3$ |\n\nWhich of the following statements MUST be true?",
+      "sourceMode": "original_rewritten_problem",
+      "hasCodeBlock": false,
+      "hasTable": true
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{rank}(A^T A) = 4$"
+      },
+      {
+        "id": "B",
+        "text": "$\\dim(\\text{Null}(A)) = 2$"
+      },
+      {
+        "id": "C",
+        "text": "$A$ has full row rank"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{rank}(A^T) = 3$"
+      }
+    ],
+    "katexValidation": {
+      "engine": "katex",
+      "delimitersNormalized": true,
+      "errorCount": 0,
+      "validatedAt": "2026-12-18T02:17:31.062821+00:00"
+    },
+    "diagram": {
+      "required": false,
+      "dependencyType": "none",
+      "renderMode": "none",
+      "assetPath": null,
+      "inlineSvg": null,
+      "altText": null,
+      "caption": null,
+      "sourcePage": null,
+      "copyrightBasis": "none"
+    },
+    "hint": "Use $\\text{rank}(A) = r = 3$, Rank-Nullity ($r + \\text{nullity}(A) = n$), and $\\text{rank}(A^T A) = \\text{rank}(A)$.",
+    "explanation": "Here $\\text{rank}(A) = 3$. By Rank-Nullity, $\\dim(\\text{Null}(A)) = 5 - 3 = 2$ (B true). Row rank equals column rank, so $\\text{rank}(A^T) = 3$ (D true). Over $\\mathbb{R}$, $\\text{rank}(A^T A) = 3 \\ne 4$ (A false), and full row rank would require $r = 4$ (C false).",
+    "detailedSolution": {
+      "approachSummary": "Here $\\text{rank}(A) = 3$. By Rank-Nullity, $\\dim(\\text{Null}(A)) = 5 - 3 = 2$ (B true). Row rank equals column rank, so $\\text{rank}(A^T) = 3$ (D true). Over $\\mathbb{R}$, $\\text{rank}(A^T A) = 3 \\ne 4$ (A false), and full row rank would require $r = 4$ (C false).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Extract rank from pivots",
+          "content": "Three non-zero pivots imply $\\text{rank}(A) = \\text{rank}(A^T) = \\text{rank}(A^T A) = 3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute nullspace dimension",
+          "content": "Columns $n = 5$, so $\\dim(\\text{Null}(A)) = 5 - 3 = 2$."
+        }
+      ],
+      "commonPitfalls": [
+        "Subtracting rank from row count $m = 4$ instead of column count $n = 5$."
+      ],
+      "referenceResponse": [
+        "B",
+        "D"
+      ],
+      "derivedAnswerMatchesReference": true
+    },
+    "difficulty": {
+      "level": "medium",
+      "score": 3,
+      "estimatedSeconds": 120,
+      "rationale": "1-mark MSQ verifying rank-nullity and Gram rank invariants."
+    },
+    "answerSeparation": {
+      "officialKeyVerified": true,
+      "officialKeySource": "official_text_layer",
+      "communitySupportUsed": false,
+      "eligibleForOfficialScore": true,
+      "displayBadge": "Official GATE Answer Key"
+    },
+    "clearanceGate": {
+      "permissionStatus": "non_infringing_original_recreation",
+      "permissionReference": "la-pilot-original-demo-v1",
+      "sourceTextBasis": "original_authored",
+      "diagramBasis": "none",
+      "explanationBasis": "original_authored_verified",
+      "approvedForProductionMerge": false
+    }
+  },
+  {
+    "overlayVersion": "1.0.0",
+    "questionId": "gate-2026-cs2-q31",
+    "statement": {
+      "markdown": "Consider the consistent upper-triangular system $Ux = b$ summarized below:\n\n| Equation | $x$ | $y$ | $z$ | RHS ($b$) |\n|---|---:|---:|---:|---:|\n| Row 1 | $1$ | $1$ | $1$ | $10$ |\n| Row 2 | $0$ | $2$ | $1$ | $14$ |\n| Row 3 | $0$ | $0$ | $3$ | $12$ |\n\nUsing back-substitution (`z -> y -> x`), compute the value of $2x + 2y + 3z$.",
+      "sourceMode": "original_rewritten_problem",
+      "hasCodeBlock": false,
+      "hasTable": true
+    },
+    "options": [],
+    "katexValidation": {
+      "engine": "katex",
+      "delimitersNormalized": true,
+      "errorCount": 0,
+      "validatedAt": "2026-12-18T02:17:31.062821+00:00"
+    },
+    "diagram": {
+      "required": false,
+      "dependencyType": "none",
+      "renderMode": "none",
+      "assetPath": null,
+      "inlineSvg": null,
+      "altText": null,
+      "caption": null,
+      "sourcePage": null,
+      "copyrightBasis": "none"
+    },
+    "hint": "Solve from Row 3 upward: first find $z$, substitute into Row 2 for $y$, then Row 1 for $x$.",
+    "explanation": "From Row 3, $3z = 12 \\implies z = 4$. From Row 2, $2y + 4 = 14 \\implies y = 5$. From Row 1, $x + 5 + 4 = 10 \\implies x = 1$. Hence $2x + 2y + 3z = 2(1) + 2(5) + 3(4) = 24$.",
+    "detailedSolution": {
+      "approachSummary": "From Row 3, $3z = 12 \\implies z = 4$. From Row 2, $2y + 4 = 14 \\implies y = 5$. From Row 1, $x + 5 + 4 = 10 \\implies x = 1$. Hence $2x + 2y + 3z = 2(1) + 2(5) + 3(4) = 24$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Solve for z and y",
+          "content": "$z = 12/3 = 4$, then $2y = 14 - 4 = 10 \\implies y = 5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for x and evaluate linear form",
+          "content": "$x = 10 - 5 - 4 = 1$, giving $2(1) + 2(5) + 3(4) = 2 + 10 + 12 = 24$."
+        }
+      ],
+      "commonPitfalls": [
+        "Forgetting to substitute already solved variables during back-substitution."
+      ],
+      "referenceResponse": 24,
+      "derivedAnswerMatchesReference": true
+    },
+    "difficulty": {
+      "level": "hard",
+      "score": 4,
+      "estimatedSeconds": 150,
+      "rationale": "Tabular upper-triangular back-substitution + linear functional evaluation."
+    },
+    "answerSeparation": {
+      "officialKeyVerified": true,
+      "officialKeySource": "official_text_layer",
+      "communitySupportUsed": false,
+      "eligibleForOfficialScore": true,
+      "displayBadge": "Official GATE Answer Key"
+    },
+    "clearanceGate": {
+      "permissionStatus": "non_infringing_original_recreation",
+      "permissionReference": "la-pilot-original-demo-v1",
+      "sourceTextBasis": "original_authored",
+      "diagramBasis": "none",
+      "explanationBasis": "original_authored_verified",
+      "approvedForProductionMerge": false
+    }
+  },
+  {
+    "overlayVersion": "1.0.0",
+    "questionId": "gate-2026-cs2-q62",
+    "statement": {
+      "markdown": "Let $A$ be an arbitrary $3 \\times 3$ real matrix satisfying $\\det(A) = 4$. Compute the exact value of $3\\,\\det(\\text{adj}(A))$.",
+      "sourceMode": "original_rewritten_problem",
+      "hasCodeBlock": false,
+      "hasTable": false
+    },
+    "options": [],
+    "katexValidation": {
+      "engine": "katex",
+      "delimitersNormalized": true,
+      "errorCount": 0,
+      "validatedAt": "2026-12-18T02:17:31.062821+00:00"
+    },
+    "diagram": {
+      "required": false,
+      "dependencyType": "none",
+      "renderMode": "none",
+      "assetPath": null,
+      "inlineSvg": null,
+      "altText": null,
+      "caption": null,
+      "sourcePage": null,
+      "copyrightBasis": "none"
+    },
+    "hint": "Use $\\det(\\text{adj}(A)) = (\\det(A))^{n - 1}$ for an $n \\times n$ matrix.",
+    "explanation": "For order $n = 3$, $\\det(\\text{adj}(A)) = 4^{3 - 1} = 16$. Scaling that determinant by $3$ yields $3 \\times 16 = 48$.",
+    "detailedSolution": {
+      "approachSummary": "For order $n = 3$, $\\det(\\text{adj}(A)) = 4^{3 - 1} = 16$. Scaling that determinant by $3$ yields $3 \\times 16 = 48$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute adjoint determinant",
+          "content": "With $n = 3$, $\\det(\\text{adj}(A)) = (\\det(A))^{2} = 4^2 = 16$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Scale outside determinant",
+          "content": "$3\\,\\det(\\text{adj}(A)) = 3 \\times 16 = 48$ (distinguish $3\\det(M)$ from $\\det(3M) = 3^3 \\det(M)$)."
+        }
+      ],
+      "commonPitfalls": [
+        "Confusing $3\\,\\det(\\text{adj}(A))$ with $\\det(3\\,\\text{adj}(A)) = 3^3 \\cdot 16$."
+      ],
+      "referenceResponse": 48,
+      "derivedAnswerMatchesReference": true
+    },
+    "difficulty": {
+      "level": "medium",
+      "score": 3,
+      "estimatedSeconds": 120,
+      "rationale": "2-mark NAT checking adjoint determinant power rule."
+    },
+    "answerSeparation": {
+      "officialKeyVerified": true,
+      "officialKeySource": "official_text_layer",
+      "communitySupportUsed": false,
+      "eligibleForOfficialScore": true,
+      "displayBadge": "Official GATE Answer Key"
+    },
+    "clearanceGate": {
+      "permissionStatus": "non_infringing_original_recreation",
+      "permissionReference": "la-pilot-original-demo-v1",
+      "sourceTextBasis": "original_authored",
+      "diagramBasis": "none",
+      "explanationBasis": "original_authored_verified",
+      "approvedForProductionMerge": false
+    }
+  }
+]

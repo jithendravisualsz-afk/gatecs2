@@ -1,0 +1,14 @@
+# Tested Python runtime dependencies for gate-collection canonical batch pipeline (Python 3.12)
+pymupdf==2.2
+jsonschema==4.26.0
+
+# Tested dependencies used by earlier audit/reconciliation scripts in scripts/
+numpy==2.4.1
+scikit-learn==1.8.0
+requests==2.32.5
+
+# Tested local OCR pilot dependencies
+rapidocr-onnxruntime==1.4.4
+opencv-python==5.1.0.95
+pyclipper==1.4.0
+shapely==2.2.0

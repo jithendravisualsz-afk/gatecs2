@@ -1,0 +1,3 @@
+# Keep private local study overlays & PDF diagram crops outside Git tracking
+private-study/
+**/private-study/

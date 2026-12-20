@@ -1,18 +1,54 @@
 import React from 'react';
+import { sanitizeSvgMarkup } from '../utils/svgSanitizer';
 
-export function TopicDiagram({ kind, caption }) {
+export function TopicDiagram({ kind, diagram, caption }) {
+  const effectiveKind = kind || (typeof diagram === 'string' && !diagram.trim().startsWith('<svg') ? diagram : diagram?.kind);
+  const rawInlineSvg =
+    (typeof diagram === 'string' && diagram.trim().startsWith('<svg') ? diagram : null) ||
+    diagram?.inlineSvg ||
+    diagram?.svg ||
+    null;
+  const assetUrl = typeof diagram === 'object' ? diagram?.assetUrl || diagram?.assetPath || null : null;
+  const effectiveCaption = caption || (typeof diagram === 'object' ? diagram?.caption : undefined);
+  const altText = (typeof diagram === 'object' ? diagram?.altText : undefined) || effectiveCaption || 'Question diagram';
+
+  const sanitized = rawInlineSvg ? sanitizeSvgMarkup(rawInlineSvg) : null;
+
   return (
     <figure className="my-5 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/70 p-4">
       <div className="flex justify-center overflow-x-auto">
-        {kind === 'mux-4to1' && <Mux4To1Svg />}
-        {kind === 'decoder-2to4' && <Decoder2To4Svg />}
-        {kind === 'full-adder' && <FullAdderSvg />}
-        {kind === 'kmap-3var' && <Kmap3VarSvg />}
-        {kind === 'eigen-transform' && <EigenTransformSvg />}
+        {assetUrl ? (
+          <img
+            src={assetUrl}
+            alt={altText}
+            className="max-w-full max-h-96 h-auto rounded border border-slate-200 dark:border-slate-700 bg-white p-2 object-contain"
+          />
+        ) : rawInlineSvg ? (
+          sanitized?.valid ? (
+            <div
+              role="img"
+              aria-label={altText}
+              className="w-full max-w-md [&>svg]:w-full [&>svg]:h-auto text-slate-800 dark:text-slate-100"
+              dangerouslySetInnerHTML={{ __html: sanitized.svg }}
+            />
+          ) : (
+            <div className="text-xs text-amber-700 dark:text-amber-300 px-3 py-2 rounded border border-amber-200 dark:border-amber-900/60">
+              Diagram unavailable ({sanitized?.error || 'invalid SVG'}).
+            </div>
+          )
+        ) : (
+          <>
+            {effectiveKind === 'mux-4to1' && <Mux4To1Svg />}
+            {effectiveKind === 'decoder-2to4' && <Decoder2To4Svg />}
+            {effectiveKind === 'full-adder' && <FullAdderSvg />}
+            {effectiveKind === 'kmap-3var' && <Kmap3VarSvg />}
+            {effectiveKind === 'eigen-transform' && <EigenTransformSvg />}
+          </>
+        )}
       </div>
-      {caption && (
+      {effectiveCaption && (
         <figcaption className="mt-3 text-center text-xs text-slate-500 dark:text-slate-400">
-          {caption}
+          {effectiveCaption}
         </figcaption>
       )}
     </figure>

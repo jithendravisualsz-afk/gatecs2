@@ -1,0 +1,47 @@
+{
+  "totalRecords": 1985,
+  "dimensions": {
+    "metadataAndTaxonomy": {
+      "schemaValid": 1985,
+      "taxonomyAssignedGateos": 1949,
+      "distinctGateosTopicsCovered": "72 / 72",
+      "uncoveredTopics": [],
+      "legacyOutOfSyllabus": {
+        "software-engineering": 25,
+        "web-technology": 3,
+        "numerical-methods": 6
+      },
+      "unclassifiedRemaining": 2
+    },
+    "answerVerification": {
+      "officiallyVerifiedTotal": 1625,
+      "officialTextLayer": 1235,
+      "ocrVisuallyVerified": 195,
+      "officialTextAndGreenTickPixel": 195,
+      "noOfficialKeyPublished2007_2011": 360,
+      "communitySupported2007_2011SeparateFromOfficial": 360
+    },
+    "diagramDependencies": {
+      "noDiagramRequired": 1730,
+      "rasterDiagramExtractionRequired": 135,
+      "vectorDiagramDetected": 38
+    },
+    "redistributionAndLinkFallback": {
+      "permissionStatusUnresolved": 1985,
+      "canPublishTextOrDiagramsInline": 0,
+      "officialPaperUrlPresent": 1985,
+      "exactPageLocatorPresent": 1985,
+      "urlHostBreakdown": {
+        "officialOrganizerOrWaybackPdfUrl": 1105,
+        "organizerDriveArchiveBundleUrl": 880
+      },
+      "fallbackRecommendation": "Without open redistribution clearance, GATEOS may safely store and display public metadata (year, session, question number, marks, subject/chapter/topic taxonomy, official answer rules/scoring) paired with official PDF links and #page=N locators as an index-only reference, while keeping full verbatim stems, options, diagrams, and third-party explanations withheld/gated behind licensing clearance."
+    }
+  },
+  "readinessTiers": {
+    "tier1_metadata_and_key_ready_pending_redistribution_or_link_fallback": 1442,
+    "tier2_key_verified_diagram_extraction_required": 167,
+    "tier3_legacy_out_of_gateos_syllabus": 30,
+    "tier4_no_official_key_community_support_only": 346
+  }
+}

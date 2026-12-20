@@ -1,0 +1,66 @@
+[
+  {
+    "year": 2026,
+    "session": "CS1",
+    "set_label": "Set 1",
+    "expected_count": 65,
+    "paper_path": "documents/2026-paper-CS1.pdf",
+    "key_path": "documents/2026-key-CS1_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "session": "CS2",
+    "set_label": "Set 2",
+    "expected_count": 65,
+    "paper_path": "documents/2026-paper-CS2.pdf",
+    "key_path": "documents/2026-key-CS2_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "session": "CS1",
+    "set_label": "Set 1",
+    "expected_count": 65,
+    "paper_path": "documents/2025-paper-CS12025.pdf",
+    "key_path": "documents/2025-key-CS1_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "session": "CS2",
+    "set_label": "Set 2",
+    "expected_count": 65,
+    "paper_path": "documents/2025-paper-CS22025.pdf",
+    "key_path": "documents/2025-key-CS2_Keys.pdf"
+  },
+  {
+    "year": 2024,
+    "session": "CS1",
+    "set_label": "Set 1",
+    "expected_count": 65,
+    "paper_path": "documents/2024-paper-CS124S5.pdf",
+    "key_path": "documents/2024-key-CS1FinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "session": "CS2",
+    "set_label": "Set 2",
+    "expected_count": 65,
+    "paper_path": "documents/2024-paper-CS224S6.pdf",
+    "key_path": "documents/2024-key-CS2FinalAnswerKey.pdf"
+  },
+  {
+    "year": 2023,
+    "session": "CS",
+    "set_label": "Standard Set",
+    "expected_count": 65,
+    "paper_path": "documents/2023-paper-cs_2023.pdf",
+    "key_path": "documents/2023-key-CS_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2022,
+    "session": "CS",
+    "set_label": "Standard Set",
+    "expected_count": 65,
+    "paper_path": "documents/2022-paper-cs_2022.pdf",
+    "key_path": "documents/2022-key-cs_2022.pdf"
+  }
+]

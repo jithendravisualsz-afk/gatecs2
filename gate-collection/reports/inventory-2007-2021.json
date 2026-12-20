@@ -1,0 +1,428 @@
+{
+  "range": "2007-2021",
+  "bulkArchive": {
+    "folderUrl": "https://drive.google.com/drive/folders/1sV6FgtOUDl_PGjc36Zdc0eJwK1zZ_2OF",
+    "csZipUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+    "note": "2007–2025 official bulk link, automated binary download disallowed"
+  },
+  "summary": {
+    "complete_local_files": 16,
+    "expected_year_sessions": 22,
+    "paper_present_key_missing": 1,
+    "paper_present_no_official_key_published": 5
+  },
+  "missingPapersCount": 0,
+  "missingExpectedKeysCount": 1,
+  "entries": [
+    {
+      "year": 2021,
+      "set": "Set 1",
+      "expectedQuestions": 65,
+      "localPapers": [
+        "documents/2021-paper-cs_2021.pdf"
+      ],
+      "localKeys": [
+        "documents/2021-key-cs_merged_2021.pdf"
+      ],
+      "keyExpectation": "separate_merged_scan",
+      "paperPresent": true,
+      "keyPresent": true,
+      "status": "complete_local_files",
+      "officialPaperUrls": [
+        "https://gate2026.iitg.ac.in/doc/download/2021/cs_2021.pdf"
+      ],
+      "officialKeyUrls": [
+        "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/cs_merged_2021.pdf"
+      ]
+    },
+    {
+      "year": 2021,
+      "set": "Set 2",
+      "expectedQuestions": 65,
+      "localPapers": [
+        "documents/2021-paper-cs_2021.pdf"
+      ],
+      "localKeys": [
+        "documents/2021-key-cs_merged_2021.pdf"
+      ],
+      "keyExpectation": "separate_merged_scan",
+      "paperPresent": true,
+      "keyPresent": true,
+      "status": "complete_local_files",
+      "officialPaperUrls": [
+        "https://gate2026.iitg.ac.in/doc/download/2021/cs_2021.pdf"
+      ],
+      "officialKeyUrls": [
+        "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/cs_merged_2021.pdf"
+      ]
+    },
+    {
+      "year": 2020,
+      "set": "Standard Set",
+      "expectedQuestions": 65,
+      "localPapers": [
+        "documents/2020-paper-cs_2020.pdf"
+      ],
+      "localKeys": [],
+      "keyExpectation": "embedded_in_paper",
+      "paperPresent": true,
+      "keyPresent": true,
+      "status": "complete_local_files",
+      "officialPaperUrls": [
+        "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf"
+      ],
+      "officialKeyUrls": []
+    },
+    {
+      "year": 2019,
+      "set": "Standard Set",
+      "expectedQuestions": 65,
+      "localPapers": [
+        "documents/2019-paper-cs_2019.pdf"
+      ],
+      "localKeys": [],
+      "keyExpectation": "embedded_in_paper",
+      "paperPresent": true,
+      "keyPresent": true,
+      "status": "complete_local_files",
+      "officialPaperUrls": [
+        "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf"
+      ],
+      "officialKeyUrls": []
+    },
+    {
+      "year": 2018,
+      "set": "Standard Set",
+      "expectedQuestions": 65,
+      "localPapers": [
+        "documents/2018-paper-CS2018.pdf"
+      ],
+      "localKeys": [],
+      "keyExpectation": "embedded_in_paper",
+      "paperPresent": true,
+      "keyPresent": true,
+      "status": "complete_local_files",
+      "officialPaperUrls": [
+        "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf"
+      ],
+      "officialKeyUrls": []
+    },
+    {
+      "year": 2017,
+      "set": "Set 1",
+      "expectedQuestions": 65,
+      "localPapers": [
+        "documents/2017-paper-CS1.pdf"
+      ],
+      "localKeys": [
+        "documents/2017-key-Set1-CS1.pdf"
+      ],
+      "keyExpectation": "separate_key_expected",
+      "paperPresent": true,
+      "keyPresent": true,
+      "status": "complete_local_files",
+      "officialPaperUrls": [
+        "https://web.archive.org/web/20170712112248id_/http://www.gate.iitg.ac.in:80/2017questions/CS1.pdf"
+      ],
+      "officialKeyUrls": [
+        "https://web.archive.org/web/20170712112242id_/http://www.gate.iitg.ac.in:80/2017answers/CS1.pdf"
+      ]
+    },
+    {
+      "year": 2017,
+      "set": "Set 2",
+      "expectedQuestions": 65,
+      "localPapers": [
+        "documents/2017-paper-CS2-2017.pdf"
+      ],
+      "localKeys": [
+        "documents/2017-key-Set2-CS2.pdf"
+      ],
+      "keyExpectation": "separate_key_expected",
+      "paperPresent": true,
+      "keyPresent": true,
+      "status": "complete_local_files",
+      "officialPaperUrls": [
+        "https://web.archive.org/web/20170712121146id_/http://www.gate.iitg.ac.in:80/2017questions/CS2.pdf"
+      ],
+      "officialKeyUrls": [
+        "https://web.archive.org/web/20170709083153id_/http://www.gate.iitg.ac.in:80/2017answers/CS2.pdf"
+      ]
+    },
+    {
+      "year": 2016,
+      "set": "Set 1",
+      "expectedQuestions": 65,
+      "localPapers": [
+        "documents/2016-paper-CS2016.pdf"
+      ],
+      "localKeys": [
+        "documents/2016-key-Set1-CS-1_AnsKey.pdf"
+      ],
+      "keyExpectation": "separate_key_expected",
+      "paperPresent": true,
+      "keyPresent": true,
+      "status": "complete_local_files",
+      "officialPaperUrls": [
+        "https://web.archive.org/web/20170807161437id_/http://www.gate.iisc.ac.in:80/GATE2016questions/S5_CS.pdf"
+      ],
+      "officialKeyUrls": [
+        "https://web.archive.org/web/20170809201103id_/http://www.gate.iisc.ac.in:80/GATE2016_ans_keys_final/CS-1_AnsKey.pdf"
+      ]
+    },
+    {
+      "year": 2016,
+      "set": "Set 2",
+      "expectedQuestions": 65,
+      "localPapers": [
+        "documents/2016-paper-CS2016.pdf"
+      ],
+      "localKeys": [
+        "documents/2016-key-Set2-CS-2_AnsKey.pdf"
+      ],
+      "keyExpectation": "separate_key_expected",
+      "paperPresent": true,
+      "keyPresent": true,
+      "status": "complete_local_files",
+      "officialPaperUrls": [
+        "https://web.archive.org/web/20170807161443id_/http://www.gate.iisc.ac.in:80/GATE2016questions/S6_CS.pdf"
+      ],
+      "officialKeyUrls": [
+        "https://web.archive.org/web/20170809143304id_/http://www.gate.iisc.ac.in:80/GATE2016_ans_keys_final/CS-2_AnsKey.pdf"
+      ]
+    },
+    {
+      "year": 2015,
+      "set": "Set 1",
+      "expectedQuestions": 65,
+      "localPapers": [
+        "documents/2015-paper-CS2015.pdf"
+      ],
+      "localKeys": [],
+      "keyExpectation": "embedded_in_paper",
+      "paperPresent": true,
+      "keyPresent": true,
+      "status": "complete_local_files",
+      "officialPaperUrls": [
+        "https://web.archive.org/web/20150403235430id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/CS_S05.pdf"
+      ],
+      "officialKeyUrls": []
+    },
+    {
+      "year": 2015,
+      "set": "Set 2",
+      "expectedQuestions": 65,
+      "localPapers": [
+        "documents/2015-paper-CS2015.pdf"
+      ],
+      "localKeys": [],
+      "keyExpectation": "embedded_in_paper",
+      "paperPresent": true,
+      "keyPresent": true,
+      "status": "complete_local_files",
+      "officialPaperUrls": [
+        "https://web.archive.org/web/20150411235410id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/CS_S06.pdf"
+      ],
+      "officialKeyUrls": []
+    },
+    {
+      "year": 2015,
+      "set": "Set 3",
+      "expectedQuestions": 65,
+      "localPapers": [
+        "documents/2015-paper-CS2015.pdf"
+      ],
+      "localKeys": [],
+      "keyExpectation": "embedded_in_paper",
+      "paperPresent": true,
+      "keyPresent": true,
+      "status": "complete_local_files",
+      "officialPaperUrls": [
+        "https://web.archive.org/web/20150501050336id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/CS_S07.pdf"
+      ],
+      "officialKeyUrls": []
+    },
+    {
+      "year": 2014,
+      "set": "Set 1",
+      "expectedQuestions": 65,
+      "localPapers": [
+        "documents/2014-paper-cs_2014.pdf"
+      ],
+      "localKeys": [
+        "documents/2014-key-CS01_2014.pdf"
+      ],
+      "keyExpectation": "separate_key_partial_cs1_cs2",
+      "paperPresent": true,
+      "keyPresent": true,
+      "status": "complete_local_files",
+      "officialPaperUrls": [
+        "https://web.archive.org/web/20140912084216id_/http://gate.iitk.ac.in:80/GATE2015/docs/QP2014/CS01_2014.pdf"
+      ],
+      "officialKeyUrls": [
+        "https://web.archive.org/web/20181024022845id_/http://gate.iitk.ac.in:80/GATE2015/docs/KEYS2014/CS01_2014.pdf"
+      ]
+    },
+    {
+      "year": 2014,
+      "set": "Set 2",
+      "expectedQuestions": 65,
+      "localPapers": [
+        "documents/2014-paper-cs_2014.pdf"
+      ],
+      "localKeys": [
+        "documents/2014-key-CS02_2014.pdf"
+      ],
+      "keyExpectation": "separate_key_partial_cs1_cs2",
+      "paperPresent": true,
+      "keyPresent": true,
+      "status": "complete_local_files",
+      "officialPaperUrls": [
+        "https://web.archive.org/web/20140801034525id_/http://gate.iitk.ac.in:80/GATE2015/docs/QP2014/CS02_2014.pdf"
+      ],
+      "officialKeyUrls": [
+        "https://web.archive.org/web/20141114032315id_/http://gate.iitk.ac.in:80/GATE2015/docs/KEYS2014/CS02_2014.pdf"
+      ]
+    },
+    {
+      "year": 2014,
+      "set": "Set 3",
+      "expectedQuestions": 65,
+      "localPapers": [
+        "documents/2014-paper-cs_2014.pdf"
+      ],
+      "localKeys": [],
+      "keyExpectation": "separate_key_partial_cs1_cs2",
+      "paperPresent": true,
+      "keyPresent": false,
+      "status": "paper_present_key_missing",
+      "officialPaperUrls": [
+        "https://web.archive.org/web/20140912084227id_/http://gate.iitk.ac.in:80/GATE2015/docs/QP2014/CS03_2014.pdf"
+      ],
+      "officialKeyUrls": []
+    },
+    {
+      "year": 2013,
+      "set": "Standard Set",
+      "expectedQuestions": 65,
+      "localPapers": [
+        "documents/2013-paper-CS2013.pdf"
+      ],
+      "localKeys": [
+        "documents/2013-key-StandardSet-CS.pdf"
+      ],
+      "keyExpectation": "separate_key_expected",
+      "paperPresent": true,
+      "keyPresent": true,
+      "status": "complete_local_files",
+      "officialPaperUrls": [
+        "https://web.archive.org/web/20220818084551id_/https://gate.iitk.ac.in/doc/papers/2013/cs_2013.pdf"
+      ],
+      "officialKeyUrls": [
+        "https://web.archive.org/web/20141021113945id_/http://gate.iitk.ac.in:80/GATE2015/docs/KEYS2013/CS.pdf"
+      ]
+    },
+    {
+      "year": 2012,
+      "set": "Standard Set",
+      "expectedQuestions": 65,
+      "localPapers": [
+        "documents/2012-paper-CS2012.pdf"
+      ],
+      "localKeys": [],
+      "keyExpectation": "embedded_in_paper",
+      "paperPresent": true,
+      "keyPresent": true,
+      "status": "complete_local_files",
+      "officialPaperUrls": [
+        "https://web.archive.org/web/20220810084103id_/https://gate.iitk.ac.in/doc/papers/2012/cs_2012.pdf"
+      ],
+      "officialKeyUrls": []
+    },
+    {
+      "year": 2011,
+      "set": "Standard Set",
+      "expectedQuestions": 65,
+      "localPapers": [
+        "documents/2011-paper-cs_2011.pdf"
+      ],
+      "localKeys": [],
+      "keyExpectation": "no_official_key_published",
+      "paperPresent": true,
+      "keyPresent": null,
+      "status": "paper_present_no_official_key_published",
+      "officialPaperUrls": [
+        "https://web.archive.org/web/20220204093545id_/https://gate.iitkgp.ac.in/documents/gatepapers/2011/cs_2011.pdf"
+      ],
+      "officialKeyUrls": []
+    },
+    {
+      "year": 2010,
+      "set": "Standard Set",
+      "expectedQuestions": 65,
+      "localPapers": [
+        "documents/2010-paper-CS2010.pdf"
+      ],
+      "localKeys": [],
+      "keyExpectation": "no_official_key_published",
+      "paperPresent": true,
+      "keyPresent": null,
+      "status": "paper_present_no_official_key_published",
+      "officialPaperUrls": [
+        "https://web.archive.org/web/20220818072321id_/https://gate.iitk.ac.in/doc/papers/2010/cs_2010.pdf"
+      ],
+      "officialKeyUrls": []
+    },
+    {
+      "year": 2009,
+      "set": "Standard Set",
+      "expectedQuestions": 60,
+      "localPapers": [
+        "documents/2009-paper-CS2009.pdf"
+      ],
+      "localKeys": [],
+      "keyExpectation": "no_official_key_published",
+      "paperPresent": true,
+      "keyPresent": null,
+      "status": "paper_present_no_official_key_published",
+      "officialPaperUrls": [
+        "https://web.archive.org/web/20230405035655id_/https://gate.iitkgp.ac.in/documents/gatepapers/2009/cs_2009.pdf"
+      ],
+      "officialKeyUrls": []
+    },
+    {
+      "year": 2008,
+      "set": "Standard Set",
+      "expectedQuestions": 85,
+      "localPapers": [
+        "documents/2008-paper-CS2008.pdf"
+      ],
+      "localKeys": [],
+      "keyExpectation": "no_official_key_published",
+      "paperPresent": true,
+      "keyPresent": null,
+      "status": "paper_present_no_official_key_published",
+      "officialPaperUrls": [
+        "https://web.archive.org/web/20230405041818id_/https://gate.iitkgp.ac.in/documents/gatepapers/2008/cs_2008.pdf"
+      ],
+      "officialKeyUrls": []
+    },
+    {
+      "year": 2007,
+      "set": "Standard Set",
+      "expectedQuestions": 85,
+      "localPapers": [
+        "documents/2007-paper-CS2007.pdf"
+      ],
+      "localKeys": [],
+      "keyExpectation": "no_official_key_published",
+      "paperPresent": true,
+      "keyPresent": null,
+      "status": "paper_present_no_official_key_published",
+      "officialPaperUrls": [
+        "https://web.archive.org/web/20230405012902id_/https://gate.iitkgp.ac.in/documents/gatepapers/2007/cs_2007.pdf"
+      ],
+      "officialKeyUrls": []
+    }
+  ]
+}

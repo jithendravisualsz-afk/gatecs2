@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gateos.local/schemas/canonical-question-schema.json",
+  "title": "GATEOS Canonical Question Record",
+  "description": "Canonical schema compatible with GATECS QuestionEngine.jsx and gateScoring.js, preserving official source provenance while separating verification state from redistribution permissions.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "subjectId",
+    "chapterId",
+    "topicId",
+    "type",
+    "marks",
+    "year",
+    "session",
+    "verifiedPyq",
+    "isSample",
+    "sourceLabel",
+    "statement",
+    "options",
+    "correctAnswer",
+    "official",
+    "source",
+    "assets",
+    "verification",
+    "redistribution"
+  ],
+  "properties": {
+    "schemaVersion": { "type": "string", "const": "1.0.0" },
+    "id": { "type": "string", "pattern": "^gate-\\d{4}-cs\\d*-q\\d{2}$" },
+    "subjectId": { "type": ["string", "null"] },
+    "chapterId": { "type": ["string", "null"] },
+    "topicId": { "type": ["string", "null"] },
+    "type": { "type": ["string", "null"], "enum": ["MCQ", "MSQ", "NAT", null] },
+    "marks": { "type": ["integer", "null"], "enum": [1, 2, null] },
+    "year": { "type": "integer" },
+    "session": { "type": "string" },
+    "verifiedPyq": { "type": "boolean" },
+    "isSample": { "type": "boolean", "const": false },
+    "sourceLabel": { "type": "string" },
+    "title": { "type": ["string", "null"] },
+    "statement": {
+      "type": ["string", "null"],
+      "description": "Must remain null until redistribution permission for official/third-party text is resolved."
+    },
+    "options": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "text"],
+        "properties": {
+          "id": { "type": "string", "enum": ["A", "B", "C", "D"] },
+          "text": { "type": ["string", "null"] },
+          "archiveOrderedHash": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "correctAnswer": {
+      "oneOf": [
+        { "type": "string", "enum": ["A", "B", "C", "D"] },
+        { "type": "array", "items": { "type": "string", "enum": ["A", "B", "C", "D"] }, "minItems": 1 },
+        { "type": "number" },
+        { "type": "null" }
+      ]
+    },
+    "minAnswer": { "type": ["number", "null"] },
+    "maxAnswer": { "type": ["number", "null"] },
+    "tolerance": { "type": ["number", "null"] },
+    "diagram": { "type": ["string", "null"] },
+    "hint": { "type": ["string", "null"] },
+    "explanation": { "type": ["string", "null"] },
+    "official": {
+      "type": "object",
+      "required": ["exam", "branch", "paper", "setLabel", "section", "officialNumber", "officialKeyRaw", "answerRule"],
+      "properties": {
+        "exam": { "type": "string" },
+        "branch": { "type": "string" },
+        "paper": { "type": "string" },
+        "setLabel": { "type": "string" },
+        "section": { "type": ["string", "null"] },
+        "officialNumber": { "type": "integer", "minimum": 1, "maximum": 85 },
+        "sectionQuestionNumber": { "type": ["integer", "null"] },
+        "archiveNumber": { "type": ["integer", "null"] },
+        "archiveId": { "type": ["string", "null"] },
+        "cacheFile": { "type": ["string", "null"] },
+        "cacheId": { "type": ["integer", "string", "null"] },
+        "officialKeyRaw": { "type": ["string", "null"] },
+        "answerRule": { "type": ["object", "null"] }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["paperId", "paperUrl", "paperPath", "paperSha256", "paperPage", "paperPages", "contentLocator", "keyId", "keyUrl", "keyPath", "keySha256", "keyPage", "officialSessionNumber"],
+      "properties": {
+        "paperId": { "type": "string" },
+        "paperUrl": { "type": "string" },
+        "paperPath": { "type": "string" },
+        "paperSha256": { "type": "string" },
+        "paperPage": { "type": ["integer", "null"], "minimum": 1 },
+        "paperPages": { "type": "array", "items": { "type": "integer" } },
+        "contentLocator": { "type": "string" },
+        "keyId": { "type": "string" },
+        "keyUrl": { "type": "string" },
+        "keyPath": { "type": "string" },
+        "keySha256": { "type": "string" },
+        "keyPage": { "type": ["integer", "null"], "minimum": 1 },
+        "officialSessionNumber": { "type": ["integer", "null"] }
+      }
+    },
+    "assets": {
+      "type": "object",
+      "required": ["hasRasterDiagram", "rasterImageCount", "rasterImageNames", "hasFigureCue", "diagramExtractionRequired", "thirdPartyImageRefs"],
+      "properties": {
+        "hasRasterDiagram": { "type": "boolean" },
+        "rasterImageCount": { "type": "integer", "minimum": 0 },
+        "rasterImageNames": { "type": "array", "items": { "type": "string" } },
+        "hasFigureCue": { "type": "boolean" },
+        "diagramExtractionRequired": { "type": "boolean" },
+        "thirdPartyImageRefs": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "required": [
+        "status",
+        "quarantined",
+        "quarantineReasons",
+        "keyVerified",
+        "identityMatched",
+        "identityMethod",
+        "typeValidated",
+        "marksValidated",
+        "optionOrderValidated",
+        "natRangeValidated",
+        "diagramStatus",
+        "manualReviewRequired",
+        "manualReviewReasons",
+        "discrepancies"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["verified_complete", "key_and_identity_verified_pending_content_review", "manual_review_required", "quarantined"]
+        },
+        "quarantined": { "type": "boolean" },
+        "quarantineReasons": { "type": "array", "items": { "type": "string" } },
+        "keyVerified": { "type": "boolean" },
+        "identityMatched": { "type": "boolean" },
+        "identityMethod": { "type": "string" },
+        "typeValidated": { "type": "boolean" },
+        "marksValidated": { "type": "boolean" },
+        "optionOrderValidated": { "type": ["boolean", "null"] },
+        "natRangeValidated": { "type": ["boolean", "null"] },
+        "diagramStatus": { "type": "string", "enum": ["none", "extraction_required", "verified"] },
+        "manualReviewRequired": { "type": "boolean" },
+        "manualReviewReasons": { "type": "array", "items": { "type": "string" } },
+        "discrepancies": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "redistribution": {
+      "type": "object",
+      "required": ["permissionStatus", "canPublishText", "canPublishDiagrams", "canPublishThirdPartySolutions", "basis", "notes"],
+      "properties": {
+        "permissionStatus": { "type": "string", "enum": ["unresolved", "permitted", "restricted"] },
+        "canPublishText": { "type": "boolean" },
+        "canPublishDiagrams": { "type": "boolean" },
+        "canPublishThirdPartySolutions": { "type": "boolean" },
+        "basis": { "type": "string" },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}

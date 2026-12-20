@@ -1,0 +1,261 @@
+{
+  "paper": "GATE 2012 CS",
+  "formatAdapter": "booklet_ors_continuous",
+  "setLabel": "Standard Set",
+  "expectedCount": 65,
+  "actualCount": 65,
+  "totalMarks": 100,
+  "summary": {
+    "total": 65,
+    "type_MCQ": 65,
+    "section_CS": 55,
+    "reconciled_non_quarantined": 46,
+    "quarantined": 19,
+    "section_GA": 10
+  },
+  "validations": {
+    "allKeysParsedFromPdf": true,
+    "allPaperQuestionsFoundInPdf": true,
+    "allOptionOrdersValid": false,
+    "allNatRangesValid": true,
+    "totalMarksEquals100": true
+  },
+  "typeDiscrepanciesOfficialVsArchive": [],
+  "scoringBoundaryItems": [
+    {
+      "officialNumber": 3,
+      "type": "MCQ",
+      "raw": "MTA",
+      "issues": [
+        "scoring_boundary_marks_to_all"
+      ]
+    },
+    {
+      "officialNumber": 29,
+      "type": "MCQ",
+      "raw": "MTA",
+      "issues": [
+        "scoring_boundary_marks_to_all"
+      ]
+    },
+    {
+      "officialNumber": 38,
+      "type": "MCQ",
+      "raw": "MTA",
+      "issues": [
+        "scoring_boundary_marks_to_all"
+      ]
+    },
+    {
+      "officialNumber": 39,
+      "type": "MCQ",
+      "raw": "MTA",
+      "issues": [
+        "scoring_boundary_marks_to_all"
+      ]
+    },
+    {
+      "officialNumber": 45,
+      "type": "MCQ",
+      "raw": "MTA",
+      "issues": [
+        "scoring_boundary_marks_to_all"
+      ]
+    },
+    {
+      "officialNumber": 60,
+      "type": "MCQ",
+      "raw": "MTA",
+      "issues": [
+        "scoring_boundary_marks_to_all"
+      ]
+    }
+  ],
+  "diagramExtractionRequired": [
+    {
+      "officialNumber": 56,
+      "paperPage": 16,
+      "rasterImages": [
+        "p16:xref48"
+      ],
+      "thirdPartyImageRefs": []
+    }
+  ],
+  "quarantinedCount": 19,
+  "quarantinedItems": [
+    {
+      "officialNumber": 3,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "scoring_boundary_marks_to_all"
+      ]
+    },
+    {
+      "officialNumber": 11,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 12,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 24,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "taxonomy_unmapped"
+      ]
+    },
+    {
+      "officialNumber": 26,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 27,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 28,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ]
+    },
+    {
+      "officialNumber": 29,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "scoring_boundary_marks_to_all"
+      ]
+    },
+    {
+      "officialNumber": 36,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 38,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "scoring_boundary_marks_to_all"
+      ]
+    },
+    {
+      "officialNumber": 39,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "scoring_boundary_marks_to_all"
+      ]
+    },
+    {
+      "officialNumber": 40,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 44,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "option_order_invalid:['D', 'A', 'B', 'C']"
+      ]
+    },
+    {
+      "officialNumber": 45,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "scoring_boundary_marks_to_all"
+      ]
+    },
+    {
+      "officialNumber": 46,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 48,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 53,
+      "paperPage": 15,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 56,
+      "paperPage": 16,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 60,
+      "paperPage": 16,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "scoring_boundary_marks_to_all"
+      ]
+    }
+  ],
+  "redistributionPermissionStatus": "unresolved",
+  "outputCanonicalPath": "metadata/canonical-2012-cs.json"
+}

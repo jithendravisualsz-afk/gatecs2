@@ -1,0 +1,70 @@
+{
+  "pilotChapter": "em-linear-algebra",
+  "topicsCompleted": 5,
+  "totalWorkedExamples": 10,
+  "totalPracticeQuestions": 15,
+  "totalRevisionCards": 5,
+  "katexExpressionsValidated": 926,
+  "katexErrors": 0,
+  "independentMathChecksPassed": 15,
+  "mathChecks": [
+    "em-la-matrices:example-1 tr(uv^T)=3, tr((uv^T)^4)=81",
+    "em-la-matrices:example-2 & q-em-la-8 tr(S^2)=28",
+    "em-la-determinants:example-1 det=81",
+    "em-la-determinants:example-2 & q-em-la-9 det(I4+uv^T)=6",
+    "em-la-rank:example-1 rank=2",
+    "em-la-rank:example-2 & q-em-la-11 rank(A+A^T)=2, minor=-9",
+    "em-la-linear-systems:example-1 k=+-sqrt(3) inconsistent",
+    "em-la-linear-systems:example-2 & q-em-la-13 rank=2, nullity=3",
+    "em-la-eigen:example-1 & q-em-la-15 tr(A^4-5A^3+6A^2+3I)=6",
+    "em-la-eigen:example-2 & q-em-la-5 det(B)=80, tr(B)=24 (20+2+2)",
+    "q-em-la-1 tr(M^2)=4",
+    "q-em-la-2 det(2*adj(A))=128",
+    "q-em-la-4 k=2 gives rank=2 (infinite solutions)",
+    "q-em-la-7 idempotent/orthogonal matrix invariants verified",
+    "q-em-la-10 det(M)=30, det(B1+B2)=22!=11, det(-B1)=5"
+  ],
+  "topicBreakdown": {
+    "em-la-matrices": {
+      "sections": 4,
+      "workedExamples": 2,
+      "shortcuts": 2,
+      "mistakes": 2,
+      "practiceQuestions": 3,
+      "revisionCards": 1
+    },
+    "em-la-determinants": {
+      "sections": 4,
+      "workedExamples": 2,
+      "shortcuts": 2,
+      "mistakes": 2,
+      "practiceQuestions": 3,
+      "revisionCards": 1
+    },
+    "em-la-rank": {
+      "sections": 4,
+      "workedExamples": 2,
+      "shortcuts": 2,
+      "mistakes": 2,
+      "practiceQuestions": 3,
+      "revisionCards": 1
+    },
+    "em-la-linear-systems": {
+      "sections": 4,
+      "workedExamples": 2,
+      "shortcuts": 2,
+      "mistakes": 2,
+      "practiceQuestions": 3,
+      "revisionCards": 1
+    },
+    "em-la-eigen": {
+      "sections": 4,
+      "workedExamples": 2,
+      "shortcuts": 2,
+      "mistakes": 2,
+      "practiceQuestions": 3,
+      "revisionCards": 1
+    }
+  },
+  "pyqSeparationVerified": true
+}

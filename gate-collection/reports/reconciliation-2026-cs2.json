@@ -1,0 +1,229 @@
+{
+  "paper": "GATE 2026 CS2",
+  "setLabel": "Set 2",
+  "expectedCount": 65,
+  "actualCount": 65,
+  "totalMarks": 100,
+  "summary": {
+    "total": 65,
+    "type_MCQ": 35,
+    "section_GA": 10,
+    "reconciled_non_quarantined": 51,
+    "quarantined": 14,
+    "section_CS-2": 55,
+    "type_MSQ": 11,
+    "type_NAT": 19
+  },
+  "validations": {
+    "allKeysParsedFromPdf": true,
+    "allPaperQuestionsFoundInPdf": true,
+    "allOptionOrdersValid": true,
+    "allNatRangesValid": true,
+    "totalMarksEquals100": true
+  },
+  "typeDiscrepanciesOfficialVsArchive": [],
+  "scoringBoundaryItems": [],
+  "diagramExtractionRequired": [
+    {
+      "officialNumber": 2,
+      "paperPage": 2,
+      "rasterImages": [
+        "p2:xref6"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20262/q57.webp"
+      ]
+    },
+    {
+      "officialNumber": 7,
+      "paperPage": 6,
+      "rasterImages": [
+        "p6:xref27"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20262/q62.webp"
+      ]
+    },
+    {
+      "officialNumber": 8,
+      "paperPage": 7,
+      "rasterImages": [
+        "p7:xref32"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20262/q63.webp"
+      ]
+    },
+    {
+      "officialNumber": 9,
+      "paperPage": 8,
+      "rasterImages": [
+        "p8:xref38"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20262/q64.webp"
+      ]
+    },
+    {
+      "officialNumber": 45,
+      "paperPage": 31,
+      "rasterImages": [
+        "p31:xref139"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20262/q35.webp"
+      ]
+    },
+    {
+      "officialNumber": 47,
+      "paperPage": 33,
+      "rasterImages": [
+        "p33:xref149"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20262/q37.webp"
+      ]
+    },
+    {
+      "officialNumber": 59,
+      "paperPage": 40,
+      "rasterImages": [
+        "p40:xref179"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20262/q49.webp"
+      ]
+    }
+  ],
+  "quarantinedCount": 14,
+  "quarantinedItems": [
+    {
+      "officialNumber": 2,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 7,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 8,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 9,
+      "paperPage": 8,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 15,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ]
+    },
+    {
+      "officialNumber": 19,
+      "paperPage": 16,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ]
+    },
+    {
+      "officialNumber": 27,
+      "paperPage": 21,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ]
+    },
+    {
+      "officialNumber": 35,
+      "paperPage": 23,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ]
+    },
+    {
+      "officialNumber": 39,
+      "paperPage": 26,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ]
+    },
+    {
+      "officialNumber": 41,
+      "paperPage": 28,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ]
+    },
+    {
+      "officialNumber": 45,
+      "paperPage": 31,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 47,
+      "paperPage": 33,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 48,
+      "paperPage": 34,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ]
+    },
+    {
+      "officialNumber": 59,
+      "paperPage": 40,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    }
+  ],
+  "redistributionPermissionStatus": "unresolved",
+  "outputCanonicalPath": "metadata/canonical-2026-cs2.json"
+}

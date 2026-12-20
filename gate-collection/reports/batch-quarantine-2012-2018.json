@@ -1,0 +1,3983 @@
+{
+  "papersProcessed": 10,
+  "totalRecords": 650,
+  "totalQuarantined": 255,
+  "totalNonQuarantined": 395,
+  "quarantineReasonCounts": {
+    "identity_unresolved_no_exact_hash_or_crosswalk": 192,
+    "option_order_invalid:[]": 90,
+    "raster_diagram_extraction_required": 23,
+    "taxonomy_unmapped": 23,
+    "vector_diagram_detected": 19,
+    "scoring_boundary_marks_to_all": 8,
+    "option_order_invalid:['B', 'C', 'D']": 1,
+    "option_order_invalid:['D', 'A', 'B', 'C']": 1
+  },
+  "quarantinedByPaper": {
+    "2018-CS": 13,
+    "2017-CS1": 65,
+    "2017-CS2": 65,
+    "2016-CS1": 12,
+    "2016-CS2": 10,
+    "2014-CS1": 18,
+    "2014-CS2": 16,
+    "2014-CS3": 17,
+    "2013-CS": 20,
+    "2012-CS": 19
+  },
+  "items": [
+    {
+      "id": "gate-2018-cs-q07",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 7,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.102, margin=0.032, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2018-cs-q09",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 9,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.338, margin=0.047, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2018-cs-q13",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 13,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "mapped_by_chapter_fallback: Programming and Data Structures > Linear Data Structures > Queues and Circular Queues"
+      ]
+    },
+    {
+      "id": "gate-2018-cs-q22",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 22,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.407, margin=0.269, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2018-cs-q26",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 26,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.402, margin=0.304, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2018-cs-q27",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 27,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.255, margin=0.108, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2018-cs-q29",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 29,
+      "paperPage": 9,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Discrete Mathematics > Core Concepts > Group Theory"
+      ]
+    },
+    {
+      "id": "gate-2018-cs-q32",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 32,
+      "paperPage": 9,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2018-cs-q42",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 42,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Programming and Data Structures > Core Concepts > Loop"
+      ]
+    },
+    {
+      "id": "gate-2018-cs-q45",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 45,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.181, margin=0.032, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2018-cs-q48",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 48,
+      "paperPage": 15,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2018-cs-q57",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 57,
+      "paperPage": 20,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required",
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2018-cs-q62",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 62,
+      "paperPage": 21,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q01",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 1,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.042, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q02",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 2,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.045, margin=0.003, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q03",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 3,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.041, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q04",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 4,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.041, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q05",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 5,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.041, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q06",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 6,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.04, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q07",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 7,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q08",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 8,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q09",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 9,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q10",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 10,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q11",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 11,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.038, margin=0.0, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q12",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 12,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.038, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q13",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 13,
+      "paperPage": 8,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.037, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q14",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 14,
+      "paperPage": 8,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.06, margin=0.022, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q15",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 15,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.089, margin=0.052, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q16",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 16,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.044, margin=0.006, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q17",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 17,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.037, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q18",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 18,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.038, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q19",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 19,
+      "paperPage": 10,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q20",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 20,
+      "paperPage": 10,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.075, margin=0.035, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q21",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 21,
+      "paperPage": 11,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.041, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q22",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 22,
+      "paperPage": 11,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.04, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q23",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 23,
+      "paperPage": 12,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.04, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q24",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 24,
+      "paperPage": 12,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.099, margin=0.058, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q25",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 25,
+      "paperPage": 13,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.042, margin=0.001, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q26",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 26,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.004, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q27",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 27,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.093, margin=0.054, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q28",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 28,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.004, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q29",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 29,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.004, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q30",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 30,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.004, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q31",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 31,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.066, margin=0.026, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q32",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 32,
+      "paperPage": 15,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.094, margin=0.054, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q33",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 33,
+      "paperPage": 15,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.004, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q34",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 34,
+      "paperPage": 15,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.004, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q35",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 35,
+      "paperPage": 16,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.038, margin=0.002, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q36",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 36,
+      "paperPage": 16,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.05, margin=0.011, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q37",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 37,
+      "paperPage": 17,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.004, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q38",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 38,
+      "paperPage": 17,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.004, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q39",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 39,
+      "paperPage": 17,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.004, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q40",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 40,
+      "paperPage": 18,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.004, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q41",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 41,
+      "paperPage": 18,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.004, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q42",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 42,
+      "paperPage": 19,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.004, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q43",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 43,
+      "paperPage": 19,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.041, margin=0.005, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q44",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 44,
+      "paperPage": 20,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.041, margin=0.005, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q45",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 45,
+      "paperPage": 20,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.041, margin=0.005, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q46",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 46,
+      "paperPage": 21,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.041, margin=0.005, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q47",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 47,
+      "paperPage": 21,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.041, margin=0.005, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q48",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 48,
+      "paperPage": 21,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.041, margin=0.005, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q49",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 49,
+      "paperPage": 22,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.041, margin=0.005, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q50",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 50,
+      "paperPage": 22,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.041, margin=0.005, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q51",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 51,
+      "paperPage": 23,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.041, margin=0.005, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q52",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 52,
+      "paperPage": 23,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.041, margin=0.005, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q53",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 53,
+      "paperPage": 23,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.05, margin=0.009, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q54",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 54,
+      "paperPage": 24,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.041, margin=0.005, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q55",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 55,
+      "paperPage": 24,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.041, margin=0.005, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q56",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 56,
+      "paperPage": 25,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.038, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q57",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 57,
+      "paperPage": 25,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.038, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q58",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 58,
+      "paperPage": 25,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.038, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q59",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 59,
+      "paperPage": 25,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.038, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q60",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 60,
+      "paperPage": 25,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.037, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q61",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 61,
+      "paperPage": 26,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.004, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q62",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 62,
+      "paperPage": 26,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.05, margin=0.011, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q63",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 63,
+      "paperPage": 26,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.004, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q64",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 64,
+      "paperPage": 26,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.004, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs1-q65",
+      "year": 2017,
+      "session": "CS1",
+      "officialNumber": 65,
+      "paperPage": 27,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.004, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q01",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 1,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.021, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q02",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 2,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.062, margin=0.023, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q03",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 3,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.064, margin=0.026, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q04",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 4,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.019, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q05",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 5,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.021, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q06",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 6,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.021, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q07",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 7,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.055, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q08",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 8,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.055, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q09",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 9,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.055, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q10",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 10,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.059, margin=0.023, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q11",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 11,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.077, margin=0.043, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q12",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 12,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.075, margin=0.041, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q13",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 13,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.053, margin=0.01, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q14",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 14,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.053, margin=0.019, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q15",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 15,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.077, margin=0.043, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q16",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 16,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.053, margin=0.011, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q17",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 17,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.053, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q18",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 18,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.076, margin=0.041, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q19",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 19,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.063, margin=0.028, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q20",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 20,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.058, margin=0.021, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q21",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 21,
+      "paperPage": 9,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.021, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q22",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 22,
+      "paperPage": 9,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.058, margin=0.021, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q23",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 23,
+      "paperPage": 9,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.021, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q24",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 24,
+      "paperPage": 10,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.021, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q25",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 25,
+      "paperPage": 10,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.058, margin=0.014, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q26",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 26,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q27",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 27,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q28",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 28,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q29",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 29,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q30",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 30,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.055, margin=0.009, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q31",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 31,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q32",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 32,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.055, margin=0.013, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q33",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 33,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q34",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 34,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q35",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 35,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q36",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 36,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q37",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 37,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q38",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 38,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q39",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 39,
+      "paperPage": 15,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q40",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 40,
+      "paperPage": 15,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q41",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 41,
+      "paperPage": 16,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q42",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 42,
+      "paperPage": 16,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q43",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 43,
+      "paperPage": 17,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.021, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q44",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 44,
+      "paperPage": 18,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.01, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q45",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 45,
+      "paperPage": 18,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.021, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q46",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 46,
+      "paperPage": 19,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.021, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q47",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 47,
+      "paperPage": 19,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.01, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q48",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 48,
+      "paperPage": 20,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.021, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q49",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 49,
+      "paperPage": 20,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.021, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q50",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 50,
+      "paperPage": 20,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.077, margin=0.02, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q51",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 51,
+      "paperPage": 21,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.01, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q52",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 52,
+      "paperPage": 21,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.021, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q53",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 53,
+      "paperPage": 21,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.021, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q54",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 54,
+      "paperPage": 22,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.021, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q55",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 55,
+      "paperPage": 22,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.021, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q56",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 56,
+      "paperPage": 23,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q57",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 57,
+      "paperPage": 23,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.0, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q58",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 58,
+      "paperPage": 23,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q59",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 59,
+      "paperPage": 23,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q60",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 60,
+      "paperPage": 24,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q61",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 61,
+      "paperPage": 24,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q62",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 62,
+      "paperPage": 24,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q63",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 63,
+      "paperPage": 24,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q64",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 64,
+      "paperPage": 24,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2017-cs2-q65",
+      "year": 2017,
+      "session": "CS2",
+      "officialNumber": 65,
+      "paperPage": 25,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.028, margin=0.001, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2016-cs1-q06",
+      "year": 2016,
+      "session": "CS1",
+      "officialNumber": 6,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.336, margin=0.22, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2016-cs1-q13",
+      "year": 2016,
+      "session": "CS1",
+      "officialNumber": 13,
+      "paperPage": 4,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.065, margin=0.047, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2016-cs1-q16",
+      "year": 2016,
+      "session": "CS1",
+      "officialNumber": 16,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.287, margin=0.181, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2016-cs1-q21",
+      "year": 2016,
+      "session": "CS1",
+      "officialNumber": 21,
+      "paperPage": 6,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2016-cs1-q27",
+      "year": 2016,
+      "session": "CS1",
+      "officialNumber": 27,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Theory of Computation > Core Concepts > Undecidability"
+      ]
+    },
+    {
+      "id": "gate-2016-cs1-q33",
+      "year": 2016,
+      "session": "CS1",
+      "officialNumber": 33,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.304, margin=0.187, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2016-cs1-q36",
+      "year": 2016,
+      "session": "CS1",
+      "officialNumber": 36,
+      "paperPage": 12,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.171, margin=0.101, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2016-cs1-q37",
+      "year": 2016,
+      "session": "CS1",
+      "officialNumber": 37,
+      "paperPage": 12,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.331, margin=0.164, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2016-cs1-q44",
+      "year": 2016,
+      "session": "CS1",
+      "officialNumber": 44,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Programming and Data Structures > Core Concepts > Loop"
+      ]
+    },
+    {
+      "id": "gate-2016-cs1-q52",
+      "year": 2016,
+      "session": "CS1",
+      "officialNumber": 52,
+      "paperPage": 16,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.413, margin=0.187, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2016-cs1-q53",
+      "year": 2016,
+      "session": "CS1",
+      "officialNumber": 53,
+      "paperPage": 17,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2016-cs1-q65",
+      "year": 2016,
+      "session": "CS1",
+      "officialNumber": 65,
+      "paperPage": 20,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.113, margin=0.067, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2016-cs2-q05",
+      "year": 2016,
+      "session": "CS2",
+      "officialNumber": 5,
+      "paperPage": 23,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.283, margin=0.187, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2016-cs2-q09",
+      "year": 2016,
+      "session": "CS2",
+      "officialNumber": 9,
+      "paperPage": 24,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.446, margin=0.371, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2016-cs2-q10",
+      "year": 2016,
+      "session": "CS2",
+      "officialNumber": 10,
+      "paperPage": 25,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.205, margin=0.07, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2016-cs2-q18",
+      "year": 2016,
+      "session": "CS2",
+      "officialNumber": 18,
+      "paperPage": 27,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.304, margin=0.184, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2016-cs2-q29",
+      "year": 2016,
+      "session": "CS2",
+      "officialNumber": 29,
+      "paperPage": 30,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.176, margin=0.033, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2016-cs2-q39",
+      "year": 2016,
+      "session": "CS2",
+      "officialNumber": 39,
+      "paperPage": 33,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Engineering Mathematics > Core Concepts > General"
+      ]
+    },
+    {
+      "id": "gate-2016-cs2-q45",
+      "year": 2016,
+      "session": "CS2",
+      "officialNumber": 45,
+      "paperPage": 34,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Programming and Data Structures > Core Concepts > Loop"
+      ]
+    },
+    {
+      "id": "gate-2016-cs2-q49",
+      "year": 2016,
+      "session": "CS2",
+      "officialNumber": 49,
+      "paperPage": 36,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2016-cs2-q60",
+      "year": 2016,
+      "session": "CS2",
+      "officialNumber": 60,
+      "paperPage": 41,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2016-cs2-q62",
+      "year": 2016,
+      "session": "CS2",
+      "officialNumber": 62,
+      "paperPage": 42,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.289, margin=0.212, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs1-q04",
+      "year": 2014,
+      "session": "CS1",
+      "officialNumber": 4,
+      "paperPage": 6,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.068, margin=0.013, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs1-q16",
+      "year": 2014,
+      "session": "CS1",
+      "officialNumber": 16,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.122, margin=0.014, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs1-q17",
+      "year": 2014,
+      "session": "CS1",
+      "officialNumber": 17,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.317, margin=0.006, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs1-q23",
+      "year": 2014,
+      "session": "CS1",
+      "officialNumber": 23,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2014-cs1-q26",
+      "year": 2014,
+      "session": "CS1",
+      "officialNumber": 26,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2014-cs1-q27",
+      "year": 2014,
+      "session": "CS1",
+      "officialNumber": 27,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=1.0, margin=0.0, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs1-q28",
+      "year": 2014,
+      "session": "CS1",
+      "officialNumber": 28,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Computer Science Core > Core Concepts > General"
+      ]
+    },
+    {
+      "id": "gate-2014-cs1-q30",
+      "year": 2014,
+      "session": "CS1",
+      "officialNumber": 30,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.969, margin=0.162, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs1-q31",
+      "year": 2014,
+      "session": "CS1",
+      "officialNumber": 31,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.176, margin=0.122, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs1-q40",
+      "year": 2014,
+      "session": "CS1",
+      "officialNumber": 40,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.52, margin=0.094, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs1-q46",
+      "year": 2014,
+      "session": "CS1",
+      "officialNumber": 46,
+      "paperPage": 16,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2014-cs1-q48",
+      "year": 2014,
+      "session": "CS1",
+      "officialNumber": 48,
+      "paperPage": 17,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "mapped_by_chapter_fallback: Algorithms > NP-Completeness > P and NP Classes"
+      ]
+    },
+    {
+      "id": "gate-2014-cs1-q51",
+      "year": 2014,
+      "session": "CS1",
+      "officialNumber": 51,
+      "paperPage": 18,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Programming and Data Structures > Core Concepts > Loop"
+      ]
+    },
+    {
+      "id": "gate-2014-cs1-q52",
+      "year": 2014,
+      "session": "CS1",
+      "officialNumber": 52,
+      "paperPage": 18,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Programming and Data Structures > Core Concepts > Loop"
+      ]
+    },
+    {
+      "id": "gate-2014-cs1-q55",
+      "year": 2014,
+      "session": "CS1",
+      "officialNumber": 55,
+      "paperPage": 19,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2014-cs1-q56",
+      "year": 2014,
+      "session": "CS1",
+      "officialNumber": 56,
+      "paperPage": 19,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.223, margin=0.137, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs1-q61",
+      "year": 2014,
+      "session": "CS1",
+      "officialNumber": 61,
+      "paperPage": 20,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.355, margin=0.148, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs1-q62",
+      "year": 2014,
+      "session": "CS1",
+      "officialNumber": 62,
+      "paperPage": 20,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.379, margin=0.131, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs2-q03",
+      "year": 2014,
+      "session": "CS2",
+      "officialNumber": 3,
+      "paperPage": 28,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.405, margin=0.336, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs2-q05",
+      "year": 2014,
+      "session": "CS2",
+      "officialNumber": 5,
+      "paperPage": 28,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.205, margin=0.021, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs2-q09",
+      "year": 2014,
+      "session": "CS2",
+      "officialNumber": 9,
+      "paperPage": 29,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2014-cs2-q10",
+      "year": 2014,
+      "session": "CS2",
+      "officialNumber": 10,
+      "paperPage": 29,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.425, margin=0.355, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs2-q13",
+      "year": 2014,
+      "session": "CS2",
+      "officialNumber": 13,
+      "paperPage": 30,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.647, margin=0.113, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs2-q14",
+      "year": 2014,
+      "session": "CS2",
+      "officialNumber": 14,
+      "paperPage": 30,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.312, margin=0.16, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs2-q25",
+      "year": 2014,
+      "session": "CS2",
+      "officialNumber": 25,
+      "paperPage": 32,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.42, margin=0.269, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs2-q26",
+      "year": 2014,
+      "session": "CS2",
+      "officialNumber": 26,
+      "paperPage": 32,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Theory of Computation > Core Concepts > Undecidability"
+      ]
+    },
+    {
+      "id": "gate-2014-cs2-q35",
+      "year": 2014,
+      "session": "CS2",
+      "officialNumber": 35,
+      "paperPage": 34,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2014-cs2-q36",
+      "year": 2014,
+      "session": "CS2",
+      "officialNumber": 36,
+      "paperPage": 35,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2014-cs2-q46",
+      "year": 2014,
+      "session": "CS2",
+      "officialNumber": 46,
+      "paperPage": 39,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "option_order_invalid:['B', 'C', 'D']"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2014-cs2-q49",
+      "year": 2014,
+      "session": "CS2",
+      "officialNumber": 49,
+      "paperPage": 40,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2014-cs2-q56",
+      "year": 2014,
+      "session": "CS2",
+      "officialNumber": 56,
+      "paperPage": 42,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Engineering Mathematics > Core Concepts > Numerical Method"
+      ]
+    },
+    {
+      "id": "gate-2014-cs2-q57",
+      "year": 2014,
+      "session": "CS2",
+      "officialNumber": 57,
+      "paperPage": 42,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.143, margin=0.061, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs2-q59",
+      "year": 2014,
+      "session": "CS2",
+      "officialNumber": 59,
+      "paperPage": 42,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.575, margin=0.101, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs2-q62",
+      "year": 2014,
+      "session": "CS2",
+      "officialNumber": 62,
+      "paperPage": 43,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2014-cs3-q01",
+      "year": 2014,
+      "session": "CS3",
+      "officialNumber": 1,
+      "paperPage": 51,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.366, margin=0.174, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs3-q05",
+      "year": 2014,
+      "session": "CS3",
+      "officialNumber": 5,
+      "paperPage": 51,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.251, margin=0.121, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs3-q09",
+      "year": 2014,
+      "session": "CS3",
+      "officialNumber": 9,
+      "paperPage": 52,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2014-cs3-q13",
+      "year": 2014,
+      "session": "CS3",
+      "officialNumber": 13,
+      "paperPage": 53,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Discrete Mathematics > Core Concepts > Group Theory"
+      ]
+    },
+    {
+      "id": "gate-2014-cs3-q16",
+      "year": 2014,
+      "session": "CS3",
+      "officialNumber": 16,
+      "paperPage": 54,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.304, margin=0.113, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs3-q22",
+      "year": 2014,
+      "session": "CS3",
+      "officialNumber": 22,
+      "paperPage": 55,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2014-cs3-q23",
+      "year": 2014,
+      "session": "CS3",
+      "officialNumber": 23,
+      "paperPage": 56,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2014-cs3-q26",
+      "year": 2014,
+      "session": "CS3",
+      "officialNumber": 26,
+      "paperPage": 56,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Theory of Computation > Core Concepts > Undecidability"
+      ]
+    },
+    {
+      "id": "gate-2014-cs3-q29",
+      "year": 2014,
+      "session": "CS3",
+      "officialNumber": 29,
+      "paperPage": 57,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Computer Science Core > Core Concepts > General"
+      ]
+    },
+    {
+      "id": "gate-2014-cs3-q31",
+      "year": 2014,
+      "session": "CS3",
+      "officialNumber": 31,
+      "paperPage": 57,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.441, margin=0.185, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs3-q45",
+      "year": 2014,
+      "session": "CS3",
+      "officialNumber": 45,
+      "paperPage": 60,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Theory of Computation > Core Concepts > Undecidability"
+      ]
+    },
+    {
+      "id": "gate-2014-cs3-q46",
+      "year": 2014,
+      "session": "CS3",
+      "officialNumber": 46,
+      "paperPage": 61,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.443, margin=0.263, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs3-q55",
+      "year": 2014,
+      "session": "CS3",
+      "officialNumber": 55,
+      "paperPage": 64,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2014-cs3-q56",
+      "year": 2014,
+      "session": "CS3",
+      "officialNumber": 56,
+      "paperPage": 64,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Engineering Mathematics > Core Concepts > Numerical Method"
+      ]
+    },
+    {
+      "id": "gate-2014-cs3-q57",
+      "year": 2014,
+      "session": "CS3",
+      "officialNumber": 57,
+      "paperPage": 64,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.328, margin=0.129, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2014-cs3-q60",
+      "year": 2014,
+      "session": "CS3",
+      "officialNumber": 60,
+      "paperPage": 65,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Discrete Mathematics > Core Concepts > Group Theory"
+      ]
+    },
+    {
+      "id": "gate-2014-cs3-q65",
+      "year": 2014,
+      "session": "CS3",
+      "officialNumber": 65,
+      "paperPage": 66,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.323, margin=0.19, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q03",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 3,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.128, margin=0.006, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q05",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 5,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.446, margin=0.366, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q08",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 8,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.165, margin=0.034, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q11",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 11,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Computer Science Core > Core Concepts > General"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q14",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 14,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q23",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 23,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Engineering Mathematics > Core Concepts > Numerical Method"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q33",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 33,
+      "paperPage": 8,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q35",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 35,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.335, margin=0.236, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q38",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 38,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped",
+        "raster_diagram_extraction_required",
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Computer Science Core > Core Concepts > General"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q41",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 41,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Theory of Computation > Core Concepts > Undecidability"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q42",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 42,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "scoring_boundary_marks_to_all"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q47",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 47,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "scoring_boundary_marks_to_all"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.436, margin=0.01, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q49",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 49,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.772, margin=0.019, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q50",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 50,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.467, margin=0.224, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q51",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 51,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.883, margin=0.019, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q52",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 52,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.36, margin=0.074, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q53",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 53,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.397, margin=0.001, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q54",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 54,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.331, margin=0.192, reciprocal=False)"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q55",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 55,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.48, margin=0.19, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2013-cs-q61",
+      "year": 2013,
+      "session": "CS",
+      "officialNumber": 61,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.247, margin=0.114, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2012-cs-q03",
+      "year": 2012,
+      "session": "CS",
+      "officialNumber": 3,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "scoring_boundary_marks_to_all"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "mapped_by_chapter_fallback: Programming and Data Structures > Programming in C > Control Flow Statements"
+      ]
+    },
+    {
+      "id": "gate-2012-cs-q11",
+      "year": 2012,
+      "session": "CS",
+      "officialNumber": 11,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.427, margin=0.288, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2012-cs-q12",
+      "year": 2012,
+      "session": "CS",
+      "officialNumber": 12,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2012-cs-q24",
+      "year": 2012,
+      "session": "CS",
+      "officialNumber": 24,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Theory of Computation > Core Concepts > Undecidability"
+      ]
+    },
+    {
+      "id": "gate-2012-cs-q26",
+      "year": 2012,
+      "session": "CS",
+      "officialNumber": 26,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2012-cs-q27",
+      "year": 2012,
+      "session": "CS",
+      "officialNumber": 27,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2012-cs-q28",
+      "year": 2012,
+      "session": "CS",
+      "officialNumber": 28,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Engineering Mathematics > Core Concepts > Numerical Method"
+      ]
+    },
+    {
+      "id": "gate-2012-cs-q29",
+      "year": 2012,
+      "session": "CS",
+      "officialNumber": 29,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "scoring_boundary_marks_to_all"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2012-cs-q36",
+      "year": 2012,
+      "session": "CS",
+      "officialNumber": 36,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.433, margin=0.321, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2012-cs-q38",
+      "year": 2012,
+      "session": "CS",
+      "officialNumber": 38,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "scoring_boundary_marks_to_all"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2012-cs-q39",
+      "year": 2012,
+      "session": "CS",
+      "officialNumber": 39,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "scoring_boundary_marks_to_all"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2012-cs-q40",
+      "year": 2012,
+      "session": "CS",
+      "officialNumber": 40,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2012-cs-q44",
+      "year": 2012,
+      "session": "CS",
+      "officialNumber": 44,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "option_order_invalid:['D', 'A', 'B', 'C']"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2012-cs-q45",
+      "year": 2012,
+      "session": "CS",
+      "officialNumber": 45,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "scoring_boundary_marks_to_all"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2012-cs-q46",
+      "year": 2012,
+      "session": "CS",
+      "officialNumber": 46,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2012-cs-q48",
+      "year": 2012,
+      "session": "CS",
+      "officialNumber": 48,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.399, margin=0.029, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2012-cs-q53",
+      "year": 2012,
+      "session": "CS",
+      "officialNumber": 53,
+      "paperPage": 15,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.421, margin=0.057, reciprocal=True)"
+      ]
+    },
+    {
+      "id": "gate-2012-cs-q56",
+      "year": 2012,
+      "session": "CS",
+      "officialNumber": 56,
+      "paperPage": 16,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2012-cs-q60",
+      "year": 2012,
+      "session": "CS",
+      "officialNumber": 60,
+      "paperPage": 16,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "scoring_boundary_marks_to_all"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    }
+  ]
+}

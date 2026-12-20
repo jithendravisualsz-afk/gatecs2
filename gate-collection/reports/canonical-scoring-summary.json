@@ -1,0 +1,149 @@
+{
+  "sourceCanonicalFile": "metadata/canonical-2022-2026.json",
+  "totalRecords": 520,
+  "uniqueIds": 520,
+  "typeCounts": {
+    "MCQ": 252,
+    "MSQ": 134,
+    "NAT": 134
+  },
+  "statusCounts": {
+    "reconciled_non_quarantined": 352,
+    "quarantined": 168
+  },
+  "subjectCounts": {
+    "aptitude": 80,
+    "unassigned_null": 74,
+    "pds": 60,
+    "eng-math": 52,
+    "coa": 43,
+    "cn": 42,
+    "os": 38,
+    "digital-logic": 33,
+    "toc": 29,
+    "dbms": 28,
+    "algorithms": 24,
+    "compiler-design": 17
+  },
+  "yearSessionCounts": [
+    {
+      "year": 2026,
+      "session": "CS1",
+      "total": 65,
+      "marks": 100,
+      "reconciled": 46,
+      "quarantined": 19,
+      "MCQ": 28,
+      "MSQ": 24,
+      "NAT": 13
+    },
+    {
+      "year": 2026,
+      "session": "CS2",
+      "total": 65,
+      "marks": 100,
+      "reconciled": 51,
+      "quarantined": 14,
+      "MCQ": 35,
+      "MSQ": 11,
+      "NAT": 19
+    },
+    {
+      "year": 2025,
+      "session": "CS1",
+      "total": 65,
+      "marks": 100,
+      "reconciled": 46,
+      "quarantined": 19,
+      "MCQ": 30,
+      "MSQ": 13,
+      "NAT": 22
+    },
+    {
+      "year": 2025,
+      "session": "CS2",
+      "total": 65,
+      "marks": 100,
+      "reconciled": 43,
+      "quarantined": 22,
+      "MCQ": 32,
+      "MSQ": 18,
+      "NAT": 15
+    },
+    {
+      "year": 2024,
+      "session": "CS1",
+      "total": 65,
+      "marks": 100,
+      "reconciled": 42,
+      "quarantined": 23,
+      "MCQ": 29,
+      "MSQ": 20,
+      "NAT": 16
+    },
+    {
+      "year": 2024,
+      "session": "CS2",
+      "total": 65,
+      "marks": 100,
+      "reconciled": 35,
+      "quarantined": 30,
+      "MCQ": 32,
+      "MSQ": 18,
+      "NAT": 15
+    },
+    {
+      "year": 2023,
+      "session": "CS",
+      "total": 65,
+      "marks": 100,
+      "reconciled": 48,
+      "quarantined": 17,
+      "MCQ": 34,
+      "MSQ": 15,
+      "NAT": 16
+    },
+    {
+      "year": 2022,
+      "session": "CS",
+      "total": 65,
+      "marks": 100,
+      "reconciled": 41,
+      "quarantined": 24,
+      "MCQ": 32,
+      "MSQ": 15,
+      "NAT": 18
+    }
+  ],
+  "scoringValidation": {
+    "totalRecords": 520,
+    "supportedAndPassed": 517,
+    "unsupportedScoringCasesCount": 3,
+    "unsupportedScoringCases": [
+      {
+        "id": "gate-2023-cs-q02",
+        "type": "MCQ",
+        "marks": 1,
+        "officialKeyRaw": "MTA",
+        "answerRuleKind": "marks_to_all",
+        "reason": "MTA/withdrawn not evaluated by evaluateQuestionResponse"
+      },
+      {
+        "id": "gate-2023-cs-q27",
+        "type": "MSQ",
+        "marks": 1,
+        "officialKeyRaw": "A, C, D or C, D",
+        "answerRuleKind": "accepted_choices",
+        "reason": "gateScoring.js supports only single answer array or single min/max range, not multiple OR alternatives"
+      },
+      {
+        "id": "gate-2023-cs-q30",
+        "type": "NAT",
+        "marks": 1,
+        "officialKeyRaw": "2 to 2 OR 4 to 4",
+        "answerRuleKind": "accepted_ranges",
+        "reason": "gateScoring.js supports only single answer array or single min/max range, not multiple OR alternatives"
+      }
+    ]
+  }
+}

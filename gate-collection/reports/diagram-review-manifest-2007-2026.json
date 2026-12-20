@@ -1,0 +1,2158 @@
+{
+  "totalFlags": 173,
+  "distinctQuestions": 167,
+  "priorBaselineFlags": 172,
+  "newlyFlaggedIn2020TargetedReview": [
+    "gate-2020-cs-q38"
+  ],
+  "byDependencyType": {
+    "raster_diagram_extraction_required": 135,
+    "vector_diagram_detected": 38
+  },
+  "byReviewStatus": {
+    "pending_extraction_key_verified": 173
+  },
+  "redistributionPolicy": "Index-only manifest. Diagram images are neither extracted nor redistributed.",
+  "items": [
+    {
+      "questionId": "gate-2026-cs1-q02",
+      "year": 2026,
+      "session": "CS1",
+      "officialPdf": "documents/2026-paper-CS1.pdf",
+      "officialPdfPage": 2,
+      "officialPdfPages": [
+        2,
+        3
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2026-cs1-q07",
+      "year": 2026,
+      "session": "CS1",
+      "officialPdf": "documents/2026-paper-CS1.pdf",
+      "officialPdfPage": 6,
+      "officialPdfPages": [
+        6,
+        7
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2026-cs1-q08",
+      "year": 2026,
+      "session": "CS1",
+      "officialPdf": "documents/2026-paper-CS1.pdf",
+      "officialPdfPage": 7,
+      "officialPdfPages": [
+        7,
+        8
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2026-cs1-q42",
+      "year": 2026,
+      "session": "CS1",
+      "officialPdf": "documents/2026-paper-CS1.pdf",
+      "officialPdfPage": 31,
+      "officialPdfPages": [
+        31,
+        32
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2026-cs2-q02",
+      "year": 2026,
+      "session": "CS2",
+      "officialPdf": "documents/2026-paper-CS2.pdf",
+      "officialPdfPage": 2,
+      "officialPdfPages": [
+        2,
+        3
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2026-cs2-q07",
+      "year": 2026,
+      "session": "CS2",
+      "officialPdf": "documents/2026-paper-CS2.pdf",
+      "officialPdfPage": 6,
+      "officialPdfPages": [
+        6,
+        7
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2026-cs2-q08",
+      "year": 2026,
+      "session": "CS2",
+      "officialPdf": "documents/2026-paper-CS2.pdf",
+      "officialPdfPage": 7,
+      "officialPdfPages": [
+        7,
+        8
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2026-cs2-q09",
+      "year": 2026,
+      "session": "CS2",
+      "officialPdf": "documents/2026-paper-CS2.pdf",
+      "officialPdfPage": 8,
+      "officialPdfPages": [
+        8,
+        9
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2026-cs2-q45",
+      "year": 2026,
+      "session": "CS2",
+      "officialPdf": "documents/2026-paper-CS2.pdf",
+      "officialPdfPage": 31,
+      "officialPdfPages": [
+        31,
+        32
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2026-cs2-q47",
+      "year": 2026,
+      "session": "CS2",
+      "officialPdf": "documents/2026-paper-CS2.pdf",
+      "officialPdfPage": 33,
+      "officialPdfPages": [
+        33,
+        34
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2026-cs2-q59",
+      "year": 2026,
+      "session": "CS2",
+      "officialPdf": "documents/2026-paper-CS2.pdf",
+      "officialPdfPage": 40,
+      "officialPdfPages": [
+        40
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs1-q05",
+      "year": 2025,
+      "session": "CS1",
+      "officialPdf": "documents/2025-paper-CS12025.pdf",
+      "officialPdfPage": 5,
+      "officialPdfPages": [
+        5,
+        6
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs1-q07",
+      "year": 2025,
+      "session": "CS1",
+      "officialPdf": "documents/2025-paper-CS12025.pdf",
+      "officialPdfPage": 7,
+      "officialPdfPages": [
+        7
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs1-q09",
+      "year": 2025,
+      "session": "CS1",
+      "officialPdf": "documents/2025-paper-CS12025.pdf",
+      "officialPdfPage": 9,
+      "officialPdfPages": [
+        9
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs1-q09",
+      "year": 2025,
+      "session": "CS1",
+      "officialPdf": "documents/2025-paper-CS12025.pdf",
+      "officialPdfPage": 9,
+      "officialPdfPages": [
+        9
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs1-q21",
+      "year": 2025,
+      "session": "CS1",
+      "officialPdf": "documents/2025-paper-CS12025.pdf",
+      "officialPdfPage": 21,
+      "officialPdfPages": [
+        21
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs1-q27",
+      "year": 2025,
+      "session": "CS1",
+      "officialPdf": "documents/2025-paper-CS12025.pdf",
+      "officialPdfPage": 27,
+      "officialPdfPages": [
+        27
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs1-q40",
+      "year": 2025,
+      "session": "CS1",
+      "officialPdf": "documents/2025-paper-CS12025.pdf",
+      "officialPdfPage": 40,
+      "officialPdfPages": [
+        40,
+        41
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs1-q50",
+      "year": 2025,
+      "session": "CS1",
+      "officialPdf": "documents/2025-paper-CS12025.pdf",
+      "officialPdfPage": 50,
+      "officialPdfPages": [
+        50
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs1-q53",
+      "year": 2025,
+      "session": "CS1",
+      "officialPdf": "documents/2025-paper-CS12025.pdf",
+      "officialPdfPage": 53,
+      "officialPdfPages": [
+        53
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs1-q55",
+      "year": 2025,
+      "session": "CS1",
+      "officialPdf": "documents/2025-paper-CS12025.pdf",
+      "officialPdfPage": 55,
+      "officialPdfPages": [
+        55
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs1-q57",
+      "year": 2025,
+      "session": "CS1",
+      "officialPdf": "documents/2025-paper-CS12025.pdf",
+      "officialPdfPage": 57,
+      "officialPdfPages": [
+        57
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs1-q60",
+      "year": 2025,
+      "session": "CS1",
+      "officialPdf": "documents/2025-paper-CS12025.pdf",
+      "officialPdfPage": 60,
+      "officialPdfPages": [
+        60
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs1-q62",
+      "year": 2025,
+      "session": "CS1",
+      "officialPdf": "documents/2025-paper-CS12025.pdf",
+      "officialPdfPage": 62,
+      "officialPdfPages": [
+        62
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs2-q04",
+      "year": 2025,
+      "session": "CS2",
+      "officialPdf": "documents/2025-paper-CS22025.pdf",
+      "officialPdfPage": 4,
+      "officialPdfPages": [
+        4
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs2-q04",
+      "year": 2025,
+      "session": "CS2",
+      "officialPdf": "documents/2025-paper-CS22025.pdf",
+      "officialPdfPage": 4,
+      "officialPdfPages": [
+        4
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs2-q09",
+      "year": 2025,
+      "session": "CS2",
+      "officialPdf": "documents/2025-paper-CS22025.pdf",
+      "officialPdfPage": 9,
+      "officialPdfPages": [
+        9
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs2-q10",
+      "year": 2025,
+      "session": "CS2",
+      "officialPdf": "documents/2025-paper-CS22025.pdf",
+      "officialPdfPage": 10,
+      "officialPdfPages": [
+        10,
+        11
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs2-q31",
+      "year": 2025,
+      "session": "CS2",
+      "officialPdf": "documents/2025-paper-CS22025.pdf",
+      "officialPdfPage": 25,
+      "officialPdfPages": [
+        25
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs2-q43",
+      "year": 2025,
+      "session": "CS2",
+      "officialPdf": "documents/2025-paper-CS22025.pdf",
+      "officialPdfPage": 32,
+      "officialPdfPages": [
+        32
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2025-cs2-q59",
+      "year": 2025,
+      "session": "CS2",
+      "officialPdf": "documents/2025-paper-CS22025.pdf",
+      "officialPdfPage": 44,
+      "officialPdfPages": [
+        44
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2024-cs1-q08",
+      "year": 2024,
+      "session": "CS1",
+      "officialPdf": "documents/2024-paper-CS124S5.pdf",
+      "officialPdfPage": 6,
+      "officialPdfPages": [
+        6
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2024-cs1-q08",
+      "year": 2024,
+      "session": "CS1",
+      "officialPdf": "documents/2024-paper-CS124S5.pdf",
+      "officialPdfPage": 6,
+      "officialPdfPages": [
+        6
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2024-cs1-q10",
+      "year": 2024,
+      "session": "CS1",
+      "officialPdf": "documents/2024-paper-CS124S5.pdf",
+      "officialPdfPage": 7,
+      "officialPdfPages": [
+        7,
+        8
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2024-cs1-q20",
+      "year": 2024,
+      "session": "CS1",
+      "officialPdf": "documents/2024-paper-CS124S5.pdf",
+      "officialPdfPage": 14,
+      "officialPdfPages": [
+        14
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2024-cs1-q28",
+      "year": 2024,
+      "session": "CS1",
+      "officialPdf": "documents/2024-paper-CS124S5.pdf",
+      "officialPdfPage": 18,
+      "officialPdfPages": [
+        18
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2024-cs1-q50",
+      "year": 2024,
+      "session": "CS1",
+      "officialPdf": "documents/2024-paper-CS124S5.pdf",
+      "officialPdfPage": 31,
+      "officialPdfPages": [
+        31
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2024-cs1-q64",
+      "year": 2024,
+      "session": "CS1",
+      "officialPdf": "documents/2024-paper-CS124S5.pdf",
+      "officialPdfPage": 36,
+      "officialPdfPages": [
+        36
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2024-cs2-q08",
+      "year": 2024,
+      "session": "CS2",
+      "officialPdf": "documents/2024-paper-CS224S6.pdf",
+      "officialPdfPage": 6,
+      "officialPdfPages": [
+        6
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2024-cs2-q08",
+      "year": 2024,
+      "session": "CS2",
+      "officialPdf": "documents/2024-paper-CS224S6.pdf",
+      "officialPdfPage": 6,
+      "officialPdfPages": [
+        6
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2024-cs2-q10",
+      "year": 2024,
+      "session": "CS2",
+      "officialPdf": "documents/2024-paper-CS224S6.pdf",
+      "officialPdfPage": 8,
+      "officialPdfPages": [
+        8,
+        9
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2024-cs2-q22",
+      "year": 2024,
+      "session": "CS2",
+      "officialPdf": "documents/2024-paper-CS224S6.pdf",
+      "officialPdfPage": 16,
+      "officialPdfPages": [
+        16
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2024-cs2-q41",
+      "year": 2024,
+      "session": "CS2",
+      "officialPdf": "documents/2024-paper-CS224S6.pdf",
+      "officialPdfPage": 28,
+      "officialPdfPages": [
+        28,
+        29
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2024-cs2-q50",
+      "year": 2024,
+      "session": "CS2",
+      "officialPdf": "documents/2024-paper-CS224S6.pdf",
+      "officialPdfPage": 35,
+      "officialPdfPages": [
+        35
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2024-cs2-q59",
+      "year": 2024,
+      "session": "CS2",
+      "officialPdf": "documents/2024-paper-CS224S6.pdf",
+      "officialPdfPage": 38,
+      "officialPdfPages": [
+        38
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2024-cs2-q60",
+      "year": 2024,
+      "session": "CS2",
+      "officialPdf": "documents/2024-paper-CS224S6.pdf",
+      "officialPdfPage": 38,
+      "officialPdfPages": [
+        38
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2023-cs-q05",
+      "year": 2023,
+      "session": "CS",
+      "officialPdf": "documents/2023-paper-cs_2023.pdf",
+      "officialPdfPage": 3,
+      "officialPdfPages": [
+        3,
+        4
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2023-cs-q10",
+      "year": 2023,
+      "session": "CS",
+      "officialPdf": "documents/2023-paper-cs_2023.pdf",
+      "officialPdfPage": 7,
+      "officialPdfPages": [
+        7,
+        8
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2023-cs-q14",
+      "year": 2023,
+      "session": "CS",
+      "officialPdf": "documents/2023-paper-cs_2023.pdf",
+      "officialPdfPage": 11,
+      "officialPdfPages": [
+        11,
+        12
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2023-cs-q19",
+      "year": 2023,
+      "session": "CS",
+      "officialPdf": "documents/2023-paper-cs_2023.pdf",
+      "officialPdfPage": 16,
+      "officialPdfPages": [
+        16,
+        17,
+        18
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2023-cs-q21",
+      "year": 2023,
+      "session": "CS",
+      "officialPdf": "documents/2023-paper-cs_2023.pdf",
+      "officialPdfPage": 19,
+      "officialPdfPages": [
+        19,
+        20
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2023-cs-q30",
+      "year": 2023,
+      "session": "CS",
+      "officialPdf": "documents/2023-paper-cs_2023.pdf",
+      "officialPdfPage": 28,
+      "officialPdfPages": [
+        28,
+        29
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2023-cs-q37",
+      "year": 2023,
+      "session": "CS",
+      "officialPdf": "documents/2023-paper-cs_2023.pdf",
+      "officialPdfPage": 37,
+      "officialPdfPages": [
+        37,
+        38,
+        39
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2023-cs-q40",
+      "year": 2023,
+      "session": "CS",
+      "officialPdf": "documents/2023-paper-cs_2023.pdf",
+      "officialPdfPage": 41,
+      "officialPdfPages": [
+        41,
+        42
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2023-cs-q43",
+      "year": 2023,
+      "session": "CS",
+      "officialPdf": "documents/2023-paper-cs_2023.pdf",
+      "officialPdfPage": 45,
+      "officialPdfPages": [
+        45,
+        46
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2023-cs-q44",
+      "year": 2023,
+      "session": "CS",
+      "officialPdf": "documents/2023-paper-cs_2023.pdf",
+      "officialPdfPage": 46,
+      "officialPdfPages": [
+        46,
+        47,
+        48
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2023-cs-q47",
+      "year": 2023,
+      "session": "CS",
+      "officialPdf": "documents/2023-paper-cs_2023.pdf",
+      "officialPdfPage": 50,
+      "officialPdfPages": [
+        50,
+        51
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2023-cs-q62",
+      "year": 2023,
+      "session": "CS",
+      "officialPdf": "documents/2023-paper-cs_2023.pdf",
+      "officialPdfPage": 65,
+      "officialPdfPages": [
+        65,
+        66,
+        67
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2022-cs-q05",
+      "year": 2022,
+      "session": "CS",
+      "officialPdf": "documents/2022-paper-cs_2022.pdf",
+      "officialPdfPage": 5,
+      "officialPdfPages": [
+        5,
+        6
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2022-cs-q10",
+      "year": 2022,
+      "session": "CS",
+      "officialPdf": "documents/2022-paper-cs_2022.pdf",
+      "officialPdfPage": 10,
+      "officialPdfPages": [
+        10,
+        11
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2022-cs-q12",
+      "year": 2022,
+      "session": "CS",
+      "officialPdf": "documents/2022-paper-cs_2022.pdf",
+      "officialPdfPage": 11,
+      "officialPdfPages": [
+        11,
+        12
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2022-cs-q15",
+      "year": 2022,
+      "session": "CS",
+      "officialPdf": "documents/2022-paper-cs_2022.pdf",
+      "officialPdfPage": 13,
+      "officialPdfPages": [
+        13
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2022-cs-q22",
+      "year": 2022,
+      "session": "CS",
+      "officialPdf": "documents/2022-paper-cs_2022.pdf",
+      "officialPdfPage": 18,
+      "officialPdfPages": [
+        18,
+        19
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2022-cs-q40",
+      "year": 2022,
+      "session": "CS",
+      "officialPdf": "documents/2022-paper-cs_2022.pdf",
+      "officialPdfPage": 26,
+      "officialPdfPages": [
+        26,
+        27
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2022-cs-q44",
+      "year": 2022,
+      "session": "CS",
+      "officialPdf": "documents/2022-paper-cs_2022.pdf",
+      "officialPdfPage": 29,
+      "officialPdfPages": [
+        29,
+        30
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2022-cs-q50",
+      "year": 2022,
+      "session": "CS",
+      "officialPdf": "documents/2022-paper-cs_2022.pdf",
+      "officialPdfPage": 33,
+      "officialPdfPages": [
+        33,
+        34
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2022-cs-q56",
+      "year": 2022,
+      "session": "CS",
+      "officialPdf": "documents/2022-paper-cs_2022.pdf",
+      "officialPdfPage": 38,
+      "officialPdfPages": [
+        38
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2022-cs-q57",
+      "year": 2022,
+      "session": "CS",
+      "officialPdf": "documents/2022-paper-cs_2022.pdf",
+      "officialPdfPage": 38,
+      "officialPdfPages": [
+        38,
+        39
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2021-cs1-q02",
+      "year": 2021,
+      "session": "CS1",
+      "officialPdf": "documents/2021-paper-cs_2021.pdf",
+      "officialPdfPage": 3,
+      "officialPdfPages": [
+        3,
+        4
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2021-cs1-q04",
+      "year": 2021,
+      "session": "CS1",
+      "officialPdf": "documents/2021-paper-cs_2021.pdf",
+      "officialPdfPage": 5,
+      "officialPdfPages": [
+        5,
+        6
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2021-cs1-q27",
+      "year": 2021,
+      "session": "CS1",
+      "officialPdf": "documents/2021-paper-cs_2021.pdf",
+      "officialPdfPage": 20,
+      "officialPdfPages": [
+        20
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2021-cs1-q38",
+      "year": 2021,
+      "session": "CS1",
+      "officialPdf": "documents/2021-paper-cs_2021.pdf",
+      "officialPdfPage": 25,
+      "officialPdfPages": [
+        25
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2021-cs1-q39",
+      "year": 2021,
+      "session": "CS1",
+      "officialPdf": "documents/2021-paper-cs_2021.pdf",
+      "officialPdfPage": 25,
+      "officialPdfPages": [
+        25,
+        26
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2021-cs1-q41",
+      "year": 2021,
+      "session": "CS1",
+      "officialPdf": "documents/2021-paper-cs_2021.pdf",
+      "officialPdfPage": 27,
+      "officialPdfPages": [
+        27,
+        28
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2021-cs1-q48",
+      "year": 2021,
+      "session": "CS1",
+      "officialPdf": "documents/2021-paper-cs_2021.pdf",
+      "officialPdfPage": 32,
+      "officialPdfPages": [
+        32,
+        33
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2021-cs1-q57",
+      "year": 2021,
+      "session": "CS1",
+      "officialPdf": "documents/2021-paper-cs_2021.pdf",
+      "officialPdfPage": 38,
+      "officialPdfPages": [
+        38,
+        39
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2021-cs1-q61",
+      "year": 2021,
+      "session": "CS1",
+      "officialPdf": "documents/2021-paper-cs_2021.pdf",
+      "officialPdfPage": 40,
+      "officialPdfPages": [
+        40
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2021-cs1-q64",
+      "year": 2021,
+      "session": "CS1",
+      "officialPdf": "documents/2021-paper-cs_2021.pdf",
+      "officialPdfPage": 41,
+      "officialPdfPages": [
+        41
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2021-cs2-q02",
+      "year": 2021,
+      "session": "CS2",
+      "officialPdf": "documents/2021-paper-cs_2021.pdf",
+      "officialPdfPage": 47,
+      "officialPdfPages": [
+        47,
+        48
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2021-cs2-q07",
+      "year": 2021,
+      "session": "CS2",
+      "officialPdf": "documents/2021-paper-cs_2021.pdf",
+      "officialPdfPage": 51,
+      "officialPdfPages": [
+        51,
+        52
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2021-cs2-q09",
+      "year": 2021,
+      "session": "CS2",
+      "officialPdf": "documents/2021-paper-cs_2021.pdf",
+      "officialPdfPage": 53,
+      "officialPdfPages": [
+        53,
+        54
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2021-cs2-q15",
+      "year": 2021,
+      "session": "CS2",
+      "officialPdf": "documents/2021-paper-cs_2021.pdf",
+      "officialPdfPage": 57,
+      "officialPdfPages": [
+        57,
+        58
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2021-cs2-q27",
+      "year": 2021,
+      "session": "CS2",
+      "officialPdf": "documents/2021-paper-cs_2021.pdf",
+      "officialPdfPage": 64,
+      "officialPdfPages": [
+        64
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2021-cs2-q55",
+      "year": 2021,
+      "session": "CS2",
+      "officialPdf": "documents/2021-paper-cs_2021.pdf",
+      "officialPdfPage": 82,
+      "officialPdfPages": [
+        82,
+        83
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2021-cs2-q56",
+      "year": 2021,
+      "session": "CS2",
+      "officialPdf": "documents/2021-paper-cs_2021.pdf",
+      "officialPdfPage": 83,
+      "officialPdfPages": [
+        83,
+        84
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2021-cs2-q58",
+      "year": 2021,
+      "session": "CS2",
+      "officialPdf": "documents/2021-paper-cs_2021.pdf",
+      "officialPdfPage": 85,
+      "officialPdfPages": [
+        85
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2021-cs2-q65",
+      "year": 2021,
+      "session": "CS2",
+      "officialPdf": "documents/2021-paper-cs_2021.pdf",
+      "officialPdfPage": 88,
+      "officialPdfPages": [
+        88,
+        89,
+        90
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2020-cs-q05",
+      "year": 2020,
+      "session": "CS",
+      "officialPdf": "documents/2020-paper-cs_2020.pdf",
+      "officialPdfPage": 1,
+      "officialPdfPages": [
+        1,
+        2
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2020-cs-q10",
+      "year": 2020,
+      "session": "CS",
+      "officialPdf": "documents/2020-paper-cs_2020.pdf",
+      "officialPdfPage": 3,
+      "officialPdfPages": [
+        3
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2020-cs-q14",
+      "year": 2020,
+      "session": "CS",
+      "officialPdf": "documents/2020-paper-cs_2020.pdf",
+      "officialPdfPage": 4,
+      "officialPdfPages": [
+        4
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2020-cs-q23",
+      "year": 2020,
+      "session": "CS",
+      "officialPdf": "documents/2020-paper-cs_2020.pdf",
+      "officialPdfPage": 6,
+      "officialPdfPages": [
+        6,
+        7
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2020-cs-q38",
+      "year": 2020,
+      "session": "CS",
+      "officialPdf": "documents/2020-paper-cs_2020.pdf",
+      "officialPdfPage": 9,
+      "officialPdfPages": [
+        9,
+        10
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2020-cs-q44",
+      "year": 2020,
+      "session": "CS",
+      "officialPdf": "documents/2020-paper-cs_2020.pdf",
+      "officialPdfPage": 11,
+      "officialPdfPages": [
+        11
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2020-cs-q60",
+      "year": 2020,
+      "session": "CS",
+      "officialPdf": "documents/2020-paper-cs_2020.pdf",
+      "officialPdfPage": 15,
+      "officialPdfPages": [
+        15
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2019-cs-q06",
+      "year": 2019,
+      "session": "CS",
+      "officialPdf": "documents/2019-paper-cs_2019.pdf",
+      "officialPdfPage": 1,
+      "officialPdfPages": [
+        1,
+        2
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2019-cs-q10",
+      "year": 2019,
+      "session": "CS",
+      "officialPdf": "documents/2019-paper-cs_2019.pdf",
+      "officialPdfPage": 3,
+      "officialPdfPages": [
+        3,
+        4
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2019-cs-q12",
+      "year": 2019,
+      "session": "CS",
+      "officialPdf": "documents/2019-paper-cs_2019.pdf",
+      "officialPdfPage": 4,
+      "officialPdfPages": [
+        4
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2019-cs-q29",
+      "year": 2019,
+      "session": "CS",
+      "officialPdf": "documents/2019-paper-cs_2019.pdf",
+      "officialPdfPage": 7,
+      "officialPdfPages": [
+        7,
+        8
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2019-cs-q33",
+      "year": 2019,
+      "session": "CS",
+      "officialPdf": "documents/2019-paper-cs_2019.pdf",
+      "officialPdfPage": 8,
+      "officialPdfPages": [
+        8
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2019-cs-q40",
+      "year": 2019,
+      "session": "CS",
+      "officialPdf": "documents/2019-paper-cs_2019.pdf",
+      "officialPdfPage": 10,
+      "officialPdfPages": [
+        10
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2019-cs-q46",
+      "year": 2019,
+      "session": "CS",
+      "officialPdf": "documents/2019-paper-cs_2019.pdf",
+      "officialPdfPage": 12,
+      "officialPdfPages": [
+        12
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2019-cs-q51",
+      "year": 2019,
+      "session": "CS",
+      "officialPdf": "documents/2019-paper-cs_2019.pdf",
+      "officialPdfPage": 13,
+      "officialPdfPages": [
+        13
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2019-cs-q61",
+      "year": 2019,
+      "session": "CS",
+      "officialPdf": "documents/2019-paper-cs_2019.pdf",
+      "officialPdfPage": 15,
+      "officialPdfPages": [
+        15
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2019-cs-q65",
+      "year": 2019,
+      "session": "CS",
+      "officialPdf": "documents/2019-paper-cs_2019.pdf",
+      "officialPdfPage": 16,
+      "officialPdfPages": [
+        16
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2018-cs-q13",
+      "year": 2018,
+      "session": "CS",
+      "officialPdf": "documents/2018-paper-CS2018.pdf",
+      "officialPdfPage": 4,
+      "officialPdfPages": [
+        4
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2018-cs-q32",
+      "year": 2018,
+      "session": "CS",
+      "officialPdf": "documents/2018-paper-CS2018.pdf",
+      "officialPdfPage": 9,
+      "officialPdfPages": [
+        9
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2018-cs-q48",
+      "year": 2018,
+      "session": "CS",
+      "officialPdf": "documents/2018-paper-CS2018.pdf",
+      "officialPdfPage": 15,
+      "officialPdfPages": [
+        15
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2018-cs-q57",
+      "year": 2018,
+      "session": "CS",
+      "officialPdf": "documents/2018-paper-CS2018.pdf",
+      "officialPdfPage": 20,
+      "officialPdfPages": [
+        20
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2018-cs-q57",
+      "year": 2018,
+      "session": "CS",
+      "officialPdf": "documents/2018-paper-CS2018.pdf",
+      "officialPdfPage": 20,
+      "officialPdfPages": [
+        20
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2018-cs-q62",
+      "year": 2018,
+      "session": "CS",
+      "officialPdf": "documents/2018-paper-CS2018.pdf",
+      "officialPdfPage": 21,
+      "officialPdfPages": [
+        21
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2017-cs1-q14",
+      "year": 2017,
+      "session": "CS1",
+      "officialPdf": "documents/2017-paper-CS1.pdf",
+      "officialPdfPage": 8,
+      "officialPdfPages": [
+        8
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2017-cs1-q28",
+      "year": 2017,
+      "session": "CS1",
+      "officialPdf": "documents/2017-paper-CS1.pdf",
+      "officialPdfPage": 14,
+      "officialPdfPages": [
+        14
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2017-cs1-q31",
+      "year": 2017,
+      "session": "CS1",
+      "officialPdf": "documents/2017-paper-CS1.pdf",
+      "officialPdfPage": 14,
+      "officialPdfPages": [
+        14
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2017-cs2-q10",
+      "year": 2017,
+      "session": "CS2",
+      "officialPdf": "documents/2017-paper-CS2-2017.pdf",
+      "officialPdfPage": 5,
+      "officialPdfPages": [
+        5
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2017-cs2-q65",
+      "year": 2017,
+      "session": "CS2",
+      "officialPdf": "documents/2017-paper-CS2-2017.pdf",
+      "officialPdfPage": 25,
+      "officialPdfPages": [
+        25,
+        26,
+        27
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2016-cs1-q21",
+      "year": 2016,
+      "session": "CS1",
+      "officialPdf": "documents/2016-paper-CS2016.pdf",
+      "officialPdfPage": 6,
+      "officialPdfPages": [
+        6
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2016-cs1-q53",
+      "year": 2016,
+      "session": "CS1",
+      "officialPdf": "documents/2016-paper-CS2016.pdf",
+      "officialPdfPage": 17,
+      "officialPdfPages": [
+        17
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2016-cs2-q09",
+      "year": 2016,
+      "session": "CS2",
+      "officialPdf": "documents/2016-paper-CS2016.pdf",
+      "officialPdfPage": 24,
+      "officialPdfPages": [
+        24
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2016-cs2-q10",
+      "year": 2016,
+      "session": "CS2",
+      "officialPdf": "documents/2016-paper-CS2016.pdf",
+      "officialPdfPage": 25,
+      "officialPdfPages": [
+        25,
+        26
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2016-cs2-q49",
+      "year": 2016,
+      "session": "CS2",
+      "officialPdf": "documents/2016-paper-CS2016.pdf",
+      "officialPdfPage": 36,
+      "officialPdfPages": [
+        36
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2016-cs2-q60",
+      "year": 2016,
+      "session": "CS2",
+      "officialPdf": "documents/2016-paper-CS2016.pdf",
+      "officialPdfPage": 41,
+      "officialPdfPages": [
+        41
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs1-q08",
+      "year": 2015,
+      "session": "CS1",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 4,
+      "officialPdfPages": [
+        4
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs1-q16",
+      "year": 2015,
+      "session": "CS1",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 8,
+      "officialPdfPages": [
+        8
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs1-q30",
+      "year": 2015,
+      "session": "CS1",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 12,
+      "officialPdfPages": [
+        12
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs1-q37",
+      "year": 2015,
+      "session": "CS1",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 14,
+      "officialPdfPages": [
+        14
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs1-q40",
+      "year": 2015,
+      "session": "CS1",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 15,
+      "officialPdfPages": [
+        15
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs1-q42",
+      "year": 2015,
+      "session": "CS1",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 15,
+      "officialPdfPages": [
+        15
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs1-q46",
+      "year": 2015,
+      "session": "CS1",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 17,
+      "officialPdfPages": [
+        17
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs1-q49",
+      "year": 2015,
+      "session": "CS1",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 18,
+      "officialPdfPages": [
+        18
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs1-q50",
+      "year": 2015,
+      "session": "CS1",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 18,
+      "officialPdfPages": [
+        18
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs1-q61",
+      "year": 2015,
+      "session": "CS1",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 22,
+      "officialPdfPages": [
+        22
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs1-q63",
+      "year": 2015,
+      "session": "CS1",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 23,
+      "officialPdfPages": [
+        23
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs2-q07",
+      "year": 2015,
+      "session": "CS2",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 29,
+      "officialPdfPages": [
+        29
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs2-q27",
+      "year": 2015,
+      "session": "CS2",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 35,
+      "officialPdfPages": [
+        35
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs2-q32",
+      "year": 2015,
+      "session": "CS2",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 36,
+      "officialPdfPages": [
+        36
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs2-q36",
+      "year": 2015,
+      "session": "CS2",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 38,
+      "officialPdfPages": [
+        38
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs2-q47",
+      "year": 2015,
+      "session": "CS2",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 42,
+      "officialPdfPages": [
+        42
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs2-q48",
+      "year": 2015,
+      "session": "CS2",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 42,
+      "officialPdfPages": [
+        42
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs2-q51",
+      "year": 2015,
+      "session": "CS2",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 45,
+      "officialPdfPages": [
+        45
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs3-q08",
+      "year": 2015,
+      "session": "CS3",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 55,
+      "officialPdfPages": [
+        55
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs3-q09",
+      "year": 2015,
+      "session": "CS3",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 56,
+      "officialPdfPages": [
+        56
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs3-q31",
+      "year": 2015,
+      "session": "CS3",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 63,
+      "officialPdfPages": [
+        63
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs3-q36",
+      "year": 2015,
+      "session": "CS3",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 65,
+      "officialPdfPages": [
+        65
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs3-q48",
+      "year": 2015,
+      "session": "CS3",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 70,
+      "officialPdfPages": [
+        70
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs3-q51",
+      "year": 2015,
+      "session": "CS3",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 72,
+      "officialPdfPages": [
+        72
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs3-q57",
+      "year": 2015,
+      "session": "CS3",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 75,
+      "officialPdfPages": [
+        75
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs3-q58",
+      "year": 2015,
+      "session": "CS3",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 75,
+      "officialPdfPages": [
+        75
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2015-cs3-q63",
+      "year": 2015,
+      "session": "CS3",
+      "officialPdf": "documents/2015-paper-CS2015.pdf",
+      "officialPdfPage": 77,
+      "officialPdfPages": [
+        77
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2014-cs1-q23",
+      "year": 2014,
+      "session": "CS1",
+      "officialPdf": "documents/2014-paper-cs_2014.pdf",
+      "officialPdfPage": 10,
+      "officialPdfPages": [
+        10
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2014-cs1-q26",
+      "year": 2014,
+      "session": "CS1",
+      "officialPdf": "documents/2014-paper-cs_2014.pdf",
+      "officialPdfPage": 11,
+      "officialPdfPages": [
+        11
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2014-cs1-q46",
+      "year": 2014,
+      "session": "CS1",
+      "officialPdf": "documents/2014-paper-cs_2014.pdf",
+      "officialPdfPage": 16,
+      "officialPdfPages": [
+        16
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2014-cs1-q48",
+      "year": 2014,
+      "session": "CS1",
+      "officialPdf": "documents/2014-paper-cs_2014.pdf",
+      "officialPdfPage": 17,
+      "officialPdfPages": [
+        17
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2014-cs1-q55",
+      "year": 2014,
+      "session": "CS1",
+      "officialPdf": "documents/2014-paper-cs_2014.pdf",
+      "officialPdfPage": 19,
+      "officialPdfPages": [
+        19
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2014-cs2-q09",
+      "year": 2014,
+      "session": "CS2",
+      "officialPdf": "documents/2014-paper-cs_2014.pdf",
+      "officialPdfPage": 29,
+      "officialPdfPages": [
+        29
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2014-cs2-q35",
+      "year": 2014,
+      "session": "CS2",
+      "officialPdf": "documents/2014-paper-cs_2014.pdf",
+      "officialPdfPage": 34,
+      "officialPdfPages": [
+        34,
+        35
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2014-cs2-q36",
+      "year": 2014,
+      "session": "CS2",
+      "officialPdf": "documents/2014-paper-cs_2014.pdf",
+      "officialPdfPage": 35,
+      "officialPdfPages": [
+        35
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2014-cs2-q49",
+      "year": 2014,
+      "session": "CS2",
+      "officialPdf": "documents/2014-paper-cs_2014.pdf",
+      "officialPdfPage": 40,
+      "officialPdfPages": [
+        40
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2014-cs2-q62",
+      "year": 2014,
+      "session": "CS2",
+      "officialPdf": "documents/2014-paper-cs_2014.pdf",
+      "officialPdfPage": 43,
+      "officialPdfPages": [
+        43
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2014-cs3-q09",
+      "year": 2014,
+      "session": "CS3",
+      "officialPdf": "documents/2014-paper-cs_2014.pdf",
+      "officialPdfPage": 52,
+      "officialPdfPages": [
+        52
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2014-cs3-q22",
+      "year": 2014,
+      "session": "CS3",
+      "officialPdf": "documents/2014-paper-cs_2014.pdf",
+      "officialPdfPage": 55,
+      "officialPdfPages": [
+        55
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2014-cs3-q23",
+      "year": 2014,
+      "session": "CS3",
+      "officialPdf": "documents/2014-paper-cs_2014.pdf",
+      "officialPdfPage": 56,
+      "officialPdfPages": [
+        56
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2014-cs3-q55",
+      "year": 2014,
+      "session": "CS3",
+      "officialPdf": "documents/2014-paper-cs_2014.pdf",
+      "officialPdfPage": 64,
+      "officialPdfPages": [
+        64
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2013-cs-q14",
+      "year": 2013,
+      "session": "CS",
+      "officialPdf": "documents/2013-paper-CS2013.pdf",
+      "officialPdfPage": 5,
+      "officialPdfPages": [
+        5
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2013-cs-q33",
+      "year": 2013,
+      "session": "CS",
+      "officialPdf": "documents/2013-paper-CS2013.pdf",
+      "officialPdfPage": 8,
+      "officialPdfPages": [
+        8
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2013-cs-q38",
+      "year": 2013,
+      "session": "CS",
+      "officialPdf": "documents/2013-paper-CS2013.pdf",
+      "officialPdfPage": 9,
+      "officialPdfPages": [
+        9
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2013-cs-q38",
+      "year": 2013,
+      "session": "CS",
+      "officialPdf": "documents/2013-paper-CS2013.pdf",
+      "officialPdfPage": 9,
+      "officialPdfPages": [
+        9
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2012-cs-q12",
+      "year": 2012,
+      "session": "CS",
+      "officialPdf": "documents/2012-paper-CS2012.pdf",
+      "officialPdfPage": 3,
+      "officialPdfPages": [
+        3
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2012-cs-q26",
+      "year": 2012,
+      "session": "CS",
+      "officialPdf": "documents/2012-paper-CS2012.pdf",
+      "officialPdfPage": 6,
+      "officialPdfPages": [
+        6
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2012-cs-q27",
+      "year": 2012,
+      "session": "CS",
+      "officialPdf": "documents/2012-paper-CS2012.pdf",
+      "officialPdfPage": 6,
+      "officialPdfPages": [
+        6
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2012-cs-q36",
+      "year": 2012,
+      "session": "CS",
+      "officialPdf": "documents/2012-paper-CS2012.pdf",
+      "officialPdfPage": 9,
+      "officialPdfPages": [
+        9
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2012-cs-q40",
+      "year": 2012,
+      "session": "CS",
+      "officialPdf": "documents/2012-paper-CS2012.pdf",
+      "officialPdfPage": 10,
+      "officialPdfPages": [
+        10
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2012-cs-q46",
+      "year": 2012,
+      "session": "CS",
+      "officialPdf": "documents/2012-paper-CS2012.pdf",
+      "officialPdfPage": 11,
+      "officialPdfPages": [
+        11
+      ],
+      "diagramDependencyType": "vector_diagram_detected",
+      "reviewStatus": "pending_extraction_key_verified"
+    },
+    {
+      "questionId": "gate-2012-cs-q56",
+      "year": 2012,
+      "session": "CS",
+      "officialPdf": "documents/2012-paper-CS2012.pdf",
+      "officialPdfPage": 16,
+      "officialPdfPages": [
+        16
+      ],
+      "diagramDependencyType": "raster_diagram_extraction_required",
+      "reviewStatus": "pending_extraction_key_verified"
+    }
+  ]
+}

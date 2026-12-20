@@ -1,0 +1,172 @@
+{
+  "papersProcessed": 5,
+  "expectedTotalRecords": 325,
+  "actualTotalRecords": 325,
+  "duplicateIds": 0,
+  "schemaValidationPassed": true,
+  "typeCounts": {
+    "null": 195,
+    "MCQ": 83,
+    "NAT": 47
+  },
+  "reconciledNonQuarantined": 16,
+  "quarantinedCount": 309,
+  "quarantineReasonCounts": {
+    "scanned_pdf_no_text_layer": 195,
+    "scanned_key_unparsed_ocr_required": 130,
+    "identity_unresolved_no_exact_hash_or_crosswalk": 113,
+    "raster_diagram_extraction_required": 66,
+    "embedded_key_unparsed_ocr_required": 65,
+    "vector_diagram_detected": 2,
+    "scoring_boundary_marks_to_all": 1,
+    "scoring_boundary_multiple_nat_ranges": 1,
+    "option_order_invalid:['A', 'B', 'C']": 1,
+    "option_order_invalid:['A', 'C', 'D', 'B']": 1,
+    "option_order_invalid:['A', 'C']": 1,
+    "taxonomy_unmapped": 1
+  },
+  "taxonomyCoverage": {
+    "statusCounts": {
+      "unmatched_identity_ga_or_null": 308,
+      "mapped_exact_topic": 15,
+      "broad_or_unmapped": 1,
+      "mapped_chapter_fallback": 1
+    },
+    "bySubjectId": {
+      "unassigned_null": 292,
+      "aptitude": 20,
+      "coa": 3,
+      "toc": 2,
+      "cn": 2,
+      "eng-math": 2,
+      "pds": 2,
+      "compiler-design": 1,
+      "os": 1
+    }
+  },
+  "yearSessionCoverage": [
+    {
+      "year": 2021,
+      "session": "CS1",
+      "setLabel": "Set 1",
+      "expectedCount": 65,
+      "actualCount": 65,
+      "totalMarks": null,
+      "reconciledNonQuarantined": 0,
+      "quarantinedCount": 65,
+      "mcq": 0,
+      "msq": 0,
+      "nat": 0,
+      "diagramCount": 0,
+      "typeDiscrepancies": 0,
+      "scoringBoundaryItems": 0,
+      "validations": {
+        "allKeysParsedFromPdf": false,
+        "allPaperQuestionsFoundInPdf": false,
+        "allOptionOrdersValid": false,
+        "allNatRangesValid": false,
+        "totalMarksEquals100": false,
+        "sessionBoundaryValidated": true
+      }
+    },
+    {
+      "year": 2021,
+      "session": "CS2",
+      "setLabel": "Set 2",
+      "expectedCount": 65,
+      "actualCount": 65,
+      "totalMarks": null,
+      "reconciledNonQuarantined": 0,
+      "quarantinedCount": 65,
+      "mcq": 0,
+      "msq": 0,
+      "nat": 0,
+      "diagramCount": 0,
+      "typeDiscrepancies": 0,
+      "scoringBoundaryItems": 0,
+      "validations": {
+        "allKeysParsedFromPdf": false,
+        "allPaperQuestionsFoundInPdf": false,
+        "allOptionOrdersValid": false,
+        "allNatRangesValid": false,
+        "totalMarksEquals100": false,
+        "sessionBoundaryValidated": true
+      }
+    },
+    {
+      "year": 2020,
+      "session": "CS",
+      "setLabel": "Standard Set",
+      "expectedCount": 65,
+      "actualCount": 65,
+      "totalMarks": 100,
+      "reconciledNonQuarantined": 0,
+      "quarantinedCount": 65,
+      "mcq": 42,
+      "msq": 0,
+      "nat": 23,
+      "diagramCount": 62,
+      "typeDiscrepancies": 0,
+      "scoringBoundaryItems": 2,
+      "validations": {
+        "allKeysParsedFromPdf": true,
+        "allPaperQuestionsFoundInPdf": true,
+        "allOptionOrdersValid": true,
+        "allNatRangesValid": true,
+        "totalMarksEquals100": true
+      }
+    },
+    {
+      "year": 2019,
+      "session": "CS",
+      "setLabel": "Standard Set",
+      "expectedCount": 65,
+      "actualCount": 65,
+      "totalMarks": null,
+      "reconciledNonQuarantined": 0,
+      "quarantinedCount": 65,
+      "mcq": 0,
+      "msq": 0,
+      "nat": 0,
+      "diagramCount": 0,
+      "typeDiscrepancies": 0,
+      "scoringBoundaryItems": 0,
+      "validations": {
+        "allKeysParsedFromPdf": false,
+        "allPaperQuestionsFoundInPdf": false,
+        "allOptionOrdersValid": false,
+        "allNatRangesValid": false,
+        "totalMarksEquals100": false,
+        "sessionBoundaryValidated": true
+      }
+    },
+    {
+      "year": 2018,
+      "session": "CS",
+      "setLabel": "Standard Set",
+      "expectedCount": 65,
+      "actualCount": 65,
+      "totalMarks": 100,
+      "reconciledNonQuarantined": 16,
+      "quarantinedCount": 49,
+      "mcq": 41,
+      "msq": 0,
+      "nat": 24,
+      "diagramCount": 4,
+      "typeDiscrepancies": 0,
+      "scoringBoundaryItems": 0,
+      "validations": {
+        "allKeysParsedFromPdf": true,
+        "allPaperQuestionsFoundInPdf": true,
+        "allOptionOrdersValid": false,
+        "allNatRangesValid": true,
+        "totalMarksEquals100": true
+      }
+    }
+  ],
+  "redistributionPermissionStatus": "unresolved",
+  "outputs": {
+    "consolidatedMetadata": "gate-collection\\metadata\\canonical-2018-2021.json",
+    "quarantineReport": "gate-collection\\reports\\batch-quarantine-2018-2021.json"
+  }
+}

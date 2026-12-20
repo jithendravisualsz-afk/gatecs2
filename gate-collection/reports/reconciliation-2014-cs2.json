@@ -1,0 +1,224 @@
+{
+  "paper": "GATE 2014 CS2",
+  "formatAdapter": "embedded_section_scoped",
+  "setLabel": "Set 2",
+  "expectedCount": 65,
+  "actualCount": 65,
+  "totalMarks": 100,
+  "summary": {
+    "total": 65,
+    "type_MCQ": 42,
+    "section_GA": 10,
+    "reconciled_non_quarantined": 49,
+    "quarantined": 16,
+    "type_NAT": 23,
+    "section_CS": 55
+  },
+  "validations": {
+    "allKeysParsedFromPdf": true,
+    "allPaperQuestionsFoundInPdf": true,
+    "allOptionOrdersValid": false,
+    "allNatRangesValid": true,
+    "totalMarksEquals100": true
+  },
+  "typeDiscrepanciesOfficialVsArchive": [],
+  "scoringBoundaryItems": [],
+  "diagramExtractionRequired": [
+    {
+      "officialNumber": 9,
+      "paperPage": 29,
+      "rasterImages": [
+        "p29:xref982"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20142/q64.jpg"
+      ]
+    },
+    {
+      "officialNumber": 35,
+      "paperPage": 34,
+      "rasterImages": [
+        "p34:xref1486",
+        "p34:xref1487",
+        "p34:xref1496",
+        "p34:xref1497",
+        "p34:xref1498",
+        "p34:xref1499",
+        "p34:xref1500",
+        "p34:xref1501",
+        "p34:xref1502",
+        "p34:xref1503",
+        "p34:xref1488",
+        "p34:xref1489",
+        "p34:xref1490",
+        "p34:xref1491",
+        "p34:xref1492",
+        "p34:xref1493",
+        "p34:xref1494",
+        "p34:xref1495"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20142/q25.jpg"
+      ]
+    },
+    {
+      "officialNumber": 62,
+      "paperPage": 43,
+      "rasterImages": [
+        "p43:xref1457"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20142/q52.jpg"
+      ]
+    }
+  ],
+  "quarantinedCount": 16,
+  "quarantinedItems": [
+    {
+      "officialNumber": 3,
+      "paperPage": 28,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 5,
+      "paperPage": 28,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 9,
+      "paperPage": 29,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 10,
+      "paperPage": 29,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 13,
+      "paperPage": 30,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 14,
+      "paperPage": 30,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 25,
+      "paperPage": 32,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 26,
+      "paperPage": 32,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "taxonomy_unmapped"
+      ]
+    },
+    {
+      "officialNumber": 35,
+      "paperPage": 34,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 36,
+      "paperPage": 35,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 46,
+      "paperPage": 39,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "option_order_invalid:['B', 'C', 'D']"
+      ]
+    },
+    {
+      "officialNumber": 49,
+      "paperPage": 40,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 56,
+      "paperPage": 42,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ]
+    },
+    {
+      "officialNumber": 57,
+      "paperPage": 42,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 59,
+      "paperPage": 42,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 62,
+      "paperPage": 43,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    }
+  ],
+  "redistributionPermissionStatus": "unresolved",
+  "outputCanonicalPath": "metadata/canonical-2014-cs2.json"
+}

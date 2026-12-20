@@ -1,0 +1,564 @@
+{
+  "range": "2007-2026",
+  "totalRecords": 1985,
+  "reconciledNonQuarantined": 1442,
+  "quarantinedCount": 543,
+  "identityMatchedCount": 1985,
+  "keyVerifiedCount": 1625,
+  "taxonomyAssignedCount": 1949,
+  "taxonomyUnassignedCount": 36,
+  "legacyOutOfSyllabusCount": 34,
+  "distinctTopicsCovered": 72,
+  "uncoveredTopics": [],
+  "keySourceCounts": {
+    "official_text_layer": 1235,
+    "ocr_visually_verified": 195,
+    "official_text_and_green_tick_pixel": 195,
+    "none_published": 360
+  },
+  "subjectCounts": {
+    "eng-math": 314,
+    "aptitude": 270,
+    "pds": 229,
+    "toc": 166,
+    "cn": 160,
+    "os": 152,
+    "coa": 151,
+    "dbms": 141,
+    "algorithms": 139,
+    "digital-logic": 126,
+    "compiler-design": 101,
+    "legacy_software-engineering": 25,
+    "legacy_numerical-methods": 6,
+    "legacy_web-technology": 3,
+    "unassigned_null": 2
+  },
+  "legacySubjectCounts": {
+    "software-engineering": 25,
+    "web-technology": 3,
+    "numerical-methods": 6
+  },
+  "topicCounts": {
+    "pds-c-pointers": 91,
+    "toc-reg-dfa": 73,
+    "ga-v-rc": 70,
+    "ga-q-counting": 65,
+    "em-dm-graphs": 64,
+    "em-dm-sets": 59,
+    "os-proc-sched": 55,
+    "ga-v-grammar": 51,
+    "coa-mem-cache": 50,
+    "ga-q-numbers": 48,
+    "cd-tr-opt": 48,
+    "cn-net-ip": 46,
+    "toc-cfg-grammars": 45,
+    "cd-parse-topdown": 42,
+    "algo-gr-sp": 42,
+    "algo-comp-asymptotic": 41,
+    "coa-isa-addressing": 40,
+    "dbms-des-er": 40,
+    "pds-tr-bst": 39,
+    "em-calc-limits": 39,
+    "dl-gates": 36,
+    "ga-q-di": 36,
+    "cn-tr-tcp": 35,
+    "pds-lin-lists": 35,
+    "em-dm-logic": 35,
+    "dl-num-systems": 34,
+    "dbms-des-sql": 34,
+    "pds-tr-avl-heap": 31,
+    "dbms-txn-serial": 30,
+    "cn-tr-app": 25,
+    "os-proc-sync": 25,
+    "em-la-eigen": 24,
+    "coa-pipe-hazards": 24,
+    "cn-lnk-flow": 24,
+    "os-mem-paging": 24,
+    "toc-tm-decidability": 24,
+    "os-mem-replacement": 24,
+    "dbms-des-norm": 22,
+    "algo-comp-sorting": 21,
+    "coa-mem-io": 20,
+    "dl-comb-kmap": 20,
+    "em-prob-dist": 17,
+    "os-proc-deadlock": 17,
+    "pds-c-recursion": 17,
+    "pds-lin-hashing": 16,
+    "cn-net-routing": 16,
+    "toc-cfg-pda": 16,
+    "algo-gr-traversal": 15,
+    "em-prob-rv": 15,
+    "dbms-txn-btree": 15,
+    "em-prob-bayes": 15,
+    "algo-par-dp": 14,
+    "cn-lnk-mac": 14,
+    "dl-seq-counters": 13,
+    "em-la-matrices": 12,
+    "dl-seq-ff": 12,
+    "cd-tr-sdt": 10,
+    "coa-pipe-forwarding": 10,
+    "em-la-determinants": 8,
+    "em-calc-mvt": 7,
+    "os-mem-disk": 7,
+    "dl-comb-mux": 7,
+    "em-calc-integration": 7,
+    "coa-isa-control": 7,
+    "em-la-rank": 6,
+    "em-la-linear-systems": 6,
+    "algo-par-greedy": 6,
+    "toc-tm-reductions": 4,
+    "toc-reg-pumping": 4,
+    "dl-comb-decoders": 3,
+    "cd-parse-bottomup": 1,
+    "dl-comb-adders": 1
+  },
+  "quarantineReasonCounts": {
+    "scanned_pdf_no_text_layer": 360,
+    "no_official_key_published": 360,
+    "raster_diagram_extraction_required": 135,
+    "vector_diagram_detected": 38,
+    "legacy_syllabus_topic_outside_gateos_taxonomy": 34
+  },
+  "scoringValidation": {
+    "keyedRecordsTested": 1625,
+    "passed": 1625,
+    "unscoredNoOfficialKey": 360,
+    "v1UnsupportedNowSupportedCount": 17,
+    "unsupportedScoringCases": [
+      {
+        "id": "gate-2023-cs-q02",
+        "type": "MCQ",
+        "raw": "MTA",
+        "kind": "marks_to_all"
+      },
+      {
+        "id": "gate-2023-cs-q27",
+        "type": "MSQ",
+        "raw": "A, C, D or C, D",
+        "kind": "accepted_choices"
+      },
+      {
+        "id": "gate-2023-cs-q30",
+        "type": "NAT",
+        "raw": "2 to 2 OR 4 to 4",
+        "kind": "accepted_ranges"
+      },
+      {
+        "id": "gate-2021-cs1-q09",
+        "type": "MCQ",
+        "raw": "C OR D",
+        "kind": "accepted_choices"
+      },
+      {
+        "id": "gate-2021-cs1-q33",
+        "type": "NAT",
+        "raw": "819 to 820 OR 205 to 205",
+        "kind": "accepted_ranges"
+      },
+      {
+        "id": "gate-2020-cs-q17",
+        "type": "MCQ",
+        "raw": "MTA",
+        "kind": "marks_to_all"
+      },
+      {
+        "id": "gate-2020-cs-q31",
+        "type": "NAT",
+        "raw": "13.3 to 13.3 OR 13.5 to 13.5",
+        "kind": "accepted_ranges"
+      },
+      {
+        "id": "gate-2019-cs-q22",
+        "type": "MCQ",
+        "raw": "C OR D",
+        "kind": "accepted_choices"
+      },
+      {
+        "id": "gate-2019-cs-q52",
+        "type": "NAT",
+        "raw": "3.7 to 3.8 OR 4.0 to 4.1",
+        "kind": "accepted_ranges"
+      },
+      {
+        "id": "gate-2013-cs-q42",
+        "type": "MCQ",
+        "raw": "MTA",
+        "kind": "marks_to_all"
+      },
+      {
+        "id": "gate-2013-cs-q47",
+        "type": "MCQ",
+        "raw": "MTA",
+        "kind": "marks_to_all"
+      },
+      {
+        "id": "gate-2012-cs-q03",
+        "type": "MCQ",
+        "raw": "MTA",
+        "kind": "marks_to_all"
+      },
+      {
+        "id": "gate-2012-cs-q29",
+        "type": "MCQ",
+        "raw": "MTA",
+        "kind": "marks_to_all"
+      },
+      {
+        "id": "gate-2012-cs-q38",
+        "type": "MCQ",
+        "raw": "MTA",
+        "kind": "marks_to_all"
+      },
+      {
+        "id": "gate-2012-cs-q39",
+        "type": "MCQ",
+        "raw": "MTA",
+        "kind": "marks_to_all"
+      },
+      {
+        "id": "gate-2012-cs-q45",
+        "type": "MCQ",
+        "raw": "MTA",
+        "kind": "marks_to_all"
+      },
+      {
+        "id": "gate-2012-cs-q60",
+        "type": "MCQ",
+        "raw": "MTA",
+        "kind": "marks_to_all"
+      }
+    ]
+  },
+  "yearSessionCoverage": [
+    {
+      "year": 2026,
+      "session": "CS1",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 61,
+      "quarantined": 4,
+      "identityMatched": 65,
+      "taxonomyAssigned": 65,
+      "keySource": "official_text_layer"
+    },
+    {
+      "year": 2026,
+      "session": "CS2",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 58,
+      "quarantined": 7,
+      "identityMatched": 65,
+      "taxonomyAssigned": 65,
+      "keySource": "official_text_layer"
+    },
+    {
+      "year": 2025,
+      "session": "CS1",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 53,
+      "quarantined": 12,
+      "identityMatched": 65,
+      "taxonomyAssigned": 65,
+      "keySource": "official_text_layer"
+    },
+    {
+      "year": 2025,
+      "session": "CS2",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 59,
+      "quarantined": 6,
+      "identityMatched": 65,
+      "taxonomyAssigned": 65,
+      "keySource": "official_text_layer"
+    },
+    {
+      "year": 2024,
+      "session": "CS1",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 59,
+      "quarantined": 6,
+      "identityMatched": 65,
+      "taxonomyAssigned": 65,
+      "keySource": "official_text_layer"
+    },
+    {
+      "year": 2024,
+      "session": "CS2",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 58,
+      "quarantined": 7,
+      "identityMatched": 65,
+      "taxonomyAssigned": 65,
+      "keySource": "official_text_layer"
+    },
+    {
+      "year": 2023,
+      "session": "CS",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 53,
+      "quarantined": 12,
+      "identityMatched": 65,
+      "taxonomyAssigned": 65,
+      "keySource": "official_text_layer"
+    },
+    {
+      "year": 2022,
+      "session": "CS",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 55,
+      "quarantined": 10,
+      "identityMatched": 65,
+      "taxonomyAssigned": 65,
+      "keySource": "official_text_layer"
+    },
+    {
+      "year": 2021,
+      "session": "CS1",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 55,
+      "quarantined": 10,
+      "identityMatched": 65,
+      "taxonomyAssigned": 65,
+      "keySource": "ocr_visually_verified"
+    },
+    {
+      "year": 2021,
+      "session": "CS2",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 56,
+      "quarantined": 9,
+      "identityMatched": 65,
+      "taxonomyAssigned": 65,
+      "keySource": "ocr_visually_verified"
+    },
+    {
+      "year": 2020,
+      "session": "CS",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 58,
+      "quarantined": 7,
+      "identityMatched": 65,
+      "taxonomyAssigned": 65,
+      "keySource": "official_text_layer"
+    },
+    {
+      "year": 2019,
+      "session": "CS",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 55,
+      "quarantined": 10,
+      "identityMatched": 65,
+      "taxonomyAssigned": 65,
+      "keySource": "ocr_visually_verified"
+    },
+    {
+      "year": 2018,
+      "session": "CS",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 60,
+      "quarantined": 5,
+      "identityMatched": 65,
+      "taxonomyAssigned": 65,
+      "keySource": "official_text_layer"
+    },
+    {
+      "year": 2017,
+      "session": "CS1",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 62,
+      "quarantined": 3,
+      "identityMatched": 65,
+      "taxonomyAssigned": 65,
+      "keySource": "official_text_layer"
+    },
+    {
+      "year": 2017,
+      "session": "CS2",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 63,
+      "quarantined": 2,
+      "identityMatched": 65,
+      "taxonomyAssigned": 65,
+      "keySource": "official_text_layer"
+    },
+    {
+      "year": 2016,
+      "session": "CS1",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 63,
+      "quarantined": 2,
+      "identityMatched": 65,
+      "taxonomyAssigned": 65,
+      "keySource": "official_text_layer"
+    },
+    {
+      "year": 2016,
+      "session": "CS2",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 61,
+      "quarantined": 4,
+      "identityMatched": 65,
+      "taxonomyAssigned": 65,
+      "keySource": "official_text_layer"
+    },
+    {
+      "year": 2015,
+      "session": "CS1",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 52,
+      "quarantined": 13,
+      "identityMatched": 65,
+      "taxonomyAssigned": 62,
+      "keySource": "official_text_and_green_tick_pixel"
+    },
+    {
+      "year": 2015,
+      "session": "CS2",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 55,
+      "quarantined": 10,
+      "identityMatched": 65,
+      "taxonomyAssigned": 59,
+      "keySource": "official_text_and_green_tick_pixel"
+    },
+    {
+      "year": 2015,
+      "session": "CS3",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 53,
+      "quarantined": 12,
+      "identityMatched": 65,
+      "taxonomyAssigned": 61,
+      "keySource": "official_text_and_green_tick_pixel"
+    },
+    {
+      "year": 2014,
+      "session": "CS1",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 59,
+      "quarantined": 6,
+      "identityMatched": 65,
+      "taxonomyAssigned": 64,
+      "keySource": "official_text_layer"
+    },
+    {
+      "year": 2014,
+      "session": "CS2",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 58,
+      "quarantined": 7,
+      "identityMatched": 65,
+      "taxonomyAssigned": 63,
+      "keySource": "official_text_layer"
+    },
+    {
+      "year": 2014,
+      "session": "CS3",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 60,
+      "quarantined": 5,
+      "identityMatched": 65,
+      "taxonomyAssigned": 64,
+      "keySource": "official_text_layer"
+    },
+    {
+      "year": 2013,
+      "session": "CS",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 59,
+      "quarantined": 6,
+      "identityMatched": 65,
+      "taxonomyAssigned": 61,
+      "keySource": "official_text_layer"
+    },
+    {
+      "year": 2012,
+      "session": "CS",
+      "total": 65,
+      "marksSum": 100,
+      "reconciledNonQuarantined": 57,
+      "quarantined": 8,
+      "identityMatched": 65,
+      "taxonomyAssigned": 64,
+      "keySource": "official_text_layer"
+    },
+    {
+      "year": 2011,
+      "session": "CS",
+      "total": 65,
+      "marksSum": 0,
+      "reconciledNonQuarantined": 0,
+      "quarantined": 65,
+      "identityMatched": 65,
+      "taxonomyAssigned": 61,
+      "keySource": "none_published"
+    },
+    {
+      "year": 2010,
+      "session": "CS",
+      "total": 65,
+      "marksSum": 0,
+      "reconciledNonQuarantined": 0,
+      "quarantined": 65,
+      "identityMatched": 65,
+      "taxonomyAssigned": 61,
+      "keySource": "none_published"
+    },
+    {
+      "year": 2009,
+      "session": "CS",
+      "total": 60,
+      "marksSum": 0,
+      "reconciledNonQuarantined": 0,
+      "quarantined": 60,
+      "identityMatched": 60,
+      "taxonomyAssigned": 56,
+      "keySource": "none_published"
+    },
+    {
+      "year": 2008,
+      "session": "CS",
+      "total": 85,
+      "marksSum": 0,
+      "reconciledNonQuarantined": 0,
+      "quarantined": 85,
+      "identityMatched": 85,
+      "taxonomyAssigned": 84,
+      "keySource": "none_published"
+    },
+    {
+      "year": 2007,
+      "session": "CS",
+      "total": 85,
+      "marksSum": 0,
+      "reconciledNonQuarantined": 0,
+      "quarantined": 85,
+      "identityMatched": 85,
+      "taxonomyAssigned": 84,
+      "keySource": "none_published"
+    }
+  ]
+}

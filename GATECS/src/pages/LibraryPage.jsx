@@ -20,11 +20,17 @@ export function LibraryPage({ defaultTab = 'topics' }) {
   const [searchParams, setSearchParams] = useSearchParams();
   const {
     state,
+    privateLaOverlays,
+    allowPrivateStudyActive,
     toggleBookmark,
     toggleMistakeRevised,
     updateMistakeNote,
     removeMistake,
   } = useApp();
+  const runtimeOpts = useMemo(
+    () => ({ privateOverlays: privateLaOverlays, allowPrivateStudy: allowPrivateStudyActive }),
+    [privateLaOverlays, allowPrivateStudyActive]
+  );
 
   const urlTab = searchParams.get('tab');
   const [activeTab, setActiveTab] = useState(() => {
@@ -63,9 +69,9 @@ export function LibraryPage({ defaultTab = 'topics' }) {
   const bookmarkedQuestions = useMemo(
     () =>
       state.bookmarks.questions
-        .map((id) => dataService.getQuestionById(id))
+        .map((id) => dataService.getQuestionById(id, runtimeOpts))
         .filter(Boolean),
-    [state.bookmarks.questions]
+    [state.bookmarks.questions, runtimeOpts]
   );
 
   const savedResources = useMemo(
@@ -79,7 +85,7 @@ export function LibraryPage({ defaultTab = 'topics' }) {
   const mistakeEntries = useMemo(() => {
     return Object.values(state.mistakes)
       .map((entry) => {
-        const question = dataService.getQuestionById(entry.questionId);
+        const question = dataService.getQuestionById(entry.questionId, runtimeOpts);
         if (!question) return null;
         return { ...entry, question };
       })
@@ -90,10 +96,10 @@ export function LibraryPage({ defaultTab = 'topics' }) {
         return true;
       })
       .sort((a, b) => b.addedAt - a.addedAt);
-  }, [state.mistakes, mistakeFilter]);
+  }, [state.mistakes, mistakeFilter, runtimeOpts]);
 
   const retryQuestion = retryQuestionId
-    ? dataService.getQuestionById(retryQuestionId)
+    ? dataService.getQuestionById(retryQuestionId, runtimeOpts)
     : null;
 
   const tabs = [
@@ -228,10 +234,10 @@ export function LibraryPage({ defaultTab = 'topics' }) {
                   <Link to={`/practice?q=${q.id}`} className="min-w-0 flex-1 group">
                     <div className="flex items-center gap-2 text-xs text-[#64748B] dark:text-[#94A3B8]">
                       <span className="font-semibold text-[#4F46E5] dark:text-[#818CF8]">
-                        {q.type}
+                        {q.type || q.official?.declaredType}
                       </span>
                       <span>·</span>
-                      <span>{q.marks}M</span>
+                      <span>{q.marks || q.official?.declaredMarks}M</span>
                       <span>·</span>
                       <span>{sub?.shortName}</span>
                     </div>

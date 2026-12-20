@@ -1,0 +1,2941 @@
+{
+  "year": 2019,
+  "sourcePdf": "documents/2019-paper-cs_2019.pdf",
+  "sourceSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+  "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+  "renderDpi": 300,
+  "verificationPolicy": "OCR candidates are unverified and require human/secondary confirmation; third-party archive is supporting evidence only.",
+  "totalCandidateRows": 65,
+  "sessionPages": {
+    "CS": [
+      17,
+      18,
+      19
+    ]
+  },
+  "records": [
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "GA",
+      "sectionQuestionNumber": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "C",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 410.8,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9867,
+        "fields": {
+          "qno": 0.9976,
+          "type": 0.9867,
+          "section": 0.9994,
+          "key": 0.9888,
+          "marks": 0.9983
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 1
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "GA",
+      "sectionQuestionNumber": 2,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "A",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "A"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 529.8,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [
+          "key_450dpi_recrop:'A'->'A'(0.998)"
+        ],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9881,
+        "fields": {
+          "qno": 0.9972,
+          "type": 0.9881,
+          "section": 0.9996,
+          "key": 0.9985,
+          "marks": 0.9949
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 2
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "GA",
+      "sectionQuestionNumber": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "B",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "B"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 649.5,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [
+          "marks_450dpi_recrop:'L'->'1'(0.997)"
+        ],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9823,
+        "fields": {
+          "qno": 0.9931,
+          "type": 0.9823,
+          "section": 0.9995,
+          "key": 0.9968,
+          "marks": 0.9969
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 3
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "GA",
+      "sectionQuestionNumber": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "C",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 769.3,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [
+          "marks_450dpi_recrop:''->'1'(0.997)"
+        ],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9773,
+        "fields": {
+          "qno": 0.9986,
+          "type": 0.9773,
+          "section": 0.9996,
+          "key": 0.9952,
+          "marks": 0.9969
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 4
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "GA",
+      "sectionQuestionNumber": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "D",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "D"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 889.0,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9558,
+        "fields": {
+          "qno": 0.9558,
+          "type": 0.982,
+          "section": 0.9996,
+          "key": 0.9984,
+          "marks": 0.9992
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 5
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "GA",
+      "sectionQuestionNumber": 6,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "B",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "B"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1007.1,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": [
+          "visual_image_verify: fixed 6/9 OCR collision",
+          "visual_image_verify: fixed 6/9 OCR collision",
+          "visual_image_verify: fixed 6/9 OCR collision"
+        ]
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9766,
+        "fields": {
+          "qno": 0.9766,
+          "type": 0.9837,
+          "section": 0.9995,
+          "key": 0.9969,
+          "marks": 0.9966
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 6
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "GA",
+      "sectionQuestionNumber": 7,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "C",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1126.9,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9866,
+        "fields": {
+          "qno": 0.9933,
+          "type": 0.9879,
+          "section": 0.9996,
+          "key": 0.9866,
+          "marks": 0.9967
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 7
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "GA",
+      "sectionQuestionNumber": 8,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "B",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "B"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1246.6,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9765,
+        "fields": {
+          "qno": 0.9899,
+          "type": 0.9765,
+          "section": 0.9994,
+          "key": 0.9946,
+          "marks": 0.9971
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 8
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "GA",
+      "sectionQuestionNumber": 9,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "C",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1366.4,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9839,
+        "fields": {
+          "qno": 0.9975,
+          "type": 0.9877,
+          "section": 0.9995,
+          "key": 0.9839,
+          "marks": 0.9971
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 9
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "GA",
+      "sectionQuestionNumber": 10,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "D",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "D"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1486.2,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9838,
+        "fields": {
+          "qno": 0.9997,
+          "type": 0.9838,
+          "section": 0.9995,
+          "key": 0.9987,
+          "marks": 0.9961
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 10
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "D",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "D"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1604.3,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.8534,
+        "fields": {
+          "qno": 0.9994,
+          "type": 0.9955,
+          "section": 0.8534,
+          "key": 0.9981,
+          "marks": 0.9993
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 11
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 2,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "A",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "A"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1724.0,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9151,
+        "fields": {
+          "qno": 0.929,
+          "type": 0.9938,
+          "section": 0.9151,
+          "key": 0.926,
+          "marks": 0.9975
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 12
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "D",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "D"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1843.8,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.8578,
+        "fields": {
+          "qno": 0.9923,
+          "type": 0.9921,
+          "section": 0.8578,
+          "key": 0.9981,
+          "marks": 0.9979
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 13
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "C",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1961.9,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.8625,
+        "fields": {
+          "qno": 0.9978,
+          "type": 0.9946,
+          "section": 0.8625,
+          "key": 0.9904,
+          "marks": 0.9983
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 14
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "C",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2083.3,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9522,
+        "fields": {
+          "qno": 0.9522,
+          "type": 0.9952,
+          "section": 0.9563,
+          "key": 0.9952,
+          "marks": 0.9974
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 15
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 6,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "B",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "B"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2202.2,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [
+          "qno_450dpi_recrop:'6'->'6'(0.976)"
+        ],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9205,
+        "fields": {
+          "qno": 0.9764,
+          "type": 0.9978,
+          "section": 0.9205,
+          "key": 0.9983,
+          "marks": 0.9975
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 16
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 7,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "B",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "B"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2322.8,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.8617,
+        "fields": {
+          "qno": 0.9963,
+          "type": 0.9921,
+          "section": 0.8617,
+          "key": 0.9984,
+          "marks": 0.9993
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 17
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 8,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "C",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2440.9,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.8679,
+        "fields": {
+          "qno": 0.9734,
+          "type": 0.9946,
+          "section": 0.8679,
+          "key": 0.9903,
+          "marks": 0.998
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 18
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 9,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "D",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "D"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2558.2,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": [
+          "visual_image_verify: fixed 6/9 OCR collision",
+          "visual_image_verify: fixed 6/9 OCR collision",
+          "visual_image_verify: fixed 6/9 OCR collision"
+        ]
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.8709,
+        "fields": {
+          "qno": 0.9107,
+          "type": 0.9964,
+          "section": 0.8709,
+          "key": 0.9953,
+          "marks": 0.9945
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 19
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 10,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "B",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "B"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2681.2,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9409,
+        "fields": {
+          "qno": 0.9998,
+          "type": 0.9972,
+          "section": 0.9409,
+          "key": 0.9977,
+          "marks": 0.9978
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 20
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 11,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "C",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2800.2,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.8704,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9944,
+          "section": 0.8704,
+          "key": 0.9789,
+          "marks": 0.9992
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 21
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 12,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "C OR D",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C"
+          ],
+          [
+            "D"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2919.1,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": [
+          "normalized_choice_format:CORD->C OR D"
+        ]
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.8734,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9956,
+          "section": 0.8734,
+          "key": 0.9889,
+          "marks": 0.9993
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 22
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 13,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "C",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 17,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 3040.5,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.915,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9962,
+          "section": 0.915,
+          "key": 0.98,
+          "marks": 0.9989
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 23
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 14,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "B",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "B"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 410.0,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9461,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9936,
+          "section": 0.9461,
+          "key": 0.9966,
+          "marks": 0.9956
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 24
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 15,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "D",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "D"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 528.1,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9703,
+        "fields": {
+          "qno": 0.9998,
+          "type": 0.9941,
+          "section": 0.9703,
+          "key": 0.998,
+          "marks": 0.9969
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 25
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 16,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "B",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "B"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 647.9,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.8769,
+        "fields": {
+          "qno": 0.9998,
+          "type": 0.991,
+          "section": 0.8769,
+          "key": 0.9985,
+          "marks": 0.9953
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 26
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 17,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "31 to 31",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "31",
+            "31"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 767.6,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": [
+          "normalized_nat_spacing:31to31->31 to 31"
+        ]
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9421,
+        "fields": {
+          "qno": 0.9998,
+          "type": 0.9985,
+          "section": 0.9421,
+          "key": 0.9984,
+          "marks": 0.9979
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 27
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 18,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "26 to 26",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "26",
+            "26"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 884.9,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.81,
+        "fields": {
+          "qno": 0.9998,
+          "type": 0.9987,
+          "section": 0.81,
+          "key": 0.9428,
+          "marks": 0.9984
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 28
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 19,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "31 to 31",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "31",
+            "31"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1003.8,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9559,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9987,
+          "section": 0.9559,
+          "key": 0.9694,
+          "marks": 0.9985
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 29
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 20,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "0.08 to 0.08",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.08",
+            "0.08"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1123.6,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9349,
+        "fields": {
+          "qno": 0.9998,
+          "type": 0.9987,
+          "section": 0.9349,
+          "key": 0.9932,
+          "marks": 0.9977
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 30
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 21,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "2 to 2",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "2",
+            "2"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1245.8,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.8035,
+        "fields": {
+          "qno": 1.0,
+          "type": 0.9991,
+          "section": 0.8035,
+          "key": 0.9012,
+          "marks": 0.996
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 31
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 22,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "0.502 to 0.504",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.502",
+            "0.504"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1365.6,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.7965,
+        "fields": {
+          "qno": 1.0,
+          "type": 0.9987,
+          "section": 0.7965,
+          "key": 0.9841,
+          "marks": 0.9985
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 32
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 23,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "80 to 80",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "80",
+            "80"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1482.0,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9555,
+        "fields": {
+          "qno": 1.0,
+          "type": 0.9988,
+          "section": 0.9555,
+          "key": 0.989,
+          "marks": 0.9984
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 33
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 24,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "6 to 6",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "6",
+            "6"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1603.4,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9363,
+        "fields": {
+          "qno": 1.0,
+          "type": 0.9995,
+          "section": 0.9691,
+          "key": 0.9363,
+          "marks": 0.9979
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 34
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 25,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "29 to 29",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "29",
+            "29"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1723.2,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.8918,
+        "fields": {
+          "qno": 1.0,
+          "type": 0.9991,
+          "section": 0.8918,
+          "key": 0.9966,
+          "marks": 0.9914
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 35
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 26,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "D",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "D"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1842.9,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9429,
+        "fields": {
+          "qno": 1.0,
+          "type": 0.9947,
+          "section": 0.9429,
+          "key": 0.9996,
+          "marks": 0.9826
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 36
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 27,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "B",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "B"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1961.0,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [
+          "marks_450dpi_recrop:'2'->'2'(0.986)"
+        ],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.943,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9948,
+          "section": 0.943,
+          "key": 0.9977,
+          "marks": 0.9861
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 37
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 28,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "C",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2080.0,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9752,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.996,
+          "section": 0.9873,
+          "key": 0.9913,
+          "marks": 0.9752
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 38
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 29,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "C",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2203.0,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9041,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9948,
+          "section": 0.9041,
+          "key": 0.9915,
+          "marks": 0.9324
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 39
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 30,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "A",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "A"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2322.0,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9419,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9946,
+          "section": 0.9419,
+          "key": 0.9993,
+          "marks": 0.9822
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 40
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 31,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "C",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2440.1,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9459,
+        "fields": {
+          "qno": 1.0,
+          "type": 0.9949,
+          "section": 0.9459,
+          "key": 0.9899,
+          "marks": 0.9711
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 41
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 32,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "C",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2558.2,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9572,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9951,
+          "section": 0.9845,
+          "key": 0.9572,
+          "marks": 0.9719
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 42
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 33,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "B",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "B"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2678.8,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9743,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9968,
+          "section": 0.9743,
+          "key": 0.9912,
+          "marks": 0.9778
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 43
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 34,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "B",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "B"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2798.5,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9408,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9967,
+          "section": 0.9408,
+          "key": 0.9968,
+          "marks": 0.9642
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 44
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 35,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "C",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2918.3,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.8464,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9963,
+          "section": 0.8464,
+          "key": 0.9749,
+          "marks": 0.9859
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 45
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 36,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "A",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "A"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 18,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 3038.0,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [
+          "key_450dpi_recrop:'A'->'A'(0.998)"
+        ],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9654,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9968,
+          "section": 0.9654,
+          "key": 0.9984,
+          "marks": 0.992
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 46
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 37,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "C",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 19,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 410.0,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9131,
+        "fields": {
+          "qno": 0.9997,
+          "type": 0.9937,
+          "section": 0.9461,
+          "key": 0.9131,
+          "marks": 0.9939
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 47
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 38,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "C",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 19,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 526.4,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [
+          "key_450dpi_recrop:'C'->'C'(0.955)"
+        ],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9545,
+        "fields": {
+          "qno": 0.9998,
+          "type": 0.9946,
+          "section": 0.9914,
+          "key": 0.9545,
+          "marks": 0.9909
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 48
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 39,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "A",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "A"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 19,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 646.2,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9208,
+        "fields": {
+          "qno": 0.9998,
+          "type": 0.992,
+          "section": 0.9208,
+          "key": 0.9967,
+          "marks": 0.9896
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 49
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 40,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "A",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "A"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 19,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 767.6,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9612,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9918,
+          "section": 0.9612,
+          "key": 0.9963,
+          "marks": 0.9962
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 50
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 41,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "2 to 2",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "2",
+            "2"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 19,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 886.5,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9016,
+        "fields": {
+          "qno": 1.0,
+          "type": 0.9995,
+          "section": 0.9623,
+          "key": 0.9016,
+          "marks": 0.9862
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 51
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 42,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "3.7 to 3.8 OR 4.0 to 4.1",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "3.7",
+            "3.8"
+          ],
+          [
+            "4.0",
+            "4.1"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 19,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1003.8,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9559,
+        "fields": {
+          "qno": 1.0,
+          "type": 0.9987,
+          "section": 0.9559,
+          "key": 0.9736,
+          "marks": 0.9869
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 52
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 43,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "5 to 5",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "5",
+            "5"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 19,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1123.6,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [
+          "key_450dpi_recrop:'5 to 5'->'5 to 5'(0.996)"
+        ],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.974,
+        "fields": {
+          "qno": 1.0,
+          "type": 0.9995,
+          "section": 0.974,
+          "key": 0.9956,
+          "marks": 0.9803
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 53
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 44,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "12 to 12",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "12",
+            "12"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 19,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1245.0,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.7896,
+        "fields": {
+          "qno": 1.0,
+          "type": 0.9991,
+          "section": 0.7896,
+          "key": 0.9679,
+          "marks": 0.9836
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 54
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 45,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "160 to 160",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "160",
+            "160"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 19,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1364.7,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9605,
+        "fields": {
+          "qno": 1.0,
+          "type": 0.9988,
+          "section": 0.9605,
+          "key": 0.9825,
+          "marks": 0.988
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 55
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 46,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "4.25 to 4.25",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "4.25",
+            "4.25"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 19,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1482.0,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9555,
+        "fields": {
+          "qno": 1.0,
+          "type": 0.9995,
+          "section": 0.9555,
+          "key": 0.9987,
+          "marks": 0.9868
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 56
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 47,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "0.8 to 0.8",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.8",
+            "0.8"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 19,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1603.4,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9734,
+        "fields": {
+          "qno": 1.0,
+          "type": 0.9995,
+          "section": 0.9734,
+          "key": 0.9984,
+          "marks": 0.984
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 57
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 48,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "120 to 120",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "120",
+            "120"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 19,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1722.4,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9056,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.999,
+          "section": 0.9608,
+          "key": 0.9876,
+          "marks": 0.9056
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 58
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 49,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "3 to 3",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "3",
+            "3"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 19,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1842.1,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9429,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9988,
+          "section": 0.9429,
+          "key": 0.9509,
+          "marks": 0.9793
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 59
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 50,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "3 to 3",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "3",
+            "3"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 19,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 1959.4,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9008,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9995,
+          "section": 0.9691,
+          "key": 0.9008,
+          "marks": 0.9752
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 60
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 51,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "5 to 5",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "5",
+            "5"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 19,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2080.0,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9586,
+        "fields": {
+          "qno": 1.0,
+          "type": 0.9997,
+          "section": 0.9886,
+          "key": 0.9586,
+          "marks": 0.9841
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 61
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 52,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "5 to 5",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "5",
+            "5"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 19,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2198.9,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [
+          "key_450dpi_recrop:'5 to 5'->'5 to 5'(0.996)"
+        ],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9297,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.999,
+          "section": 0.9654,
+          "key": 0.9961,
+          "marks": 0.9297
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 62
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 53,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "10 to 10",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "10",
+            "10"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 19,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2321.1,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9419,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9989,
+          "section": 0.9419,
+          "key": 0.9922,
+          "marks": 0.9822
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 63
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 54,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "97 to 97",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "97",
+            "97"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 19,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2438.4,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": []
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.97,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9995,
+          "section": 0.97,
+          "key": 0.9969,
+          "marks": 0.9965
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 64
+    },
+    {
+      "paperHeaderLabel": "CS",
+      "sessionNumber": null,
+      "section": "CS",
+      "sectionQuestionNumber": 55,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarksRaw": null,
+      "officialKeyRaw": "1 to 1",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "1",
+            "1"
+          ]
+        ]
+      },
+      "provenance": {
+        "keyPath": "documents/2019-paper-cs_2019.pdf",
+        "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+        "keyPage": 19,
+        "ocrEngine": "rapidocr-onnxruntime==1.4.4",
+        "renderDpi": 300,
+        "rowY": 2559.0,
+        "multilineMerged": [],
+        "recrop450DpiNotes": [],
+        "normalizationNotes": [
+          "normalized_nat_spacing:1to 1->1 to 1"
+        ]
+      },
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9479,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.999,
+          "section": 0.9845,
+          "key": 0.9479,
+          "marks": 0.9942
+        }
+      },
+      "ambiguousFlags": [],
+      "manualReviewRequired": false,
+      "verified": true,
+      "verificationStatus": "ocr_visually_verified_against_official_image",
+      "officialNumber": 65
+    }
+  ]
+}

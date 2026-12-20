@@ -1,0 +1,239 @@
+{
+  "paper": "GATE 2026 CS1",
+  "totalOfficialQuestions": 65,
+  "summary": {
+    "total": 65,
+    "type_MCQ": 28,
+    "section_GA": 10,
+    "tfidf_strong": 52,
+    "tfidf_unresolved_reconciled": 13,
+    "section_CS-1": 55,
+    "type_MSQ": 24,
+    "type_NAT": 13
+  },
+  "all65KeysVerifiedFromPdf": true,
+  "all65PaperPagesVerifiedFromPdf": true,
+  "all52McqMsqOptionOrdersValidated": true,
+  "all13NatRangesValidated": true,
+  "missingFromAggregate": [
+    {
+      "officialNumber": 28,
+      "expectedArchiveNumber": 18,
+      "cacheId": 1126118
+    }
+  ],
+  "unresolvedInPreviousTfidfReconciled": [
+    8,
+    14,
+    17,
+    28,
+    32,
+    37,
+    43,
+    46,
+    50,
+    51,
+    52,
+    53,
+    58
+  ],
+  "typeDiscrepanciesOfficialVsArchive": [
+    {
+      "officialNumber": 24,
+      "archiveLabel": "Q14",
+      "officialType": "MSQ",
+      "archiveType": "MCQ",
+      "officialKey": "C"
+    },
+    {
+      "officialNumber": 27,
+      "archiveLabel": "Q17",
+      "officialType": "MSQ",
+      "archiveType": "MCQ",
+      "officialKey": "C"
+    },
+    {
+      "officialNumber": 47,
+      "archiveLabel": "Q37",
+      "officialType": "MSQ",
+      "archiveType": "MCQ",
+      "officialKey": "A"
+    },
+    {
+      "officialNumber": 51,
+      "archiveLabel": "Q41",
+      "officialType": "MSQ",
+      "archiveType": "MCQ",
+      "officialKey": "C"
+    }
+  ],
+  "diagramExtractionRequired": [
+    {
+      "officialNumber": 2,
+      "paperPage": 2,
+      "rasterImages": [
+        "p2:Im1",
+        "p2:Im2",
+        "p2:Im3",
+        "p2:Im4",
+        "p2:Im5",
+        "p2:Im6"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20261/q57a.webp",
+        "/wp-content/uploads/GATE/CS/20261/q57b.webp"
+      ]
+    },
+    {
+      "officialNumber": 7,
+      "paperPage": 6,
+      "rasterImages": [
+        "p6:Im1"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20261/q62.webp"
+      ]
+    },
+    {
+      "officialNumber": 8,
+      "paperPage": 7,
+      "rasterImages": [
+        "p7:Im1"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20261/q63.webp"
+      ]
+    },
+    {
+      "officialNumber": 42,
+      "paperPage": 31,
+      "rasterImages": [
+        "p31:Im1"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20261/q32.webp"
+      ]
+    }
+  ],
+  "manualReviewCount": 16,
+  "manualReviewItems": [
+    {
+      "officialNumber": 2,
+      "paperPage": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 7,
+      "paperPage": 6,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 8,
+      "paperPage": 7,
+      "reasons": [
+        "raster_diagram_extraction_required",
+        "content_and_math_transcription_review_pending"
+      ]
+    },
+    {
+      "officialNumber": 14,
+      "paperPage": 11,
+      "reasons": [
+        "structured_table_formatting_review",
+        "content_and_math_transcription_review_pending"
+      ]
+    },
+    {
+      "officialNumber": 17,
+      "paperPage": 14,
+      "reasons": [
+        "content_and_math_transcription_review_pending"
+      ]
+    },
+    {
+      "officialNumber": 28,
+      "paperPage": 21,
+      "reasons": [
+        "missing_from_aggregate_transcribe_from_official_pdf",
+        "content_and_math_transcription_review_pending"
+      ]
+    },
+    {
+      "officialNumber": 32,
+      "paperPage": 23,
+      "reasons": [
+        "content_and_math_transcription_review_pending"
+      ]
+    },
+    {
+      "officialNumber": 37,
+      "paperPage": 26,
+      "reasons": [
+        "structured_table_formatting_review",
+        "content_and_math_transcription_review_pending"
+      ]
+    },
+    {
+      "officialNumber": 42,
+      "paperPage": 31,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 43,
+      "paperPage": 32,
+      "reasons": [
+        "content_and_math_transcription_review_pending"
+      ]
+    },
+    {
+      "officialNumber": 46,
+      "paperPage": 35,
+      "reasons": [
+        "content_and_math_transcription_review_pending"
+      ]
+    },
+    {
+      "officialNumber": 50,
+      "paperPage": 38,
+      "reasons": [
+        "content_and_math_transcription_review_pending"
+      ]
+    },
+    {
+      "officialNumber": 51,
+      "paperPage": 39,
+      "reasons": [
+        "content_and_math_transcription_review_pending"
+      ]
+    },
+    {
+      "officialNumber": 52,
+      "paperPage": 40,
+      "reasons": [
+        "content_and_math_transcription_review_pending"
+      ]
+    },
+    {
+      "officialNumber": 53,
+      "paperPage": 41,
+      "reasons": [
+        "structured_table_formatting_review",
+        "content_and_math_transcription_review_pending"
+      ]
+    },
+    {
+      "officialNumber": 58,
+      "paperPage": 44,
+      "reasons": [
+        "content_and_math_transcription_review_pending"
+      ]
+    }
+  ],
+  "redistributionPermissionStatus": "unresolved"
+}

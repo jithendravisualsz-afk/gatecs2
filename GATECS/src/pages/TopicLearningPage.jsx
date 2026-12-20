@@ -28,24 +28,40 @@ export function TopicLearningPage() {
   const navigate = useNavigate();
   const {
     state,
+    privateLaOverlays,
+    allowPrivateStudyActive,
     toggleTopicCompleted,
     markTopicCompleted,
     toggleBookmark,
     toggleCardRevised,
     recordTopicVisit,
   } = useApp();
+  const runtimeOpts = useMemo(
+    () => ({ privateOverlays: privateLaOverlays, allowPrivateStudy: allowPrivateStudyActive }),
+    [privateLaOverlays, allowPrivateStudyActive]
+  );
 
   const ctx = useMemo(() => dataService.getTopicContext(topicId), [topicId]);
   const [activeTab, setActiveTab] = useState('learn'); // learn | practice | revise | resources
   const [syllabusOpen, setSyllabusOpen] = useState(false); // optional collapsible panel
   const [contentsOpen, setContentsOpen] = useState(false); // hidden by default
   const [qIndex, setQIndex] = useState(0);
+  const [pYear, setPYear] = useState('');
+  const [pType, setPType] = useState('');
+  const [pMarks, setPMarks] = useState('');
+  const [pDiff, setPDiff] = useState('');
+  const [pAvail, setPAvail] = useState('all');
   const contentsRef = useRef(null);
 
   useEffect(() => {
     if (ctx?.current?.id) {
       recordTopicVisit(ctx.current.id);
       setQIndex(0);
+      setPYear('');
+      setPType('');
+      setPMarks('');
+      setPDiff('');
+      setPAvail('all');
       setActiveTab('learn');
       setContentsOpen(false);
     }
@@ -84,10 +100,44 @@ export function TopicLearningPage() {
   const { current, prev, next, subject } = ctx;
   const content = dataService.getTopicLearnContent(current, subject);
 
-  // Strictly match questions for THIS topic (never silent fallback to unrelated subject questions)
+  // Strictly match practice + canonical PYQ pilot records for THIS topic
+  const topicCatalogAll = useMemo(
+    () => dataService.getPracticeCatalog({ topicId: current.id }, runtimeOpts),
+    [current.id, runtimeOpts]
+  );
+  const topicCatalogCounts = useMemo(
+    () => dataService.getPilotSummaryCounts(topicCatalogAll),
+    [topicCatalogAll]
+  );
+  const topicYears = useMemo(
+    () =>
+      Array.from(
+        new Set(
+          topicCatalogAll
+            .filter(
+              (q) =>
+                (q.recordKind === 'pyq_metadata_only' || q.recordKind === 'pyq_private_local') &&
+                q.year
+            )
+            .map((q) => q.year)
+        )
+      ).sort((a, b) => b - a),
+    [topicCatalogAll]
+  );
   const topicQuestions = useMemo(
-    () => dataService.getQuestions({ topicId: current.id }),
-    [current.id]
+    () =>
+      dataService.getPracticeCatalog(
+        {
+          topicId: current.id,
+          year: pYear || undefined,
+          type: pType || undefined,
+          marks: pMarks || undefined,
+          difficulty: pDiff || undefined,
+          availability: pAvail !== 'all' ? pAvail : undefined,
+        },
+        runtimeOpts
+      ),
+    [current.id, pYear, pType, pMarks, pDiff, pAvail, runtimeOpts]
   );
 
   // Revision cards mapped to this topic (or subject only if topic has none, labeled clearly)
@@ -346,27 +396,138 @@ export function TopicLearningPage() {
 
           {activeTab === 'practice' && (
             <div className="space-y-4">
+              {(topicCatalogCounts.metadataOnlyCount > 0 || topicCatalogCounts.privatePyqCount > 0) && (
+                <div className="rounded-xl border border-[#E2E8F0] dark:border-[#1F2937] bg-white dark:bg-[#111827] p-3.5 space-y-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#64748B] dark:text-[#94A3B8]">
+                    <div>
+                      <span className="font-semibold text-[#0F172A] dark:text-[#F1F5F9]">
+                        {topicCatalogCounts.playableCount} Playable
+                      </span>{' '}
+                      ({topicCatalogCounts.privatePyqCount > 0 ? `${topicCatalogCounts.privatePyqCount} PYQs · ` : ''}
+                      {topicCatalogCounts.sampleCount} Sample · {topicCatalogCounts.demoCount} Original Demo)
+                      {topicCatalogCounts.metadataOnlyCount > 0 && (
+                        <>
+                          <span className="mx-2 text-[#CBD5E1] dark:text-slate-700">|</span>
+                          <span className="font-semibold text-[#0F172A] dark:text-[#F1F5F9]">
+                            {topicCatalogCounts.metadataOnlyCount} PYQ Metadata
+                          </span>{' '}
+                          ({topicCatalogCounts.keyVerifiedPyqCount} Key Verified · {topicCatalogCounts.unkeyedPyqCount} Unkeyed)
+                        </>
+                      )}
+                    </div>
+                  </div>
+
+                  <div className="flex flex-wrap items-center gap-2">
+                    <select
+                      value={pAvail}
+                      onChange={(e) => { setPAvail(e.target.value); setQIndex(0); }}
+                      aria-label="Filter by availability"
+                      className="px-2.5 py-1 text-xs rounded-lg border border-[#E2E8F0] dark:border-[#1F2937] bg-[#F8F9FC] dark:bg-[#0B0F17] text-[#0F172A] dark:text-[#F1F5F9]"
+                    >
+                      <option value="all">All ({topicCatalogAll.length})</option>
+                      <option value="playable">Playable ({topicCatalogCounts.playableCount})</option>
+                      <option value="metadata_only">PYQ Metadata ({topicCatalogCounts.metadataOnlyCount})</option>
+                    </select>
+
+                    <select
+                      value={pYear}
+                      onChange={(e) => { setPYear(e.target.value); setQIndex(0); }}
+                      aria-label="Filter by year or source"
+                      className="px-2.5 py-1 text-xs rounded-lg border border-[#E2E8F0] dark:border-[#1F2937] bg-[#F8F9FC] dark:bg-[#0B0F17] text-[#0F172A] dark:text-[#F1F5F9]"
+                    >
+                      <option value="">All Years/Sources</option>
+                      <option value="sample">Sample Practice</option>
+                      <option value="demo">Original Demo</option>
+                      {topicYears.map((y) => (
+                        <option key={y} value={y}>GATE {y}</option>
+                      ))}
+                    </select>
+
+                    <select
+                      value={pType}
+                      onChange={(e) => { setPType(e.target.value); setQIndex(0); }}
+                      aria-label="Filter by type"
+                      className="px-2.5 py-1 text-xs rounded-lg border border-[#E2E8F0] dark:border-[#1F2937] bg-[#F8F9FC] dark:bg-[#0B0F17] text-[#0F172A] dark:text-[#F1F5F9]"
+                    >
+                      <option value="">All Types</option>
+                      <option value="MCQ">MCQ</option>
+                      <option value="MSQ">MSQ</option>
+                      <option value="NAT">NAT</option>
+                    </select>
+
+                    <select
+                      value={pMarks}
+                      onChange={(e) => { setPMarks(e.target.value); setQIndex(0); }}
+                      aria-label="Filter by marks"
+                      className="px-2.5 py-1 text-xs rounded-lg border border-[#E2E8F0] dark:border-[#1F2937] bg-[#F8F9FC] dark:bg-[#0B0F17] text-[#0F172A] dark:text-[#F1F5F9]"
+                    >
+                      <option value="">Any Marks</option>
+                      <option value="1">1 Mark</option>
+                      <option value="2">2 Marks</option>
+                    </select>
+
+                    <select
+                      value={pDiff}
+                      onChange={(e) => { setPDiff(e.target.value); setQIndex(0); }}
+                      aria-label="Filter by difficulty"
+                      className="px-2.5 py-1 text-xs rounded-lg border border-[#E2E8F0] dark:border-[#1F2937] bg-[#F8F9FC] dark:bg-[#0B0F17] text-[#0F172A] dark:text-[#F1F5F9]"
+                    >
+                      <option value="">Any Difficulty</option>
+                      <option value="easy">Easy</option>
+                      <option value="medium">Medium</option>
+                      <option value="hard">Hard</option>
+                    </select>
+                  </div>
+                </div>
+              )}
+
               {topicQuestions.length === 0 ? (
                 <EmptyState
                   icon={FileCheck2}
-                  title="No questions have been added to this topic yet."
-                  description="We keep topic practice strictly scoped so unrelated subject questions never appear here."
+                  title="No matching questions in this topic view."
+                  description="Adjust filters above or browse all questions in Practice Explorer."
                   action={
-                    <Link
-                      to={`/practice?subject=${subject.id}`}
-                      className="px-4 py-2 rounded-lg text-xs font-medium border border-[#E2E8F0] dark:border-[#1F2937] bg-white dark:bg-[#111827] text-[#0F172A] dark:text-[#F1F5F9] hover:bg-[#F1F5F9] dark:hover:bg-[#1A2234] transition-colors"
-                    >
-                      Browse {subject.shortName} Questions
-                    </Link>
+                    topicCatalogAll.length > 0 ? (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setPYear(''); setPType(''); setPMarks(''); setPDiff(''); setPAvail('all'); setQIndex(0);
+                        }}
+                        className="px-4 py-2 rounded-lg text-xs font-medium bg-[#4F46E5] text-white"
+                      >
+                        Reset Topic Filters
+                      </button>
+                    ) : (
+                      <Link
+                        to={`/practice?subject=${subject.id}`}
+                        className="px-4 py-2 rounded-lg text-xs font-medium border border-[#E2E8F0] dark:border-[#1F2937] bg-white dark:bg-[#111827] text-[#0F172A] dark:text-[#F1F5F9] hover:bg-[#F1F5F9] dark:hover:bg-[#1A2234] transition-colors"
+                      >
+                        Browse {subject.shortName} Questions
+                      </Link>
+                    )
                   }
                 />
               ) : (
                 <QuestionEngine
                   question={topicQuestions[qIndex] || topicQuestions[0]}
-                  index={qIndex}
+                  index={Math.min(qIndex, topicQuestions.length - 1)}
                   total={topicQuestions.length}
                   hasPrev={qIndex > 0}
                   hasNext={qIndex < topicQuestions.length - 1}
+                  onSelectQuestion={(targetId) => {
+                    const idx = topicQuestions.findIndex((x) => x.id === targetId);
+                    if (idx >= 0) {
+                      setQIndex(idx);
+                    } else {
+                      setPAvail('all');
+                      setPYear('');
+                      setPType('');
+                      setPMarks('');
+                      setPDiff('');
+                      const allIdx = topicCatalogAll.findIndex((x) => x.id === targetId);
+                      if (allIdx >= 0) setQIndex(allIdx);
+                    }
+                  }}
                   onPrev={() => setQIndex((i) => Math.max(0, i - 1))}
                   onNext={() =>
                     setQIndex((i) => Math.min(topicQuestions.length - 1, i + 1))

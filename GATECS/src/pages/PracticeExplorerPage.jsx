@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import {
   SlidersHorizontal,
   CheckCircle2,
@@ -18,17 +18,26 @@ import { EmptyState } from '../components/StateViews';
 
 export function PracticeExplorerPage() {
   const [searchParams, setSearchParams] = useSearchParams();
-  const { state } = useApp();
+  const {
+    state,
+    privateLaOverlays,
+    allowPrivateStudyActive,
+  } = useApp();
 
   const subjects = dataService.getSubjects();
-  const allQuestions = dataService.getQuestions();
+  const runtimeOpts = useMemo(
+    () => ({ privateOverlays: privateLaOverlays, allowPrivateStudy: allowPrivateStudyActive }),
+    [privateLaOverlays, allowPrivateStudyActive]
+  );
 
   const [subjectId, setSubjectId] = useState(searchParams.get('subject') || '');
-  const [chapterId, setChapterId] = useState('');
+  const [chapterId, setChapterId] = useState(searchParams.get('chapter') || '');
   const [topicId, setTopicId] = useState(searchParams.get('topic') || '');
-  const [year, setYear] = useState('');
+  const [year, setYear] = useState(searchParams.get('year') || '');
   const [qType, setQType] = useState('');
   const [marks, setMarks] = useState('');
+  const [difficulty, setDifficulty] = useState('');
+  const [availability, setAvailability] = useState('all');
   const [statusFilter, setStatusFilter] = useState('all');
 
   const [moreFiltersOpen, setMoreFiltersOpen] = useState(false);
@@ -66,48 +75,54 @@ export function PracticeExplorerPage() {
     return [];
   }, [activeSubject, chapterId]);
 
-  const verifiedYears = useMemo(
-    () =>
-      Array.from(
-        new Set(allQuestions.filter((q) => q.verifiedPyq && q.year).map((q) => q.year))
-      ).sort((a, b) => b - a),
-    [allQuestions]
-  );
+  const verifiedYears = useMemo(() => dataService.getCatalogYears(), []);
 
   const filteredQuestions = useMemo(() => {
-    return allQuestions.filter((q) => {
-      if (subjectId && q.subjectId !== subjectId) return false;
-      if (chapterId && q.chapterId !== chapterId) return false;
-      if (topicId && q.topicId !== topicId) return false;
-      if (year === 'sample' && !q.isSample) return false;
-      if (year && year !== 'sample' && q.year !== Number(year)) return false;
-      if (qType && q.type !== qType) return false;
-      if (marks && q.marks !== Number(marks)) return false;
-
+    const base = dataService.getPracticeCatalog(
+      {
+        subjectId: subjectId || undefined,
+        chapterId: chapterId || undefined,
+        topicId: topicId || undefined,
+        year: year || undefined,
+        type: qType || undefined,
+        marks: marks || undefined,
+        difficulty: difficulty || undefined,
+        availability: availability !== 'all' ? availability : undefined,
+      },
+      runtimeOpts
+    );
+    return base.filter((q) => {
       const attempt = state.questionAttempts[q.id];
       const isSolved = Boolean(attempt?.attempted);
       const isIncorrect = Boolean(attempt?.attempted && !attempt?.isCorrect);
       const isBookmarked = state.bookmarks.questions.includes(q.id);
 
       if (statusFilter === 'solved' && !isSolved) return false;
-      if (statusFilter === 'unsolved' && isSolved) return false;
+      if (statusFilter === 'unsolved' && (isSolved || q.playable === false)) return false;
       if (statusFilter === 'bookmarked' && !isBookmarked) return false;
       if (statusFilter === 'incorrect' && !isIncorrect) return false;
 
       return true;
     });
   }, [
-    allQuestions,
     subjectId,
     chapterId,
     topicId,
     year,
     qType,
     marks,
+    difficulty,
+    availability,
     statusFilter,
+    runtimeOpts,
     state.questionAttempts,
     state.bookmarks.questions,
   ]);
+
+  const counts = useMemo(
+    () => dataService.getPilotSummaryCounts(filteredQuestions),
+    [filteredQuestions]
+  );
 
   const activeIndex = useMemo(() => {
     if (filteredQuestions.length === 0) return -1;
@@ -142,8 +157,27 @@ export function PracticeExplorerPage() {
   if (year) {
     activeChips.push({
       key: 'year',
-      label: year === 'sample' ? 'Sample Practice' : `GATE ${year}`,
+      label:
+        year === 'sample'
+          ? 'Sample Practice'
+          : year === 'demo'
+          ? 'Original Demos'
+          : `GATE ${year}`,
       clear: () => setYear(''),
+    });
+  }
+  if (difficulty) {
+    activeChips.push({
+      key: 'difficulty',
+      label: `Difficulty: ${difficulty}`,
+      clear: () => setDifficulty(''),
+    });
+  }
+  if (availability !== 'all') {
+    activeChips.push({
+      key: 'availability',
+      label: availability === 'playable' ? 'Playable Only' : 'PYQ Metadata Only',
+      clear: () => setAvailability('all'),
     });
   }
   if (marks) {
@@ -172,6 +206,8 @@ export function PracticeExplorerPage() {
     setYear('');
     setQType('');
     setMarks('');
+    setDifficulty('');
+    setAvailability('all');
     setStatusFilter('all');
     setSearchParams({});
   }
@@ -183,6 +219,9 @@ export function PracticeExplorerPage() {
         const attempt = state.questionAttempts[q.id];
         const bookmarked = state.bookmarks.questions.includes(q.id);
         const sub = dataService.getSubjectById(q.subjectId);
+        const isMetaOnly = q.playable === false || q.recordKind === 'pyq_metadata_only';
+        const isDemo = q.recordKind === 'original_demo';
+        const isPriv = q.recordKind === 'pyq_private_local';
 
         return (
           <button
@@ -204,21 +243,45 @@ export function PracticeExplorerPage() {
                     <XCircle className="w-4 h-4 text-[#EF4444]" />
                   )
                 ) : (
-                  <Circle className="w-4 h-4 text-slate-300 dark:text-slate-600" />
+                  <Circle className={`w-4 h-4 ${isMetaOnly ? 'text-amber-400/70 dark:text-amber-500/60' : 'text-slate-300 dark:text-slate-600'}`} />
                 )}
               </span>
               <div className="min-w-0">
                 <div className="text-xs font-medium text-[#0F172A] dark:text-[#F1F5F9] truncate">
                   {idx + 1}. {q.title}
                 </div>
-                <div className="flex items-center gap-1.5 mt-1 text-[11px] text-[#64748B] dark:text-[#94A3B8]">
+                <div className="flex flex-wrap items-center gap-1.5 mt-1 text-[11px] text-[#64748B] dark:text-[#94A3B8]">
                   <span className="font-semibold text-[#4F46E5] dark:text-[#818CF8]">
-                    {q.type}
+                    {q.type || q.official?.declaredType}
                   </span>
                   <span>·</span>
-                  <span>{q.marks}M</span>
+                  <span>{q.marks || q.official?.declaredMarks}M</span>
                   <span>·</span>
-                  <span>{sub?.shortName}</span>
+                  <span
+                    className={
+                      isDemo
+                        ? 'text-[#4F46E5] dark:text-[#818CF8] font-medium'
+                        : isPriv
+                        ? q.verification?.keyVerified
+                          ? 'text-emerald-600 dark:text-emerald-400 font-medium'
+                          : 'text-[#64748B] dark:text-[#94A3B8] font-medium'
+                        : isMetaOnly
+                        ? q.verification?.keyVerified
+                          ? 'text-emerald-600 dark:text-emerald-400 font-medium'
+                          : 'text-amber-600 dark:text-amber-400 font-medium'
+                        : ''
+                    }
+                  >
+                    {isDemo
+                      ? 'Demo'
+                      : isPriv
+                      ? `GATE ${q.year}`
+                      : isMetaOnly
+                      ? q.verification?.keyVerified
+                        ? 'Meta · Keyed'
+                        : 'Meta · Unkeyed'
+                      : sub?.shortName}
+                  </span>
                 </div>
               </div>
             </div>
@@ -233,6 +296,15 @@ export function PracticeExplorerPage() {
 
   return (
     <div className="space-y-5">
+      {/* Breadcrumb back to Subject Practice Landing */}
+      <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-xs text-[#64748B] dark:text-[#94A3B8]">
+        <Link to="/practice" className="hover:text-[#0F172A] dark:hover:text-[#F1F5F9] font-medium transition-colors">
+          Practice
+        </Link>
+        <span>→</span>
+        <span className="font-semibold text-[#0F172A] dark:text-[#F1F5F9]">Question Explorer</span>
+      </nav>
+
       {/* Compact Top Toolbar */}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-wrap items-center gap-2">
@@ -355,9 +427,10 @@ export function PracticeExplorerPage() {
                     >
                       <option value="">All Sources</option>
                       <option value="sample">Sample Practice</option>
+                      <option value="demo">Original Demos</option>
                       {verifiedYears.map((y) => (
                         <option key={y} value={y}>
-                          GATE {y}
+                          GATE {y} (Meta)
                         </option>
                       ))}
                     </select>
@@ -375,6 +448,39 @@ export function PracticeExplorerPage() {
                       <option value="">Any</option>
                       <option value="1">1 Mark</option>
                       <option value="2">2 Marks</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-2 gap-2">
+                  <div>
+                    <label className="block text-[11px] font-medium text-[#64748B] dark:text-[#94A3B8] mb-1">
+                      Difficulty
+                    </label>
+                    <select
+                      value={difficulty}
+                      onChange={(e) => setDifficulty(e.target.value)}
+                      className="w-full px-2.5 py-1.5 text-xs rounded-lg border border-[#E2E8F0] dark:border-[#1F2937] bg-[#F8F9FC] dark:bg-[#0B0F17] text-[#0F172A] dark:text-[#F1F5F9]"
+                    >
+                      <option value="">Any</option>
+                      <option value="easy">Easy</option>
+                      <option value="medium">Medium</option>
+                      <option value="hard">Hard</option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label className="block text-[11px] font-medium text-[#64748B] dark:text-[#94A3B8] mb-1">
+                      Record Kind
+                    </label>
+                    <select
+                      value={availability}
+                      onChange={(e) => setAvailability(e.target.value)}
+                      className="w-full px-2.5 py-1.5 text-xs rounded-lg border border-[#E2E8F0] dark:border-[#1F2937] bg-[#F8F9FC] dark:bg-[#0B0F17] text-[#0F172A] dark:text-[#F1F5F9]"
+                    >
+                      <option value="all">All Records</option>
+                      <option value="playable">Playable Only</option>
+                      <option value="metadata_only">PYQ Metadata</option>
                     </select>
                   </div>
                 </div>
@@ -439,6 +545,33 @@ export function PracticeExplorerPage() {
         </div>
       )}
 
+      {/* Accurate Playable vs Metadata-Only Count Summary */}
+      {(counts.metadataOnlyCount > 0 || counts.privatePyqCount > 0) && (
+        <div className="rounded-xl border border-[#E2E8F0] dark:border-[#1F2937] bg-white dark:bg-[#111827] px-4 py-2.5 text-xs flex flex-wrap items-center justify-between gap-2 text-[#64748B] dark:text-[#94A3B8]">
+          <div>
+            <span className="font-semibold text-[#0F172A] dark:text-[#F1F5F9]">
+              {counts.playableCount} Playable Questions
+            </span>{' '}
+            ({counts.privatePyqCount > 0 ? `${counts.privatePyqCount} PYQs · ` : ''}
+            {counts.sampleCount} Sample Practice · {counts.demoCount} Original Demos)
+            {counts.metadataOnlyCount > 0 && (
+              <>
+                <span className="mx-2 text-[#CBD5E1] dark:text-slate-700">|</span>
+                <span className="font-semibold text-[#0F172A] dark:text-[#F1F5F9]">
+                  {counts.metadataOnlyCount} Official PYQ Metadata Records
+                </span>{' '}
+                ({counts.keyVerifiedPyqCount} Key Verified · {counts.unkeyedPyqCount} Community/Unkeyed)
+              </>
+            )}
+          </div>
+          {counts.diagramQuarantinedCount > 0 && (
+            <span className="text-[11px] text-amber-700 dark:text-amber-300">
+              {counts.diagramQuarantinedCount} flagged for diagram review
+            </span>
+          )}
+        </div>
+      )}
+
       {/* Main Content */}
       {filteredQuestions.length === 0 ? (
         <EmptyState
@@ -476,6 +609,7 @@ export function PracticeExplorerPage() {
                 total={filteredQuestions.length}
                 hasPrev={activeIndex > 0}
                 hasNext={activeIndex < filteredQuestions.length - 1}
+                onSelectQuestion={selectQuestion}
                 onPrev={() => {
                   const prevQ = filteredQuestions[activeIndex - 1];
                   if (prevQ) selectQuestion(prevQ.id);

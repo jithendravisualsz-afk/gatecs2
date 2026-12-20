@@ -88,10 +88,65 @@ export function MathBlock({ latex, label }) {
   );
 }
 
+function parseMarkdownTableBlock(block) {
+  const lines = block.trim().split('\n').map((l) => l.trim());
+  if (lines.length < 3) return null;
+  if (!lines[0].startsWith('|') || !/^\|[\s:|-]+\|?$/.test(lines[1])) return null;
+  const splitRow = (line) =>
+    line
+      .replace(/^\|/, '')
+      .replace(/\|$/, '')
+      .split('|')
+      .map((cell) => cell.trim());
+  return {
+    headers: splitRow(lines[0]),
+    rows: lines.slice(2).filter((l) => l.includes('|')).map(splitRow),
+  };
+}
+
+function splitParagraphAndTableSegments(text) {
+  const lines = text.split('\n');
+  const out = [];
+  let i = 0;
+  let buf = [];
+  const flushBuf = () => {
+    if (buf.length > 0) {
+      out.push({ kind: 'text', value: buf.join('\n') });
+      buf = [];
+    }
+  };
+  while (i < lines.length) {
+    if (
+      i + 2 < lines.length &&
+      lines[i].trim().startsWith('|') &&
+      /^\|[\s:|-]+\|?$/.test(lines[i + 1].trim())
+    ) {
+      flushBuf();
+      const tblLines = [lines[i], lines[i + 1]];
+      i += 2;
+      while (i < lines.length && lines[i].trim().startsWith('|')) {
+        tblLines.push(lines[i]);
+        i++;
+      }
+      const parsed = parseMarkdownTableBlock(tblLines.join('\n'));
+      if (parsed) {
+        out.push({ kind: 'table', ...parsed });
+      } else {
+        buf.push(...tblLines);
+      }
+      continue;
+    }
+    buf.push(lines[i]);
+    i++;
+  }
+  flushBuf();
+  return out;
+}
+
 export function MathText({ text, className = '' }) {
   if (!text) return null;
 
-  // Support fenced code blocks ```lang\n...\n``` inside multi-line text
+  // Support fenced code blocks ```lang\n...\n``` and Markdown pipe tables inside multi-line text
   const blockRegex = /(```[\w]*\n[\s\S]*?```)/g;
   const segments = String(text).split(blockRegex);
 
@@ -119,15 +174,49 @@ export function MathText({ text, className = '' }) {
           );
         }
 
-        const lines = segment.split('\n').filter((l, idx, arr) => !(l === '' && arr.length === 1));
-        return lines.map((line, lIdx) => (
-          <p
-            key={`line-${sIdx}-${lIdx}`}
-            className={lIdx > 0 ? 'mt-2' : undefined}
-          >
-            {renderInlineSegments(line, `${sIdx}-${lIdx}`)}
-          </p>
-        ));
+        return splitParagraphAndTableSegments(segment).map((part, pIdx) => {
+          if (part.kind === 'table') {
+            return (
+              <div
+                key={`tbl-${sIdx}-${pIdx}`}
+                className="my-3 overflow-x-auto rounded-lg border border-[#E2E8F0] dark:border-[#1F2937]"
+              >
+                <table className="w-full text-left text-xs sm:text-sm border-collapse">
+                  <thead className="bg-[#F8F9FC] dark:bg-[#0B0F17] border-b border-[#E2E8F0] dark:border-[#1F2937]">
+                    <tr>
+                      {part.headers.map((h, hi) => (
+                        <th key={hi} className="px-3 py-2 font-semibold text-[#0F172A] dark:text-[#F1F5F9]">
+                          {renderInlineSegments(h, `th-${sIdx}-${pIdx}-${hi}`)}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-[#E2E8F0]/70 dark:divide-[#1F2937]">
+                    {part.rows.map((row, ri) => (
+                      <tr key={ri}>
+                        {row.map((cell, ci) => (
+                          <td key={ci} className="px-3 py-2 text-[#0F172A]/90 dark:text-[#F1F5F9]/90">
+                            {renderInlineSegments(cell, `td-${sIdx}-${pIdx}-${ri}-${ci}`)}
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            );
+          }
+
+          const lines = part.value.split('\n').filter((l, idx, arr) => !(l === '' && arr.length === 1));
+          return lines.map((line, lIdx) => (
+            <p
+              key={`line-${sIdx}-${pIdx}-${lIdx}`}
+              className={lIdx > 0 ? 'mt-2' : undefined}
+            >
+              {renderInlineSegments(line, `${sIdx}-${pIdx}-${lIdx}`)}
+            </p>
+          ));
+        });
       })}
     </div>
   );

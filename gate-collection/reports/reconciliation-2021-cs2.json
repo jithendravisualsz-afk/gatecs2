@@ -1,0 +1,683 @@
+{
+  "paper": "GATE 2021 CS2",
+  "formatAdapter": "scanned_or_merged",
+  "setLabel": "Set 2",
+  "expectedCount": 65,
+  "actualCount": 65,
+  "totalMarks": null,
+  "sessionPageRange": [
+    46,
+    91
+  ],
+  "summary": {
+    "total": 65,
+    "quarantined": 65,
+    "reconciled_non_quarantined": 0
+  },
+  "validations": {
+    "allKeysParsedFromPdf": false,
+    "allPaperQuestionsFoundInPdf": false,
+    "allOptionOrdersValid": false,
+    "allNatRangesValid": false,
+    "totalMarksEquals100": false,
+    "sessionBoundaryValidated": true
+  },
+  "typeDiscrepanciesOfficialVsArchive": [],
+  "scoringBoundaryItems": [],
+  "diagramExtractionRequired": [],
+  "quarantinedCount": 65,
+  "quarantinedItems": [
+    {
+      "officialNumber": 1,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 2,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 3,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 4,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 5,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 6,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 7,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 8,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 9,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 10,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 11,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 12,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 13,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 14,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 15,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 16,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 17,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 18,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 19,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 20,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 21,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 22,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 23,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 24,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 25,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 26,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 27,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 28,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 29,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 30,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 31,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 32,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 33,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 34,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 35,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 36,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 37,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 38,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 39,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 40,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 41,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 42,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 43,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 44,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 45,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 46,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 47,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 48,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 49,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 50,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 51,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 52,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 53,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 54,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 55,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 56,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 57,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 58,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 59,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 60,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 61,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 62,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 63,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 64,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    },
+    {
+      "officialNumber": 65,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ]
+    }
+  ],
+  "redistributionPermissionStatus": "unresolved",
+  "outputCanonicalPath": "metadata/canonical-2021-cs2.json"
+}

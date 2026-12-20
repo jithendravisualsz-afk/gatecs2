@@ -1,0 +1,358 @@
+{
+  "paper": "GATE 2025 CS1",
+  "setLabel": "Set 1",
+  "expectedCount": 65,
+  "actualCount": 65,
+  "totalMarks": 100,
+  "summary": {
+    "total": 65,
+    "type_MCQ": 30,
+    "section_GA": 10,
+    "reconciled_non_quarantined": 46,
+    "quarantined": 19,
+    "section_CS-1": 55,
+    "type_MSQ": 13,
+    "type_NAT": 22
+  },
+  "validations": {
+    "allKeysParsedFromPdf": true,
+    "allPaperQuestionsFoundInPdf": true,
+    "allOptionOrdersValid": true,
+    "allNatRangesValid": true,
+    "totalMarksEquals100": true
+  },
+  "typeDiscrepanciesOfficialVsArchive": [
+    {
+      "officialNumber": 28,
+      "archiveId": "GATE-2025-CS-Set1-Q18",
+      "officialType": "MSQ",
+      "archiveType": "MCQ",
+      "officialKey": "D"
+    },
+    {
+      "officialNumber": 50,
+      "archiveId": "GATE-2025-CS-Set1-Q40",
+      "officialType": "MSQ",
+      "archiveType": "MCQ",
+      "officialKey": "C"
+    }
+  ],
+  "scoringBoundaryItems": [],
+  "diagramExtractionRequired": [
+    {
+      "officialNumber": 5,
+      "paperPage": 5,
+      "rasterImages": [
+        "p5:xref44",
+        "p5:xref46",
+        "p5:xref48",
+        "p5:xref50",
+        "p5:xref52",
+        "p5:xref54",
+        "p5:xref56",
+        "p5:xref60",
+        "p5:xref60",
+        "p5:xref60",
+        "p5:xref60",
+        "p5:xref64",
+        "p5:xref64"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20251/q60.webp"
+      ]
+    },
+    {
+      "officialNumber": 7,
+      "paperPage": 7,
+      "rasterImages": [
+        "p7:xref75",
+        "p7:xref77",
+        "p7:xref79",
+        "p7:xref81",
+        "p7:xref83"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20251/q62.webp"
+      ]
+    },
+    {
+      "officialNumber": 9,
+      "paperPage": 9,
+      "rasterImages": [
+        "p9:xref89",
+        "p9:xref91"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20251/q64a.webp",
+        "/wp-content/uploads/GATE/CS/20251/q64b.webp"
+      ]
+    },
+    {
+      "officialNumber": 21,
+      "paperPage": 21,
+      "rasterImages": [
+        "p21:xref117"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20251/q11.webp"
+      ]
+    },
+    {
+      "officialNumber": 27,
+      "paperPage": 27,
+      "rasterImages": [
+        "p27:xref130"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20251/q17.webp"
+      ]
+    },
+    {
+      "officialNumber": 40,
+      "paperPage": 40,
+      "rasterImages": [
+        "p40:xref166"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 50,
+      "paperPage": 50,
+      "rasterImages": [
+        "p50:xref189"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20251/q40.webp"
+      ]
+    },
+    {
+      "officialNumber": 53,
+      "paperPage": 53,
+      "rasterImages": [
+        "p53:xref196"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20251/q43.webp"
+      ]
+    },
+    {
+      "officialNumber": 55,
+      "paperPage": 55,
+      "rasterImages": [
+        "p55:xref203"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20251/q45.webp"
+      ]
+    },
+    {
+      "officialNumber": 57,
+      "paperPage": 57,
+      "rasterImages": [
+        "p57:xref208"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20251/q47.webp"
+      ]
+    },
+    {
+      "officialNumber": 60,
+      "paperPage": 60,
+      "rasterImages": [
+        "p60:xref215"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20251/q50.webp"
+      ]
+    },
+    {
+      "officialNumber": 62,
+      "paperPage": 62,
+      "rasterImages": [
+        "p62:xref220"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20251/q52.webp"
+      ]
+    }
+  ],
+  "quarantinedCount": 19,
+  "quarantinedItems": [
+    {
+      "officialNumber": 5,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 7,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 9,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required",
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 15,
+      "paperPage": 15,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ]
+    },
+    {
+      "officialNumber": 20,
+      "paperPage": 20,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ]
+    },
+    {
+      "officialNumber": 21,
+      "paperPage": 21,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 27,
+      "paperPage": 27,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 28,
+      "paperPage": 28,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "type_differs_official_vs_archive"
+      ]
+    },
+    {
+      "officialNumber": 40,
+      "paperPage": 40,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 41,
+      "paperPage": 41,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ]
+    },
+    {
+      "officialNumber": 49,
+      "paperPage": 49,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ]
+    },
+    {
+      "officialNumber": 50,
+      "paperPage": 50,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "type_differs_official_vs_archive",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 53,
+      "paperPage": 53,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 55,
+      "paperPage": 55,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 57,
+      "paperPage": 57,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 58,
+      "paperPage": 58,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ]
+    },
+    {
+      "officialNumber": 60,
+      "paperPage": 60,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 62,
+      "paperPage": 62,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 63,
+      "paperPage": 63,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ]
+    }
+  ],
+  "redistributionPermissionStatus": "unresolved",
+  "outputCanonicalPath": "metadata/canonical-2025-cs1.json"
+}

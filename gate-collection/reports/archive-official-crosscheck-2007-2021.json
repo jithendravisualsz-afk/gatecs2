@@ -1,0 +1,699 @@
+{
+  "range": "2007-2021",
+  "totals": {
+    "archive_records": 1457,
+    "expected_questions": 1465,
+    "raw_cache_rows": 1465,
+    "omitted_from_aggregate": 8,
+    "empty_answer": 356,
+    "embedded_image_flags": 234,
+    "broad_taxonomy_flags": 229
+  },
+  "upstreamStatusCounts": {
+    "community_verified": 485,
+    "official_verified": 972
+  },
+  "typeCounts": {
+    "MCQ": 1101,
+    "NAT": 330,
+    "MSQ": 26
+  },
+  "yearSessionChecks": [
+    {
+      "year": 2021,
+      "set": "Set 1",
+      "expected": 65,
+      "archiveRows": 65,
+      "cacheRows": 65,
+      "omittedInAggregate": [],
+      "archiveGA": 10,
+      "archiveMarksSum": 100,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "MCQ": 34,
+        "MSQ": 13,
+        "NAT": 18
+      },
+      "upstreamStatus": {
+        "official_verified": 65
+      },
+      "emptyAnswers": 31,
+      "imageFlags": 10,
+      "broadTaxonomyFlags": 12,
+      "officialKeyProbe": null,
+      "discrepancies": [
+        "31 empty_answer records (upstream_status still claims official_verified)",
+        "scanned_paper_and_or_key_no_text_layer"
+      ]
+    },
+    {
+      "year": 2021,
+      "set": "Set 2",
+      "expected": 65,
+      "archiveRows": 65,
+      "cacheRows": 65,
+      "omittedInAggregate": [],
+      "archiveGA": 10,
+      "archiveMarksSum": 100,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "MCQ": 34,
+        "MSQ": 13,
+        "NAT": 18
+      },
+      "upstreamStatus": {
+        "official_verified": 65
+      },
+      "emptyAnswers": 31,
+      "imageFlags": 9,
+      "broadTaxonomyFlags": 10,
+      "officialKeyProbe": null,
+      "discrepancies": [
+        "31 empty_answer records (upstream_status still claims official_verified)",
+        "scanned_paper_and_or_key_no_text_layer"
+      ]
+    },
+    {
+      "year": 2020,
+      "set": "Standard Set",
+      "expected": 65,
+      "archiveRows": 65,
+      "cacheRows": 65,
+      "omittedInAggregate": [],
+      "archiveGA": 10,
+      "archiveMarksSum": 100,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "MCQ": 42,
+        "NAT": 23
+      },
+      "upstreamStatus": {
+        "official_verified": 65
+      },
+      "emptyAnswers": 23,
+      "imageFlags": 11,
+      "broadTaxonomyFlags": 8,
+      "officialKeyProbe": null,
+      "discrepancies": [
+        "23 empty_answer records (upstream_status still claims official_verified)"
+      ]
+    },
+    {
+      "year": 2019,
+      "set": "Standard Set",
+      "expected": 65,
+      "archiveRows": 65,
+      "cacheRows": 65,
+      "omittedInAggregate": [],
+      "archiveGA": 10,
+      "archiveMarksSum": 100,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "MCQ": 41,
+        "NAT": 24
+      },
+      "upstreamStatus": {
+        "official_verified": 65
+      },
+      "emptyAnswers": 24,
+      "imageFlags": 10,
+      "broadTaxonomyFlags": 9,
+      "officialKeyProbe": null,
+      "discrepancies": [
+        "24 empty_answer records (upstream_status still claims official_verified)",
+        "scanned_paper_and_or_key_no_text_layer"
+      ]
+    },
+    {
+      "year": 2018,
+      "set": "Standard Set",
+      "expected": 65,
+      "archiveRows": 65,
+      "cacheRows": 65,
+      "omittedInAggregate": [],
+      "archiveGA": 10,
+      "archiveMarksSum": 100,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "MCQ": 41,
+        "NAT": 24
+      },
+      "upstreamStatus": {
+        "official_verified": 65
+      },
+      "emptyAnswers": 24,
+      "imageFlags": 14,
+      "broadTaxonomyFlags": 7,
+      "officialKeyProbe": null,
+      "discrepancies": [
+        "24 empty_answer records (upstream_status still claims official_verified)"
+      ]
+    },
+    {
+      "year": 2017,
+      "set": "Set 1",
+      "expected": 65,
+      "archiveRows": 65,
+      "cacheRows": 65,
+      "omittedInAggregate": [],
+      "archiveGA": 10,
+      "archiveMarksSum": 100,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "MCQ": 45,
+        "NAT": 20
+      },
+      "upstreamStatus": {
+        "official_verified": 65
+      },
+      "emptyAnswers": 20,
+      "imageFlags": 11,
+      "broadTaxonomyFlags": 6,
+      "officialKeyProbe": {
+        "keyRowsParsed": 65,
+        "keyReadableWithoutOcr": true,
+        "types": {
+          "MCQ": 45,
+          "NAT": 20
+        }
+      },
+      "discrepancies": [
+        "20 empty_answer records (upstream_status still claims official_verified)"
+      ]
+    },
+    {
+      "year": 2017,
+      "set": "Set 2",
+      "expected": 65,
+      "archiveRows": 65,
+      "cacheRows": 65,
+      "omittedInAggregate": [],
+      "archiveGA": 10,
+      "archiveMarksSum": 100,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "MCQ": 45,
+        "NAT": 20
+      },
+      "upstreamStatus": {
+        "official_verified": 65
+      },
+      "emptyAnswers": 20,
+      "imageFlags": 13,
+      "broadTaxonomyFlags": 11,
+      "officialKeyProbe": {
+        "keyRowsParsed": 65,
+        "keyReadableWithoutOcr": true,
+        "types": {
+          "MCQ": 45,
+          "NAT": 20
+        }
+      },
+      "discrepancies": [
+        "20 empty_answer records (upstream_status still claims official_verified)"
+      ]
+    },
+    {
+      "year": 2016,
+      "set": "Set 1",
+      "expected": 65,
+      "archiveRows": 65,
+      "cacheRows": 65,
+      "omittedInAggregate": [],
+      "archiveGA": 10,
+      "archiveMarksSum": 100,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "NAT": 26,
+        "MCQ": 39
+      },
+      "upstreamStatus": {
+        "official_verified": 65
+      },
+      "emptyAnswers": 26,
+      "imageFlags": 7,
+      "broadTaxonomyFlags": 9,
+      "officialKeyProbe": {
+        "keyRowsParsed": 10,
+        "keyReadableWithoutOcr": true,
+        "types": {
+          "MCQ": 10
+        }
+      },
+      "discrepancies": [
+        "26 empty_answer records (upstream_status still claims official_verified)"
+      ]
+    },
+    {
+      "year": 2016,
+      "set": "Set 2",
+      "expected": 65,
+      "archiveRows": 65,
+      "cacheRows": 65,
+      "omittedInAggregate": [],
+      "archiveGA": 10,
+      "archiveMarksSum": 100,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "NAT": 27,
+        "MCQ": 38
+      },
+      "upstreamStatus": {
+        "official_verified": 65
+      },
+      "emptyAnswers": 27,
+      "imageFlags": 8,
+      "broadTaxonomyFlags": 9,
+      "officialKeyProbe": {
+        "keyRowsParsed": 10,
+        "keyReadableWithoutOcr": true,
+        "types": {
+          "MCQ": 10
+        }
+      },
+      "discrepancies": [
+        "27 empty_answer records (upstream_status still claims official_verified)"
+      ]
+    },
+    {
+      "year": 2015,
+      "set": "Set 1",
+      "expected": 65,
+      "archiveRows": 65,
+      "cacheRows": 65,
+      "omittedInAggregate": [],
+      "archiveGA": 10,
+      "archiveMarksSum": 100,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "MCQ": 45,
+        "NAT": 20
+      },
+      "upstreamStatus": {
+        "official_verified": 65
+      },
+      "emptyAnswers": 20,
+      "imageFlags": 12,
+      "broadTaxonomyFlags": 8,
+      "officialKeyProbe": {
+        "questionHeadersFound": 195,
+        "inlineCorrectAnswerTextHits": 62,
+        "keyReadableWithoutOcr": false,
+        "note": "62/195 inline Correct Answer labels appear as selectable text; remainder are rasterized or unlabelled"
+      },
+      "discrepancies": [
+        "20 empty_answer records (upstream_status still claims official_verified)"
+      ]
+    },
+    {
+      "year": 2015,
+      "set": "Set 2",
+      "expected": 65,
+      "archiveRows": 65,
+      "cacheRows": 65,
+      "omittedInAggregate": [],
+      "archiveGA": 10,
+      "archiveMarksSum": 100,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "MCQ": 43,
+        "NAT": 22
+      },
+      "upstreamStatus": {
+        "official_verified": 65
+      },
+      "emptyAnswers": 22,
+      "imageFlags": 7,
+      "broadTaxonomyFlags": 12,
+      "officialKeyProbe": {
+        "questionHeadersFound": 195,
+        "inlineCorrectAnswerTextHits": 62,
+        "keyReadableWithoutOcr": false,
+        "note": "62/195 inline Correct Answer labels appear as selectable text; remainder are rasterized or unlabelled"
+      },
+      "discrepancies": [
+        "22 empty_answer records (upstream_status still claims official_verified)"
+      ]
+    },
+    {
+      "year": 2015,
+      "set": "Set 3",
+      "expected": 65,
+      "archiveRows": 65,
+      "cacheRows": 65,
+      "omittedInAggregate": [],
+      "archiveGA": 10,
+      "archiveMarksSum": 100,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "MCQ": 44,
+        "NAT": 21
+      },
+      "upstreamStatus": {
+        "official_verified": 65
+      },
+      "emptyAnswers": 21,
+      "imageFlags": 9,
+      "broadTaxonomyFlags": 10,
+      "officialKeyProbe": {
+        "questionHeadersFound": 195,
+        "inlineCorrectAnswerTextHits": 62,
+        "keyReadableWithoutOcr": false,
+        "note": "62/195 inline Correct Answer labels appear as selectable text; remainder are rasterized or unlabelled"
+      },
+      "discrepancies": [
+        "21 empty_answer records (upstream_status still claims official_verified)"
+      ]
+    },
+    {
+      "year": 2014,
+      "set": "Set 1",
+      "expected": 65,
+      "archiveRows": 63,
+      "cacheRows": 65,
+      "omittedInAggregate": [
+        "17",
+        "20"
+      ],
+      "archiveGA": 10,
+      "archiveMarksSum": 98,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "MCQ": 37,
+        "NAT": 26
+      },
+      "upstreamStatus": {
+        "official_verified": 63
+      },
+      "emptyAnswers": 26,
+      "imageFlags": 8,
+      "broadTaxonomyFlags": 11,
+      "officialKeyProbe": {
+        "keyRowsDetected": 65,
+        "keyReadableWithoutOcr": true
+      },
+      "discrepancies": [
+        "archive_rows=63 != expected=65 (omitted_from_aggregate=['17', '20'])",
+        "26 empty_answer records (upstream_status still claims official_verified)"
+      ]
+    },
+    {
+      "year": 2014,
+      "set": "Set 2",
+      "expected": 65,
+      "archiveRows": 64,
+      "cacheRows": 65,
+      "omittedInAggregate": [
+        "19"
+      ],
+      "archiveGA": 10,
+      "archiveMarksSum": 99,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "NAT": 23,
+        "MCQ": 41
+      },
+      "upstreamStatus": {
+        "official_verified": 64
+      },
+      "emptyAnswers": 23,
+      "imageFlags": 9,
+      "broadTaxonomyFlags": 11,
+      "officialKeyProbe": {
+        "keyRowsDetected": 65,
+        "keyReadableWithoutOcr": true
+      },
+      "discrepancies": [
+        "archive_rows=64 != expected=65 (omitted_from_aggregate=['19'])",
+        "23 empty_answer records (upstream_status still claims official_verified)"
+      ]
+    },
+    {
+      "year": 2014,
+      "set": "Set 3",
+      "expected": 65,
+      "archiveRows": 65,
+      "cacheRows": 65,
+      "omittedInAggregate": [],
+      "archiveGA": 10,
+      "archiveMarksSum": 100,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "MCQ": 47,
+        "NAT": 18
+      },
+      "upstreamStatus": {
+        "official_verified": 65
+      },
+      "emptyAnswers": 18,
+      "imageFlags": 7,
+      "broadTaxonomyFlags": 13,
+      "officialKeyProbe": {
+        "keyRowsDetected": 0,
+        "keyReadableWithoutOcr": false,
+        "note": "Official Set 3 key PDF missing"
+      },
+      "discrepancies": [
+        "18 empty_answer records (upstream_status still claims official_verified)",
+        "official_key_missing_locally"
+      ]
+    },
+    {
+      "year": 2013,
+      "set": "Standard Set",
+      "expected": 65,
+      "archiveRows": 64,
+      "cacheRows": 65,
+      "omittedInAggregate": [
+        "60"
+      ],
+      "archiveGA": 9,
+      "archiveMarksSum": 99,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "MCQ": 64
+      },
+      "upstreamStatus": {
+        "community_verified": 64
+      },
+      "emptyAnswers": 0,
+      "imageFlags": 8,
+      "broadTaxonomyFlags": 10,
+      "officialKeyProbe": {
+        "keyRowsDetected": 65,
+        "keyReadableWithoutOcr": true
+      },
+      "discrepancies": [
+        "archive_rows=64 != expected=65 (omitted_from_aggregate=['60'])",
+        "GA_count=9 (Q60 omitted from aggregate)"
+      ]
+    },
+    {
+      "year": 2012,
+      "set": "Standard Set",
+      "expected": 65,
+      "archiveRows": 64,
+      "cacheRows": 65,
+      "omittedInAggregate": [
+        "2"
+      ],
+      "archiveGA": 10,
+      "archiveMarksSum": 99,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "MCQ": 64
+      },
+      "upstreamStatus": {
+        "community_verified": 64
+      },
+      "emptyAnswers": 0,
+      "imageFlags": 12,
+      "broadTaxonomyFlags": 10,
+      "officialKeyProbe": {
+        "keyRowsDetected": 65,
+        "keyReadableWithoutOcr": true
+      },
+      "discrepancies": [
+        "archive_rows=64 != expected=65 (omitted_from_aggregate=['2'])"
+      ]
+    },
+    {
+      "year": 2011,
+      "set": "Standard Set",
+      "expected": 65,
+      "archiveRows": 65,
+      "cacheRows": 65,
+      "omittedInAggregate": [],
+      "archiveGA": 10,
+      "archiveMarksSum": 100,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "MCQ": 65
+      },
+      "upstreamStatus": {
+        "community_verified": 65
+      },
+      "emptyAnswers": 0,
+      "imageFlags": 19,
+      "broadTaxonomyFlags": 13,
+      "officialKeyProbe": null,
+      "discrepancies": [
+        "scanned_paper_and_no_official_key_published"
+      ]
+    },
+    {
+      "year": 2010,
+      "set": "Standard Set",
+      "expected": 65,
+      "archiveRows": 65,
+      "cacheRows": 65,
+      "omittedInAggregate": [],
+      "archiveGA": 10,
+      "archiveMarksSum": 100,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "MCQ": 65
+      },
+      "upstreamStatus": {
+        "community_verified": 65
+      },
+      "emptyAnswers": 0,
+      "imageFlags": 16,
+      "broadTaxonomyFlags": 16,
+      "officialKeyProbe": null,
+      "discrepancies": [
+        "scanned_paper_and_no_official_key_published"
+      ]
+    },
+    {
+      "year": 2009,
+      "set": "Standard Set",
+      "expected": 60,
+      "archiveRows": 59,
+      "cacheRows": 60,
+      "omittedInAggregate": [
+        "16"
+      ],
+      "archiveGA": 0,
+      "archiveMarksSum": 99,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "MCQ": 59
+      },
+      "upstreamStatus": {
+        "community_verified": 59
+      },
+      "emptyAnswers": 0,
+      "imageFlags": 10,
+      "broadTaxonomyFlags": 12,
+      "officialKeyProbe": null,
+      "discrepancies": [
+        "archive_rows=59 != expected=60 (omitted_from_aggregate=['16'])",
+        "scanned_paper_and_no_official_key_published"
+      ]
+    },
+    {
+      "year": 2008,
+      "set": "Standard Set",
+      "expected": 85,
+      "archiveRows": 84,
+      "cacheRows": 85,
+      "omittedInAggregate": [
+        "48"
+      ],
+      "archiveGA": 0,
+      "archiveMarksSum": 148,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "MCQ": 84
+      },
+      "upstreamStatus": {
+        "community_verified": 84
+      },
+      "emptyAnswers": 0,
+      "imageFlags": 10,
+      "broadTaxonomyFlags": 9,
+      "officialKeyProbe": null,
+      "discrepancies": [
+        "archive_rows=84 != expected=85 (omitted_from_aggregate=['48'])",
+        "scanned_paper_and_no_official_key_published"
+      ]
+    },
+    {
+      "year": 2007,
+      "set": "Standard Set",
+      "expected": 85,
+      "archiveRows": 84,
+      "cacheRows": 85,
+      "omittedInAggregate": [
+        "7"
+      ],
+      "archiveGA": 0,
+      "archiveMarksSum": 84,
+      "archiveNullMarks": 0,
+      "archiveTypes": {
+        "MCQ": 84
+      },
+      "upstreamStatus": {
+        "community_verified": 84
+      },
+      "emptyAnswers": 0,
+      "imageFlags": 14,
+      "broadTaxonomyFlags": 13,
+      "officialKeyProbe": null,
+      "discrepancies": [
+        "archive_rows=84 != expected=85 (omitted_from_aggregate=['7'])",
+        "marks_anomaly: archive sum=84 (all rows set to 1 mark; 2007 GATE CS had 1-mark and 2-mark questions)",
+        "scanned_paper_and_no_official_key_published"
+      ]
+    }
+  ],
+  "existingQuarantineResolvableWithoutOcr": {
+    "2018": {
+      "quarantinedTotal": 49,
+      "potentiallyResolvableWithoutOcr": 44,
+      "optionLayoutFixesWithoutOcr": [
+        3,
+        7,
+        11
+      ],
+      "basis": "2018-paper-CS2018.pdf is 100% text-based; 44 non-diagram quarantined items failed only exact stem_hash or 2-column option layout extraction."
+    },
+    "2019": {
+      "quarantinedTotal": 65,
+      "potentiallyResolvableWithoutOcr": 0,
+      "basis": "2019-paper-cs_2019.pdf has 0 selectable text pages (scanned); OCR required."
+    },
+    "2020": {
+      "quarantinedTotal": 65,
+      "keysAndTypesVerifiedWithoutOcr": 65,
+      "stemsResolvableWithoutOcr": 0,
+      "basis": "All 65 official keys/marks/types/options already verified from text layer; 62 raster question stems require OCR or visual review before identity matching."
+    },
+    "2021": {
+      "quarantinedTotal": 130,
+      "potentiallyResolvableWithoutOcr": 0,
+      "basis": "Both 2021-paper-cs_2021.pdf (content pages) and 2021-key-cs_merged_2021.pdf are scanned (0 text); OCR of 6-page key needed first."
+    }
+  },
+  "nonOcrPipelineReadyYears2012_2017": {
+    "fullTextPaperAndKey": [
+      "2012",
+      "2013",
+      "2014 Set 1",
+      "2014 Set 2",
+      "2016 Set 1",
+      "2016 Set 2"
+    ],
+    "textKeyOnlyMixedPaper": [
+      "2017 Set 1",
+      "2017 Set 2"
+    ],
+    "partialTextInlineKeyMixedPaper": [
+      "2015 (62/195 inline Correct Answer text hits; key OCR/check needed for remainder)"
+    ],
+    "missingKey": [
+      "2014 Set 3"
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "paper": "GATE 2018 CS",
+  "formatAdapter": "embedded_section_scoped",
+  "setLabel": "Standard Set",
+  "expectedCount": 65,
+  "actualCount": 65,
+  "totalMarks": 100,
+  "summary": {
+    "total": 65,
+    "type_MCQ": 41,
+    "section_GA": 10,
+    "reconciled_non_quarantined": 52,
+    "quarantined": 13,
+    "section_CS": 55,
+    "type_NAT": 24
+  },
+  "validations": {
+    "allKeysParsedFromPdf": true,
+    "allPaperQuestionsFoundInPdf": true,
+    "allOptionOrdersValid": true,
+    "allNatRangesValid": true,
+    "totalMarksEquals100": true
+  },
+  "typeDiscrepanciesOfficialVsArchive": [],
+  "scoringBoundaryItems": [],
+  "diagramExtractionRequired": [
+    {
+      "officialNumber": 13,
+      "paperPage": 4,
+      "rasterImages": [
+        "p4:xref13",
+        "p4:xref13"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/2018/q3.jpg"
+      ]
+    },
+    {
+      "officialNumber": 32,
+      "paperPage": 9,
+      "rasterImages": [
+        "p9:xref30",
+        "p9:xref32",
+        "p9:xref34"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/2018/q22.jpg"
+      ]
+    },
+    {
+      "officialNumber": 48,
+      "paperPage": 15,
+      "rasterImages": [
+        "p15:xref52"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/2018/q38.jpg"
+      ]
+    },
+    {
+      "officialNumber": 57,
+      "paperPage": 20,
+      "rasterImages": [
+        "p20:xref67",
+        "p20:xref69",
+        "p20:xref69",
+        "p20:xref69",
+        "p20:xref69",
+        "p20:xref69",
+        "p20:xref69"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/2018/q47.jpg"
+      ]
+    }
+  ],
+  "quarantinedCount": 13,
+  "quarantinedItems": [
+    {
+      "officialNumber": 7,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 9,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 13,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 22,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 26,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 27,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 29,
+      "paperPage": 9,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "taxonomy_unmapped"
+      ]
+    },
+    {
+      "officialNumber": 32,
+      "paperPage": 9,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 42,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ]
+    },
+    {
+      "officialNumber": 45,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 48,
+      "paperPage": 15,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 57,
+      "paperPage": 20,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required",
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 62,
+      "paperPage": 21,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ]
+    }
+  ],
+  "redistributionPermissionStatus": "unresolved",
+  "outputCanonicalPath": "metadata/canonical-2018-cs.json"
+}

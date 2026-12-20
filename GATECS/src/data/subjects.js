@@ -19,8 +19,8 @@ export const SUBJECTS = [
         topics: [
           { id: 'em-la-matrices', title: 'Matrices', estMinutes: 25, difficulty: 'Core' },
           { id: 'em-la-determinants', title: 'Determinants', estMinutes: 20, difficulty: 'Core' },
-          { id: 'em-la-rank', title: 'Rank of a Matrix', estMinutes: 25, difficulty: 'High Yield' },
-          { id: 'em-la-linear-systems', title: 'Systems of Linear Equations', estMinutes: 30, difficulty: 'High Yield' },
+          { id: 'em-la-rank', title: 'Rank, Nullity & Vector Spaces', estMinutes: 25, difficulty: 'High Yield' },
+          { id: 'em-la-linear-systems', title: 'Systems of Linear Equations & LU Decomposition', estMinutes: 30, difficulty: 'High Yield' },
           { id: 'em-la-eigen', title: 'Eigenvalues and Eigenvectors', estMinutes: 35, difficulty: 'High Yield' },
         ],
       },
@@ -31,15 +31,17 @@ export const SUBJECTS = [
           { id: 'em-calc-limits', title: 'Limits, Continuity & Differentiability', estMinutes: 25, difficulty: 'Core' },
           { id: 'em-calc-mvt', title: 'Mean Value Theorems & Maxima/Minima', estMinutes: 25, difficulty: 'High Yield' },
           { id: 'em-calc-integration', title: 'Definite Integrals & Evaluation', estMinutes: 20, difficulty: 'Core' },
+          { id: 'em-calc-numerical', title: 'Numerical Methods (Legacy)', estMinutes: 25, difficulty: 'Legacy' },
         ],
       },
       {
         id: 'em-probability',
         title: 'Probability and Statistics',
         topics: [
-          { id: 'em-prob-bayes', title: 'Conditional Probability & Bayes Theorem', estMinutes: 30, difficulty: 'High Yield' },
+          { id: 'em-prob-bayes', title: 'Classical, Conditional Probability & Bayes Theorem', estMinutes: 30, difficulty: 'High Yield' },
           { id: 'em-prob-rv', title: 'Random Variables & Expectation', estMinutes: 30, difficulty: 'High Yield' },
-          { id: 'em-prob-dist', title: 'Uniform, Normal, Exponential & Poisson Distributions', estMinutes: 35, difficulty: 'Core' },
+          { id: 'em-prob-stats', title: 'Mean, Median, Mode, Variance & Standard Deviation', estMinutes: 25, difficulty: 'Core' },
+          { id: 'em-prob-dist', title: 'Uniform, Binomial, Normal, Exponential & Poisson Distributions', estMinutes: 35, difficulty: 'Core' },
         ],
       },
       {
@@ -47,8 +49,10 @@ export const SUBJECTS = [
         title: 'Discrete Mathematics',
         topics: [
           { id: 'em-dm-logic', title: 'Propositional & First-Order Logic', estMinutes: 30, difficulty: 'High Yield' },
-          { id: 'em-dm-sets', title: 'Sets, Relations, Functions & Posets', estMinutes: 30, difficulty: 'High Yield' },
-          { id: 'em-dm-graphs', title: 'Graph Theory & Combinatorics', estMinutes: 35, difficulty: 'High Yield' },
+          { id: 'em-dm-sets', title: 'Sets, Relations, Functions, Posets & Lattices', estMinutes: 30, difficulty: 'High Yield' },
+          { id: 'em-dm-groups', title: 'Monoids, Groups & Algebraic Structures', estMinutes: 25, difficulty: 'Core' },
+          { id: 'em-dm-graphs', title: 'Graph Theory: Connectivity, Matching & Coloring', estMinutes: 35, difficulty: 'High Yield' },
+          { id: 'em-dm-combinatorics', title: 'Combinatorics, Recurrence Relations & Generating Functions', estMinutes: 35, difficulty: 'High Yield' },
         ],
       },
     ],
@@ -66,8 +70,9 @@ export const SUBJECTS = [
         id: 'dl-boolean',
         title: 'Boolean Algebra & Number Systems',
         topics: [
-          { id: 'dl-num-systems', title: 'Number Representation & Floating Point (IEEE 754)', estMinutes: 25, difficulty: 'High Yield' },
-          { id: 'dl-gates', title: 'Logic Gates & Universal Gate Realization', estMinutes: 20, difficulty: 'Core' },
+          { id: 'dl-gates', title: 'Boolean Algebra & Logic Gates', estMinutes: 25, difficulty: 'Core' },
+          { id: 'dl-num-systems', title: 'Number Systems, Conversions & Complements', estMinutes: 25, difficulty: 'High Yield' },
+          { id: 'dl-float-rep', title: 'Fixed-Point & IEEE 754 Floating-Point Representation', estMinutes: 25, difficulty: 'High Yield' },
         ],
       },
       {
@@ -77,7 +82,7 @@ export const SUBJECTS = [
           { id: 'dl-comb-kmap', title: 'Boolean Minimization & Karnaugh Maps', estMinutes: 30, difficulty: 'High Yield' },
           { id: 'dl-comb-mux', title: 'Multiplexers & Demultiplexers', estMinutes: 30, difficulty: 'High Yield' },
           { id: 'dl-comb-decoders', title: 'Decoders, Encoders & Code Converters', estMinutes: 25, difficulty: 'Core' },
-          { id: 'dl-comb-adders', title: 'Adders, Subtractors & Magnitude Comparators', estMinutes: 25, difficulty: 'High Yield' },
+          { id: 'dl-comb-adders', title: 'Computer Arithmetic, Adders & Comparators', estMinutes: 30, difficulty: 'High Yield' },
         ],
       },
       {

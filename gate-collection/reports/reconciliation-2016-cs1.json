@@ -1,0 +1,140 @@
+{
+  "paper": "GATE 2016 CS1",
+  "formatAdapter": "embedded_section_scoped",
+  "setLabel": "Set 1",
+  "expectedCount": 65,
+  "actualCount": 65,
+  "totalMarks": 100,
+  "summary": {
+    "total": 65,
+    "type_MCQ": 39,
+    "section_GA": 10,
+    "reconciled_non_quarantined": 53,
+    "quarantined": 12,
+    "type_NAT": 26,
+    "section_CS-1": 55
+  },
+  "validations": {
+    "allKeysParsedFromPdf": true,
+    "allPaperQuestionsFoundInPdf": true,
+    "allOptionOrdersValid": true,
+    "allNatRangesValid": true,
+    "totalMarksEquals100": true
+  },
+  "typeDiscrepanciesOfficialVsArchive": [],
+  "scoringBoundaryItems": [],
+  "diagramExtractionRequired": [],
+  "quarantinedCount": 12,
+  "quarantinedItems": [
+    {
+      "officialNumber": 6,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 13,
+      "paperPage": 4,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 16,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 21,
+      "paperPage": 6,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 27,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "taxonomy_unmapped"
+      ]
+    },
+    {
+      "officialNumber": 33,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 36,
+      "paperPage": 12,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 37,
+      "paperPage": 12,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 44,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ]
+    },
+    {
+      "officialNumber": 52,
+      "paperPage": 16,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 53,
+      "paperPage": 17,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 65,
+      "paperPage": 20,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    }
+  ],
+  "redistributionPermissionStatus": "unresolved",
+  "outputCanonicalPath": "metadata/canonical-2016-cs1.json"
+}

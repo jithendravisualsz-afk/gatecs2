@@ -1,0 +1,19 @@
+{
+  "mode": "local_dev",
+  "inputCount": 5,
+  "skippedFromCheckpoint": 0,
+  "skippedIds": [],
+  "processedInRun": 5,
+  "processedIds": [
+    "gate-2026-cs1-q12",
+    "gate-2026-cs2-q62",
+    "gate-2026-cs1-q20",
+    "gate-2026-cs2-q31",
+    "gate-2023-cs-q30"
+  ],
+  "totalStaged": 5,
+  "stats": {
+    "passed": 5
+  },
+  "errors": []
+}

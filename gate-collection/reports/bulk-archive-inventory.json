@@ -1,0 +1,603 @@
+{
+  "bulkArchiveDir": "bulk-archive/CS",
+  "totalFilesInBulk": 23,
+  "copiedCount": 10,
+  "sha256DuplicatesCount": 6,
+  "alreadyCoveredYearsSkippedCount": 5,
+  "corruptedCount": 2,
+  "copiedFiles": [
+    {
+      "file": "CS2-2017.pdf",
+      "dest": "documents/2017-paper-CS2-2017.pdf",
+      "year": 2017,
+      "session": "CS2",
+      "bytes": 4085742,
+      "sha256": "d9d7df696d326acc8344e94e3a9577cf792ca120579eb5dc5e7e337124a7c390",
+      "pages": 27,
+      "embeddedKey": false,
+      "mergedSets": [
+        "2"
+      ]
+    },
+    {
+      "file": "CS2007.pdf",
+      "dest": "documents/2007-paper-CS2007.pdf",
+      "year": 2007,
+      "session": "CS",
+      "bytes": 3304840,
+      "sha256": "f3df0aaaf8a898ecd17380984636780d16d897a8d630463fdaab7f1d7187e463",
+      "pages": 21,
+      "embeddedKey": false,
+      "mergedSets": []
+    },
+    {
+      "file": "CS2008.pdf",
+      "dest": "documents/2008-paper-CS2008.pdf",
+      "year": 2008,
+      "session": "CS",
+      "bytes": 3086066,
+      "sha256": "f01fcd02a9a5544d1f89959eca288fe967bb537ed00513b46e5fe8f9f97f7202",
+      "pages": 18,
+      "embeddedKey": false,
+      "mergedSets": []
+    },
+    {
+      "file": "CS2009.pdf",
+      "dest": "documents/2009-paper-CS2009.pdf",
+      "year": 2009,
+      "session": "CS",
+      "bytes": 2565530,
+      "sha256": "d260584d7a0fdd14f3c7bd262e3e48c25eb6b2f75fe4df8889993b1b1c41b83a",
+      "pages": 14,
+      "embeddedKey": false,
+      "mergedSets": []
+    },
+    {
+      "file": "CS2010.pdf",
+      "dest": "documents/2010-paper-CS2010.pdf",
+      "year": 2010,
+      "session": "CS",
+      "bytes": 194309,
+      "sha256": "93889cef9e383267038125f87c7e5e3377b762d619f2781121aac6cd7f2030d6",
+      "pages": 23,
+      "embeddedKey": false,
+      "mergedSets": []
+    },
+    {
+      "file": "CS2012.pdf",
+      "dest": "documents/2012-paper-CS2012.pdf",
+      "year": 2012,
+      "session": "CS",
+      "bytes": 305852,
+      "sha256": "c2742712d2e60d89a3a37a5c2d0bf9fdc40c259d0b88a03c661c608304fd2809",
+      "pages": 19,
+      "embeddedKey": true,
+      "mergedSets": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "file": "CS2013.pdf",
+      "dest": "documents/2013-paper-CS2013.pdf",
+      "year": 2013,
+      "session": "CS",
+      "bytes": 753124,
+      "sha256": "6744b7c782d44902fd64ddd4d5c53a9b6495e961cdb717da5693a202ed5ecdda",
+      "pages": 60,
+      "embeddedKey": false,
+      "mergedSets": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "file": "CS2015.pdf",
+      "dest": "documents/2015-paper-CS2015.pdf",
+      "year": 2015,
+      "session": "CS",
+      "bytes": 9455569,
+      "sha256": "1e282618680e247cba75fb368db530ea03560341e463b0a77098d60316e9bfc8",
+      "pages": 79,
+      "embeddedKey": true,
+      "mergedSets": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "file": "CS2016.pdf",
+      "dest": "documents/2016-paper-CS2016.pdf",
+      "year": 2016,
+      "session": "CS",
+      "bytes": 570576,
+      "sha256": "979f307a3cebf1abf5fe8938e93d81a434ccb82bc9e34879d2b508b4e2addef2",
+      "pages": 45,
+      "embeddedKey": false,
+      "mergedSets": [
+        "1",
+        "2",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "file": "CS2018.pdf",
+      "dest": "documents/2018-paper-CS2018.pdf",
+      "year": 2018,
+      "session": "CS",
+      "bytes": 397332,
+      "sha256": "971ed8ef730e66e382b416a77e8b5123e8345fa27ab53c3371122077e9c49926",
+      "pages": 26,
+      "embeddedKey": true,
+      "mergedSets": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6",
+        "7"
+      ]
+    }
+  ],
+  "corruptedFiles": [
+    {
+      "file": "CS1-2017.pdf",
+      "year": 2017,
+      "session": "CS1",
+      "bytes": 4361587,
+      "sha256": "1467c492795131740a7ed1f19caed81358dcf5d05d7fafe991b90c7a08f9be68",
+      "error": "Invalid PDF header: b'(\\xa2\\x8a\\x00L{\\xd1\\xde'"
+    },
+    {
+      "file": "CS2011.pdf",
+      "year": 2011,
+      "session": "CS",
+      "bytes": 1377241,
+      "sha256": "199b088d175c6698b4b0318e09e1631013eb4f67ce3f885640445d7cbf92127f",
+      "error": "Invalid PDF header: b'\\r\\x03\\x02\\x97\\x14v\\xeb\\x9a'"
+    }
+  ],
+  "sha256Duplicates": [
+    {
+      "file": "CS12024.pdf",
+      "existingDocument": "documents/2024-paper-CS124S5.pdf",
+      "sha256": "18cf9ac15c01bdbf9d767c7a402d63234a28ae91c8ec227090ba5a5fdef121dd"
+    },
+    {
+      "file": "CS12025.pdf",
+      "existingDocument": "documents/2025-paper-CS12025.pdf",
+      "sha256": "81a6517cc058c3a471dce9a39a6bb2291f4fff9aa7ebebe6a5f337f61e25ee81"
+    },
+    {
+      "file": "CS2014.pdf",
+      "existingDocument": "documents/2014-paper-cs_2014.pdf",
+      "sha256": "ffff763b2bde2242dfb7bac952947e2fee791ce99c23642907e76cd6b22641c9"
+    },
+    {
+      "file": "CS2019.pdf",
+      "existingDocument": "documents/2019-paper-cs_2019.pdf",
+      "sha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd"
+    },
+    {
+      "file": "CS22024.pdf",
+      "existingDocument": "documents/2024-paper-CS224S6.pdf",
+      "sha256": "b5012f2e7da399f4129e9ac5c1713493e3374ba9c9d30d600383dc535b3b5072"
+    },
+    {
+      "file": "CS22025.pdf",
+      "existingDocument": "documents/2025-paper-CS22025.pdf",
+      "sha256": "6ed18668acb46b636ca0badf132d904756e4377a9972e8484a05eaebe9f17ddd"
+    }
+  ],
+  "alreadyCoveredYearsSkipped": [
+    {
+      "file": "CS1-2021.pdf",
+      "year": 2021,
+      "session": "CS1",
+      "sha256": "7b48636e3724be45e51db5301b6db20b6ffdae08ce5c01fecad82ee9de7f2210",
+      "pages": 43
+    },
+    {
+      "file": "CS2-2021.pdf",
+      "year": 2021,
+      "session": "CS2",
+      "sha256": "f03ae8265b198d2c94fdfe3b97380a335359749a0ebd12592826caa2dd0564ca",
+      "pages": 46
+    },
+    {
+      "file": "CS2020.pdf",
+      "year": 2020,
+      "session": "CS",
+      "sha256": "f06a88c8a404a399eb2e432573ec1bb83fa3c768d2075dee190d8d666b647c38",
+      "pages": 18
+    },
+    {
+      "file": "CS2022.pdf",
+      "year": 2022,
+      "session": "CS",
+      "sha256": "18f5db51036b3a49439654de7c0ddb5c99da0a84d60b83f39617beb76eeee279",
+      "pages": 41
+    },
+    {
+      "file": "CS2023.pdf",
+      "year": 2023,
+      "session": "CS",
+      "sha256": "63eac2f33d1cc545325e735a375192e9dcfd55348291978ebc06749606ed3c98",
+      "pages": 69
+    }
+  ],
+  "files": [
+    {
+      "file": "CS1-2017.pdf",
+      "year": 2017,
+      "session": "CS1",
+      "bytes": 4361587,
+      "sha256": "1467c492795131740a7ed1f19caed81358dcf5d05d7fafe991b90c7a08f9be68",
+      "validPdf": false,
+      "pages": 0,
+      "embeddedKey": false,
+      "mergedSets": [],
+      "sha256MatchInDocuments": null,
+      "action": "skipped_corrupted",
+      "error": "Invalid PDF header: b'(\\xa2\\x8a\\x00L{\\xd1\\xde'"
+    },
+    {
+      "file": "CS1-2021.pdf",
+      "year": 2021,
+      "session": "CS1",
+      "bytes": 7984824,
+      "sha256": "7b48636e3724be45e51db5301b6db20b6ffdae08ce5c01fecad82ee9de7f2210",
+      "validPdf": true,
+      "pages": 43,
+      "embeddedKey": false,
+      "mergedSets": [],
+      "sha256MatchInDocuments": null,
+      "action": "skipped_year_already_in_documents",
+      "error": null
+    },
+    {
+      "file": "CS12024.pdf",
+      "year": 2024,
+      "session": "CS1",
+      "bytes": 834514,
+      "sha256": "18cf9ac15c01bdbf9d767c7a402d63234a28ae91c8ec227090ba5a5fdef121dd",
+      "validPdf": true,
+      "pages": 36,
+      "embeddedKey": false,
+      "mergedSets": [
+        "1"
+      ],
+      "sha256MatchInDocuments": "2024-paper-CS124S5.pdf",
+      "action": "skipped_sha256_duplicate",
+      "error": null
+    },
+    {
+      "file": "CS12025.pdf",
+      "year": 2025,
+      "session": "CS1",
+      "bytes": 1024592,
+      "sha256": "81a6517cc058c3a471dce9a39a6bb2291f4fff9aa7ebebe6a5f337f61e25ee81",
+      "validPdf": true,
+      "pages": 64,
+      "embeddedKey": false,
+      "mergedSets": [
+        "1"
+      ],
+      "sha256MatchInDocuments": "2025-paper-CS12025.pdf",
+      "action": "skipped_sha256_duplicate",
+      "error": null
+    },
+    {
+      "file": "CS2-2017.pdf",
+      "year": 2017,
+      "session": "CS2",
+      "bytes": 4085742,
+      "sha256": "d9d7df696d326acc8344e94e3a9577cf792ca120579eb5dc5e7e337124a7c390",
+      "validPdf": true,
+      "pages": 27,
+      "embeddedKey": false,
+      "mergedSets": [
+        "2"
+      ],
+      "sha256MatchInDocuments": null,
+      "action": "copied_to_documents",
+      "error": null
+    },
+    {
+      "file": "CS2-2021.pdf",
+      "year": 2021,
+      "session": "CS2",
+      "bytes": 7779738,
+      "sha256": "f03ae8265b198d2c94fdfe3b97380a335359749a0ebd12592826caa2dd0564ca",
+      "validPdf": true,
+      "pages": 46,
+      "embeddedKey": false,
+      "mergedSets": [],
+      "sha256MatchInDocuments": null,
+      "action": "skipped_year_already_in_documents",
+      "error": null
+    },
+    {
+      "file": "CS2007.pdf",
+      "year": 2007,
+      "session": "CS",
+      "bytes": 3304840,
+      "sha256": "f3df0aaaf8a898ecd17380984636780d16d897a8d630463fdaab7f1d7187e463",
+      "validPdf": true,
+      "pages": 21,
+      "embeddedKey": false,
+      "mergedSets": [],
+      "sha256MatchInDocuments": null,
+      "action": "copied_to_documents",
+      "error": null
+    },
+    {
+      "file": "CS2008.pdf",
+      "year": 2008,
+      "session": "CS",
+      "bytes": 3086066,
+      "sha256": "f01fcd02a9a5544d1f89959eca288fe967bb537ed00513b46e5fe8f9f97f7202",
+      "validPdf": true,
+      "pages": 18,
+      "embeddedKey": false,
+      "mergedSets": [],
+      "sha256MatchInDocuments": null,
+      "action": "copied_to_documents",
+      "error": null
+    },
+    {
+      "file": "CS2009.pdf",
+      "year": 2009,
+      "session": "CS",
+      "bytes": 2565530,
+      "sha256": "d260584d7a0fdd14f3c7bd262e3e48c25eb6b2f75fe4df8889993b1b1c41b83a",
+      "validPdf": true,
+      "pages": 14,
+      "embeddedKey": false,
+      "mergedSets": [],
+      "sha256MatchInDocuments": null,
+      "action": "copied_to_documents",
+      "error": null
+    },
+    {
+      "file": "CS2010.pdf",
+      "year": 2010,
+      "session": "CS",
+      "bytes": 194309,
+      "sha256": "93889cef9e383267038125f87c7e5e3377b762d619f2781121aac6cd7f2030d6",
+      "validPdf": true,
+      "pages": 23,
+      "embeddedKey": false,
+      "mergedSets": [],
+      "sha256MatchInDocuments": null,
+      "action": "copied_to_documents",
+      "error": null
+    },
+    {
+      "file": "CS2011.pdf",
+      "year": 2011,
+      "session": "CS",
+      "bytes": 1377241,
+      "sha256": "199b088d175c6698b4b0318e09e1631013eb4f67ce3f885640445d7cbf92127f",
+      "validPdf": false,
+      "pages": 0,
+      "embeddedKey": false,
+      "mergedSets": [],
+      "sha256MatchInDocuments": null,
+      "action": "skipped_corrupted",
+      "error": "Invalid PDF header: b'\\r\\x03\\x02\\x97\\x14v\\xeb\\x9a'"
+    },
+    {
+      "file": "CS2012.pdf",
+      "year": 2012,
+      "session": "CS",
+      "bytes": 305852,
+      "sha256": "c2742712d2e60d89a3a37a5c2d0bf9fdc40c259d0b88a03c661c608304fd2809",
+      "validPdf": true,
+      "pages": 19,
+      "embeddedKey": true,
+      "mergedSets": [
+        "1",
+        "2",
+        "3"
+      ],
+      "sha256MatchInDocuments": null,
+      "action": "copied_to_documents",
+      "error": null
+    },
+    {
+      "file": "CS2013.pdf",
+      "year": 2013,
+      "session": "CS",
+      "bytes": 753124,
+      "sha256": "6744b7c782d44902fd64ddd4d5c53a9b6495e961cdb717da5693a202ed5ecdda",
+      "validPdf": true,
+      "pages": 60,
+      "embeddedKey": false,
+      "mergedSets": [
+        "1",
+        "2",
+        "3"
+      ],
+      "sha256MatchInDocuments": null,
+      "action": "copied_to_documents",
+      "error": null
+    },
+    {
+      "file": "CS2014.pdf",
+      "year": 2014,
+      "session": "CS",
+      "bytes": 2494424,
+      "sha256": "ffff763b2bde2242dfb7bac952947e2fee791ce99c23642907e76cd6b22641c9",
+      "validPdf": true,
+      "pages": 67,
+      "embeddedKey": true,
+      "mergedSets": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6",
+        "7"
+      ],
+      "sha256MatchInDocuments": "2014-paper-cs_2014.pdf",
+      "action": "skipped_sha256_duplicate",
+      "error": null
+    },
+    {
+      "file": "CS2015.pdf",
+      "year": 2015,
+      "session": "CS",
+      "bytes": 9455569,
+      "sha256": "1e282618680e247cba75fb368db530ea03560341e463b0a77098d60316e9bfc8",
+      "validPdf": true,
+      "pages": 79,
+      "embeddedKey": true,
+      "mergedSets": [
+        "1",
+        "2",
+        "3"
+      ],
+      "sha256MatchInDocuments": null,
+      "action": "copied_to_documents",
+      "error": null
+    },
+    {
+      "file": "CS2016.pdf",
+      "year": 2016,
+      "session": "CS",
+      "bytes": 570576,
+      "sha256": "979f307a3cebf1abf5fe8938e93d81a434ccb82bc9e34879d2b508b4e2addef2",
+      "validPdf": true,
+      "pages": 45,
+      "embeddedKey": false,
+      "mergedSets": [
+        "1",
+        "2",
+        "5",
+        "6"
+      ],
+      "sha256MatchInDocuments": null,
+      "action": "copied_to_documents",
+      "error": null
+    },
+    {
+      "file": "CS2018.pdf",
+      "year": 2018,
+      "session": "CS",
+      "bytes": 397332,
+      "sha256": "971ed8ef730e66e382b416a77e8b5123e8345fa27ab53c3371122077e9c49926",
+      "validPdf": true,
+      "pages": 26,
+      "embeddedKey": true,
+      "mergedSets": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6",
+        "7"
+      ],
+      "sha256MatchInDocuments": null,
+      "action": "copied_to_documents",
+      "error": null
+    },
+    {
+      "file": "CS2019.pdf",
+      "year": 2019,
+      "session": "CS",
+      "bytes": 2514739,
+      "sha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "validPdf": true,
+      "pages": 19,
+      "embeddedKey": false,
+      "mergedSets": [],
+      "sha256MatchInDocuments": "2019-paper-cs_2019.pdf",
+      "action": "skipped_sha256_duplicate",
+      "error": null
+    },
+    {
+      "file": "CS2020.pdf",
+      "year": 2020,
+      "session": "CS",
+      "bytes": 2283406,
+      "sha256": "f06a88c8a404a399eb2e432573ec1bb83fa3c768d2075dee190d8d666b647c38",
+      "validPdf": true,
+      "pages": 18,
+      "embeddedKey": true,
+      "mergedSets": [
+        "2",
+        "5",
+        "6",
+        "7"
+      ],
+      "sha256MatchInDocuments": null,
+      "action": "skipped_year_already_in_documents",
+      "error": null
+    },
+    {
+      "file": "CS2022.pdf",
+      "year": 2022,
+      "session": "CS",
+      "bytes": 567522,
+      "sha256": "18f5db51036b3a49439654de7c0ddb5c99da0a84d60b83f39617beb76eeee279",
+      "validPdf": true,
+      "pages": 41,
+      "embeddedKey": false,
+      "mergedSets": [],
+      "sha256MatchInDocuments": null,
+      "action": "skipped_year_already_in_documents",
+      "error": null
+    },
+    {
+      "file": "CS2023.pdf",
+      "year": 2023,
+      "session": "CS",
+      "bytes": 424406,
+      "sha256": "63eac2f33d1cc545325e735a375192e9dcfd55348291978ebc06749606ed3c98",
+      "validPdf": true,
+      "pages": 69,
+      "embeddedKey": false,
+      "mergedSets": [],
+      "sha256MatchInDocuments": null,
+      "action": "skipped_year_already_in_documents",
+      "error": null
+    },
+    {
+      "file": "CS22024.pdf",
+      "year": 2024,
+      "session": "CS2",
+      "bytes": 886167,
+      "sha256": "b5012f2e7da399f4129e9ac5c1713493e3374ba9c9d30d600383dc535b3b5072",
+      "validPdf": true,
+      "pages": 40,
+      "embeddedKey": false,
+      "mergedSets": [
+        "2"
+      ],
+      "sha256MatchInDocuments": "2024-paper-CS224S6.pdf",
+      "action": "skipped_sha256_duplicate",
+      "error": null
+    },
+    {
+      "file": "CS22025.pdf",
+      "year": 2025,
+      "session": "CS2",
+      "bytes": 784221,
+      "sha256": "6ed18668acb46b636ca0badf132d904756e4377a9972e8484a05eaebe9f17ddd",
+      "validPdf": true,
+      "pages": 48,
+      "embeddedKey": false,
+      "mergedSets": [
+        "2"
+      ],
+      "sha256MatchInDocuments": "2025-paper-CS22025.pdf",
+      "action": "skipped_sha256_duplicate",
+      "error": null
+    }
+  ]
+}

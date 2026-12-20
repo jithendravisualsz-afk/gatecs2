@@ -1,0 +1,689 @@
+{
+  "paper": "GATE 2017 CS1",
+  "formatAdapter": "separate_continuous",
+  "setLabel": "Set 1",
+  "expectedCount": 65,
+  "actualCount": 65,
+  "totalMarks": 100,
+  "summary": {
+    "total": 65,
+    "type_MCQ": 45,
+    "section_CS-1": 55,
+    "quarantined": 65,
+    "type_NAT": 20,
+    "section_GA": 10
+  },
+  "validations": {
+    "allKeysParsedFromPdf": true,
+    "allPaperQuestionsFoundInPdf": true,
+    "allOptionOrdersValid": false,
+    "allNatRangesValid": true,
+    "totalMarksEquals100": true
+  },
+  "typeDiscrepanciesOfficialVsArchive": [],
+  "scoringBoundaryItems": [],
+  "diagramExtractionRequired": [
+    {
+      "officialNumber": 14,
+      "paperPage": 8,
+      "rasterImages": [
+        "p8:xref54"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 28,
+      "paperPage": 14,
+      "rasterImages": [
+        "p14:xref108"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 31,
+      "paperPage": 14,
+      "rasterImages": [
+        "p14:xref114"
+      ],
+      "thirdPartyImageRefs": []
+    }
+  ],
+  "quarantinedCount": 65,
+  "quarantinedItems": [
+    {
+      "officialNumber": 1,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 2,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 3,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 4,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 5,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 6,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 7,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 8,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 9,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 10,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 11,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 12,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 13,
+      "paperPage": 8,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 14,
+      "paperPage": 8,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 15,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 16,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 17,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 18,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 19,
+      "paperPage": 10,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 20,
+      "paperPage": 10,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 21,
+      "paperPage": 11,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 22,
+      "paperPage": 11,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 23,
+      "paperPage": 12,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 24,
+      "paperPage": 12,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 25,
+      "paperPage": 13,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 26,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 27,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 28,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 29,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 30,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 31,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 32,
+      "paperPage": 15,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 33,
+      "paperPage": 15,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 34,
+      "paperPage": 15,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 35,
+      "paperPage": 16,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 36,
+      "paperPage": 16,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 37,
+      "paperPage": 17,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 38,
+      "paperPage": 17,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 39,
+      "paperPage": 17,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 40,
+      "paperPage": 18,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 41,
+      "paperPage": 18,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 42,
+      "paperPage": 19,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 43,
+      "paperPage": 19,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 44,
+      "paperPage": 20,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 45,
+      "paperPage": 20,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 46,
+      "paperPage": 21,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 47,
+      "paperPage": 21,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 48,
+      "paperPage": 21,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 49,
+      "paperPage": 22,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 50,
+      "paperPage": 22,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 51,
+      "paperPage": 23,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 52,
+      "paperPage": 23,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 53,
+      "paperPage": 23,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 54,
+      "paperPage": 24,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 55,
+      "paperPage": 24,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 56,
+      "paperPage": 25,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 57,
+      "paperPage": 25,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 58,
+      "paperPage": 25,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 59,
+      "paperPage": 25,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 60,
+      "paperPage": 25,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 61,
+      "paperPage": 26,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 62,
+      "paperPage": 26,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 63,
+      "paperPage": 26,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 64,
+      "paperPage": 26,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    },
+    {
+      "officialNumber": 65,
+      "paperPage": 27,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:[]"
+      ]
+    }
+  ],
+  "redistributionPermissionStatus": "unresolved",
+  "outputCanonicalPath": "metadata/canonical-2017-cs1.json"
+}

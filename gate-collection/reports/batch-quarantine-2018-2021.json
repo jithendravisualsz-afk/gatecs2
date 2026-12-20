@@ -1,0 +1,4706 @@
+{
+  "papersProcessed": 5,
+  "totalRecords": 325,
+  "totalQuarantined": 309,
+  "totalNonQuarantined": 16,
+  "quarantineReasonCounts": {
+    "scanned_pdf_no_text_layer": 195,
+    "scanned_key_unparsed_ocr_required": 130,
+    "identity_unresolved_no_exact_hash_or_crosswalk": 113,
+    "raster_diagram_extraction_required": 66,
+    "embedded_key_unparsed_ocr_required": 65,
+    "vector_diagram_detected": 2,
+    "scoring_boundary_marks_to_all": 1,
+    "scoring_boundary_multiple_nat_ranges": 1,
+    "option_order_invalid:['A', 'B', 'C']": 1,
+    "option_order_invalid:['A', 'C', 'D', 'B']": 1,
+    "option_order_invalid:['A', 'C']": 1,
+    "taxonomy_unmapped": 1
+  },
+  "quarantinedByPaper": {
+    "2021-CS1": 65,
+    "2021-CS2": 65,
+    "2020-CS": 65,
+    "2019-CS": 65,
+    "2018-CS": 49
+  },
+  "items": [
+    {
+      "id": "gate-2021-cs1-q01",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 1,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q02",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 2,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q03",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 3,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q04",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 4,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q05",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 5,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q06",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 6,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q07",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 7,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q08",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 8,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q09",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 9,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q10",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 10,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q11",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 11,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q12",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 12,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q13",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 13,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q14",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 14,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q15",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 15,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q16",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 16,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q17",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 17,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q18",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 18,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q19",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 19,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q20",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 20,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q21",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 21,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q22",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 22,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q23",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 23,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q24",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 24,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q25",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 25,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q26",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 26,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q27",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 27,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q28",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 28,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q29",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 29,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q30",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 30,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q31",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 31,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q32",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 32,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q33",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 33,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q34",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 34,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q35",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 35,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q36",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 36,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q37",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 37,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q38",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 38,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q39",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 39,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q40",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 40,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q41",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 41,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q42",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 42,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q43",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 43,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q44",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 44,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q45",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 45,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q46",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 46,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q47",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 47,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q48",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 48,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q49",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 49,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q50",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 50,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q51",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 51,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q52",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 52,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q53",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 53,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q54",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 54,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q55",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 55,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q56",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 56,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q57",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 57,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q58",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 58,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q59",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 59,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q60",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 60,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q61",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 61,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q62",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 62,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q63",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 63,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q64",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 64,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs1-q65",
+      "year": 2021,
+      "session": "CS1",
+      "officialNumber": 65,
+      "paperPage": 2,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q01",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 1,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q02",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 2,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q03",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 3,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q04",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 4,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q05",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 5,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q06",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 6,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q07",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 7,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q08",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 8,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q09",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 9,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q10",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 10,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q11",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 11,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q12",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 12,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q13",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 13,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q14",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 14,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q15",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 15,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q16",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 16,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q17",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 17,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q18",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 18,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q19",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 19,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q20",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 20,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q21",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 21,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q22",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 22,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q23",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 23,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q24",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 24,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q25",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 25,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q26",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 26,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q27",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 27,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q28",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 28,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q29",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 29,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q30",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 30,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q31",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 31,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q32",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 32,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q33",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 33,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q34",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 34,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q35",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 35,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q36",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 36,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q37",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 37,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q38",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 38,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q39",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 39,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q40",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 40,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q41",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 41,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q42",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 42,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q43",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 43,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q44",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 44,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q45",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 45,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q46",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 46,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q47",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 47,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q48",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 48,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q49",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 49,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q50",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 50,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q51",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 51,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q52",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 52,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q53",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 53,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q54",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 54,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q55",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 55,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q56",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 56,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q57",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 57,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q58",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 58,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q59",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 59,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q60",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 60,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q61",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 61,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q62",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 62,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q63",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 63,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q64",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 64,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2021-cs2-q65",
+      "year": 2021,
+      "session": "CS2",
+      "officialNumber": 65,
+      "paperPage": 46,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "scanned_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (2/91 text pages; key 0/6 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2020-cs-q01",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 1,
+      "paperPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q02",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 2,
+      "paperPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q03",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 3,
+      "paperPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q04",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 4,
+      "paperPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q05",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 5,
+      "paperPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q06",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 6,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q07",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 7,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q08",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 8,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q09",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 9,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q10",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 10,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q11",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 11,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q12",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 12,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q13",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 13,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q14",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 14,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q15",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 15,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q16",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 16,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q17",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 17,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "scoring_boundary_marks_to_all",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q18",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 18,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q19",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 19,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q20",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 20,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q21",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 21,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q22",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 22,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q23",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 23,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q24",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 24,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q25",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 25,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q26",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 26,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q27",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 27,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q28",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 28,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q29",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 29,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q30",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 30,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q31",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 31,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "scoring_boundary_multiple_nat_ranges",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q32",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 32,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q33",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 33,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q34",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 34,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q35",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 35,
+      "paperPage": 9,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q36",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 36,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q37",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 37,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q38",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 38,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q39",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 39,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q40",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 40,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q41",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 41,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q42",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 42,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q43",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 43,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q44",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 44,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q45",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 45,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q46",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 46,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q47",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 47,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q48",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 48,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q49",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 49,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q50",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 50,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q51",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 51,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q52",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 52,
+      "paperPage": 13,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q53",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 53,
+      "paperPage": 14,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q54",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 54,
+      "paperPage": 14,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q55",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 55,
+      "paperPage": 14,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q56",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 56,
+      "paperPage": 14,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q57",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 57,
+      "paperPage": 14,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q58",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 58,
+      "paperPage": 14,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q59",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 59,
+      "paperPage": 15,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q60",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 60,
+      "paperPage": 15,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q61",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 61,
+      "paperPage": 15,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q62",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 62,
+      "paperPage": 15,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q63",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 63,
+      "paperPage": 15,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q64",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 64,
+      "paperPage": 16,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2020-cs-q65",
+      "year": 2020,
+      "session": "CS",
+      "officialNumber": 65,
+      "paperPage": 16,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2019-cs-q01",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 1,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q02",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 2,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q03",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 3,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q04",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 4,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q05",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 5,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q06",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 6,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q07",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 7,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q08",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 8,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q09",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 9,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q10",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 10,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q11",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 11,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q12",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 12,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q13",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 13,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q14",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 14,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q15",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 15,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q16",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 16,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q17",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 17,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q18",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 18,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q19",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 19,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q20",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 20,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q21",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 21,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q22",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 22,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q23",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 23,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q24",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 24,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q25",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 25,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q26",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 26,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q27",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 27,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q28",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 28,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q29",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 29,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q30",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 30,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q31",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 31,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q32",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 32,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q33",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 33,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q34",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 34,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q35",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 35,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q36",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 36,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q37",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 37,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q38",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 38,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q39",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 39,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q40",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 40,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q41",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 41,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q42",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 42,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q43",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 43,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q44",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 44,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q45",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 45,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q46",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 46,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q47",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 47,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q48",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 48,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q49",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 49,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q50",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 50,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q51",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 51,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q52",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 52,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q53",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 53,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q54",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 54,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q55",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 55,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q56",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 56,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q57",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 57,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q58",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 58,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q59",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 59,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q60",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 60,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q61",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 61,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q62",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 62,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q63",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 63,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q64",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 64,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2019-cs-q65",
+      "year": 2019,
+      "session": "CS",
+      "officialNumber": 65,
+      "paperPage": 1,
+      "type": null,
+      "marks": null,
+      "reasons": [
+        "scanned_pdf_no_text_layer",
+        "embedded_key_unparsed_ocr_required"
+      ],
+      "discrepancies": [
+        "Scanned PDF (0/19 text pages; key 0/19 text pages)"
+      ]
+    },
+    {
+      "id": "gate-2018-cs-q01",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 1,
+      "paperPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q02",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 2,
+      "paperPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q03",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 3,
+      "paperPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:['A', 'B', 'C']"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q05",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 5,
+      "paperPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q06",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 6,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q07",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 7,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:['A', 'C', 'D', 'B']"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q09",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 9,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q11",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 11,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "option_order_invalid:['A', 'C']"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q12",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 12,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q13",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 13,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q14",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 14,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q21",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 21,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q22",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 22,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q23",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 23,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q25",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 25,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q26",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 26,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q27",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 27,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q29",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 29,
+      "paperPage": 9,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "broad_archive_taxonomy_requires_review: Discrete Mathematics > Core Concepts > Group Theory"
+      ]
+    },
+    {
+      "id": "gate-2018-cs-q31",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 31,
+      "paperPage": 9,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q32",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 32,
+      "paperPage": 9,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q33",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 33,
+      "paperPage": 10,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q34",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 34,
+      "paperPage": 10,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q35",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 35,
+      "paperPage": 10,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q36",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 36,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q38",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 38,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q39",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 39,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q40",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 40,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q41",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 41,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q42",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 42,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q43",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 43,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q44",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 44,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q45",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 45,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q46",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 46,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q47",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 47,
+      "paperPage": 15,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q48",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 48,
+      "paperPage": 15,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q49",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 49,
+      "paperPage": 16,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q50",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 50,
+      "paperPage": 17,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q51",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 51,
+      "paperPage": 17,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q52",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 52,
+      "paperPage": 18,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q53",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 53,
+      "paperPage": 18,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q54",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 54,
+      "paperPage": 19,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q56",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 56,
+      "paperPage": 19,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q57",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 57,
+      "paperPage": 20,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required",
+        "vector_diagram_detected"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q58",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 58,
+      "paperPage": 20,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q59",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 59,
+      "paperPage": 20,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q61",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 61,
+      "paperPage": 21,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q62",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 62,
+      "paperPage": 21,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "vector_diagram_detected"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q63",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 63,
+      "paperPage": 22,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2018-cs-q65",
+      "year": 2018,
+      "session": "CS",
+      "officialNumber": 65,
+      "paperPage": 23,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ],
+      "discrepancies": []
+    }
+  ]
+}

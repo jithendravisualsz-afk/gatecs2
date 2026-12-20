@@ -1,0 +1,224 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gateos.local/schemas/content-overlay-schema.json",
+  "title": "GATEOS Stage-2 Interactive Content Overlay Schema",
+  "description": "Gated per-question content payload joined by canonical id to metadata/canonical-2007-2026.json. Preserves official IDs, taxonomy, scoring rules, provenance, and official-vs-community answer separation without redistributing uncleared text, figures, or third-party explanations.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "overlayVersion",
+    "questionId",
+    "statement",
+    "options",
+    "katexValidation",
+    "diagram",
+    "hint",
+    "explanation",
+    "detailedSolution",
+    "difficulty",
+    "answerSeparation",
+    "clearanceGate"
+  ],
+  "properties": {
+    "overlayVersion": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "questionId": {
+      "type": "string",
+      "pattern": "^gate-\\d{4}-cs\\d*-q\\d{2}$",
+      "description": "Must match an exact record id in metadata/canonical-2007-2026.json."
+    },
+    "statement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["markdown", "sourceMode", "hasCodeBlock", "hasTable"],
+      "properties": {
+        "markdown": {
+          "type": "string",
+          "minLength": 1,
+          "description": "GATECS MathText-compatible body using $...$, $$...$$, `code`, **bold**, and fenced ```lang blocks."
+        },
+        "sourceMode": {
+          "type": "string",
+          "enum": ["official_verbatim_cleared", "original_rewritten_problem"]
+        },
+        "hasCodeBlock": { "type": "boolean" },
+        "hasTable": { "type": "boolean" }
+      }
+    },
+    "options": {
+      "type": "array",
+      "description": "Ordered A..D options for MCQ/MSQ (4 items matching canonical optionOrderValidated), empty array [] for NAT.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "text"],
+        "properties": {
+          "id": { "type": "string", "enum": ["A", "B", "C", "D"] },
+          "text": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "katexValidation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["engine", "delimitersNormalized", "errorCount"],
+      "properties": {
+        "engine": { "type": "string", "const": "katex" },
+        "delimitersNormalized": { "type": "boolean", "const": true },
+        "errorCount": { "type": "integer", "const": 0 },
+        "validatedAt": { "type": ["string", "null"] }
+      }
+    },
+    "diagram": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["required", "dependencyType", "renderMode", "copyrightBasis"],
+      "properties": {
+        "required": { "type": "boolean" },
+        "dependencyType": {
+          "type": "string",
+          "enum": ["none", "raster_diagram_extraction_required", "vector_diagram_detected"]
+        },
+        "renderMode": {
+          "type": "string",
+          "enum": ["none", "recreated_original_svg", "cleared_official_raster", "cleared_official_vector_svg"]
+        },
+        "assetPath": { "type": ["string", "null"] },
+        "inlineSvg": { "type": ["string", "null"] },
+        "altText": { "type": ["string", "null"] },
+        "caption": { "type": ["string", "null"] },
+        "sourcePage": { "type": ["integer", "null"], "minimum": 1 },
+        "copyrightBasis": {
+          "type": "string",
+          "enum": ["none", "original_redrawn_svg", "official_permission_granted"]
+        }
+      }
+    },
+    "hint": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Original conceptual hint compatible with GATECS InlineMathText."
+    },
+    "explanation": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Primary step-by-step GATECS MathText explanation rendered when answer is revealed."
+    },
+    "detailedSolution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["steps", "commonPitfalls", "derivedAnswerMatchesReference"],
+      "properties": {
+        "approachSummary": { "type": "string" },
+        "steps": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["stepNumber", "title", "content"],
+            "properties": {
+              "stepNumber": { "type": "integer", "minimum": 1 },
+              "title": { "type": "string", "minLength": 1 },
+              "content": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "commonPitfalls": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "referenceResponse": {
+          "oneOf": [
+            { "type": "string" },
+            { "type": "array", "items": { "type": "string" } },
+            { "type": "number" },
+            { "type": "null" }
+          ]
+        },
+        "derivedAnswerMatchesReference": { "type": "boolean" }
+      }
+    },
+    "difficulty": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["level", "score", "estimatedSeconds", "rationale"],
+      "properties": {
+        "level": { "type": "string", "enum": ["easy", "medium", "hard"] },
+        "score": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "estimatedSeconds": { "type": "integer", "minimum": 30, "maximum": 600 },
+        "rationale": { "type": "string", "minLength": 1 }
+      }
+    },
+    "answerSeparation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "officialKeyVerified",
+        "officialKeySource",
+        "communitySupportUsed",
+        "eligibleForOfficialScore"
+      ],
+      "properties": {
+        "officialKeyVerified": { "type": "boolean" },
+        "officialKeySource": {
+          "type": "string",
+          "enum": [
+            "official_text_layer",
+            "ocr_visually_verified",
+            "official_text_and_green_tick_pixel",
+            "none_published"
+          ]
+        },
+        "communitySupportUsed": { "type": "boolean" },
+        "eligibleForOfficialScore": { "type": "boolean" },
+        "displayBadge": {
+          "type": "string",
+          "enum": [
+            "Official GATE Answer Key",
+            "Community Verified (No Official Key Published)"
+          ]
+        }
+      }
+    },
+    "clearanceGate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "permissionStatus",
+        "sourceTextBasis",
+        "diagramBasis",
+        "explanationBasis",
+        "approvedForProductionMerge"
+      ],
+      "properties": {
+        "permissionStatus": {
+          "type": "string",
+          "enum": [
+            "pending_official_grant",
+            "official_written_permission",
+            "non_infringing_original_recreation",
+            "local_private_study_only",
+            "blocked"
+          ]
+        },
+        "permissionReference": { "type": ["string", "null"] },
+        "sourceTextBasis": {
+          "type": "string",
+          "enum": ["official_cleared_pdf", "original_authored"]
+        },
+        "diagramBasis": {
+          "type": "string",
+          "enum": ["none", "official_cleared_asset", "original_redrawn_svg"]
+        },
+        "explanationBasis": {
+          "type": "string",
+          "const": "original_authored_verified"
+        },
+        "approvedForProductionMerge": { "type": "boolean" }
+      }
+    }
+  }
+}

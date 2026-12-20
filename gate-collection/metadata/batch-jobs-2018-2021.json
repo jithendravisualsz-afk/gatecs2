@@ -1,0 +1,47 @@
+[
+  {
+    "year": 2021,
+    "session": "CS1",
+    "set_label": "Set 1",
+    "expected_count": 65,
+    "paper_path": "documents/2021-paper-cs_2021.pdf",
+    "key_path": "documents/2021-key-cs_merged_2021.pdf",
+    "adapter": "scanned_or_merged"
+  },
+  {
+    "year": 2021,
+    "session": "CS2",
+    "set_label": "Set 2",
+    "expected_count": 65,
+    "paper_path": "documents/2021-paper-cs_2021.pdf",
+    "key_path": "documents/2021-key-cs_merged_2021.pdf",
+    "adapter": "scanned_or_merged"
+  },
+  {
+    "year": 2020,
+    "session": "CS",
+    "set_label": "Standard Set",
+    "expected_count": 65,
+    "paper_path": "documents/2020-paper-cs_2020.pdf",
+    "key_path": "documents/2020-paper-cs_2020.pdf",
+    "adapter": "embedded_section_scoped"
+  },
+  {
+    "year": 2019,
+    "session": "CS",
+    "set_label": "Standard Set",
+    "expected_count": 65,
+    "paper_path": "documents/2019-paper-cs_2019.pdf",
+    "key_path": "documents/2019-paper-cs_2019.pdf",
+    "adapter": "scanned_or_merged"
+  },
+  {
+    "year": 2018,
+    "session": "CS",
+    "set_label": "Standard Set",
+    "expected_count": 65,
+    "paper_path": "documents/2018-paper-CS2018.pdf",
+    "key_path": "documents/2018-paper-CS2018.pdf",
+    "adapter": "embedded_section_scoped"
+  }
+]

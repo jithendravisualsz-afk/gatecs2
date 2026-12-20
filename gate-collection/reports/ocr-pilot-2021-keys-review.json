@@ -1,0 +1,1443 @@
+{
+  "year": 2021,
+  "sourcePdf": "documents/2021-key-cs_merged_2021.pdf",
+  "confidenceThreshold": 0.9,
+  "totalRowsParsed": 130,
+  "manualReviewCount": 78,
+  "highConfidenceCleanFormatCount": 52,
+  "pageSummaries": [
+    {
+      "page": 1,
+      "paperHeaderLabel": "CS-1",
+      "parsedRows": 21,
+      "unparsedRows": []
+    },
+    {
+      "page": 2,
+      "paperHeaderLabel": "CS-1",
+      "parsedRows": 23,
+      "unparsedRows": []
+    },
+    {
+      "page": 3,
+      "paperHeaderLabel": "CS-1",
+      "parsedRows": 21,
+      "unparsedRows": []
+    },
+    {
+      "page": 4,
+      "paperHeaderLabel": "CS-2",
+      "parsedRows": 21,
+      "unparsedRows": []
+    },
+    {
+      "page": 5,
+      "paperHeaderLabel": "CS-2",
+      "parsedRows": 23,
+      "unparsedRows": []
+    },
+    {
+      "page": 6,
+      "paperHeaderLabel": "CS-2",
+      "parsedRows": 21,
+      "unparsedRows": []
+    }
+  ],
+  "sessionValidations": {
+    "Set 1": {
+      "sessionNumber": 5,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "rowCount": 65,
+      "gaCountEquals10": true,
+      "csCountEquals55": true,
+      "totalMarks": 100,
+      "totalMarksEquals100": true,
+      "typeCounts": {
+        "MCQ": 34,
+        "MSQ": 13,
+        "NAT": 18
+      },
+      "allAnswerFormatsValid": true,
+      "supportingArchiveComparison": {
+        "archiveCount": 65,
+        "archiveTypes": {
+          "MCQ": 34,
+          "MSQ": 13,
+          "NAT": 18
+        },
+        "archiveMarksSum": 100,
+        "typesMatchAggregate": true
+      }
+    },
+    "Set 2": {
+      "sessionNumber": 6,
+      "pages": [
+        4,
+        5,
+        6
+      ],
+      "rowCount": 65,
+      "gaCountEquals10": true,
+      "csCountEquals55": true,
+      "totalMarks": 100,
+      "totalMarksEquals100": true,
+      "typeCounts": {
+        "MCQ": 34,
+        "MSQ": 13,
+        "NAT": 18
+      },
+      "allAnswerFormatsValid": true,
+      "supportingArchiveComparison": {
+        "archiveCount": 65,
+        "archiveTypes": {
+          "MCQ": 34,
+          "MSQ": 13,
+          "NAT": 18
+        },
+        "archiveMarksSum": 100,
+        "typesMatchAggregate": true
+      }
+    }
+  },
+  "manualReviewItems": [
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 1,
+      "section": "GA",
+      "sectionQuestionNumber": 1,
+      "keyPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.8731,
+      "flags": [
+        "low_confidence:key=0.873"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'C'->'C'(0.873)"
+      ]
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 3,
+      "section": "GA",
+      "sectionQuestionNumber": 3,
+      "keyPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.88,
+      "flags": [
+        "low_confidence:key=0.880"
+      ],
+      "recropNotes": [
+        "marks_450dpi_recrop:'L'->'1'(0.987)",
+        "key_450dpi_recrop:'C'->'C'(0.880)"
+      ]
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 6,
+      "section": "GA",
+      "sectionQuestionNumber": 6,
+      "keyPage": 1,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.883,
+      "flags": [
+        "low_confidence:key=0.883"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'C'->'C'(0.883)"
+      ]
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 8,
+      "section": "GA",
+      "sectionQuestionNumber": 8,
+      "keyPage": 1,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.8776,
+      "flags": [
+        "low_confidence:key=0.878"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'C'->'C'(0.878)"
+      ]
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 11,
+      "section": "CS",
+      "sectionQuestionNumber": 1,
+      "keyPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.7833,
+      "flags": [
+        "low_confidence:key=0.783"
+      ],
+      "recropNotes": [
+        "marks_450dpi_recrop:''->'1'(0.994)",
+        "key_450dpi_recrop:'c'->'C'(0.783)"
+      ]
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 12,
+      "section": "CS",
+      "sectionQuestionNumber": 2,
+      "keyPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.7492,
+      "flags": [
+        "low_confidence:key=0.749"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'C'->'C'(0.749)"
+      ]
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 14,
+      "section": "CS",
+      "sectionQuestionNumber": 4,
+      "keyPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.8342,
+      "flags": [
+        "low_confidence:key=0.834"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'c'->'C'(0.834)"
+      ]
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 15,
+      "section": "CS",
+      "sectionQuestionNumber": 5,
+      "keyPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.7385,
+      "flags": [
+        "low_confidence:qno=0.878",
+        "low_confidence:key=0.738"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'C'->'C'(0.738)"
+      ]
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 18,
+      "section": "CS",
+      "sectionQuestionNumber": 8,
+      "keyPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.7385,
+      "flags": [
+        "low_confidence:key=0.738"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'c'->'C'(0.738)"
+      ]
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 19,
+      "section": "CS",
+      "sectionQuestionNumber": 9,
+      "keyPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.7902,
+      "flags": [
+        "low_confidence:key=0.790"
+      ],
+      "recropNotes": [
+        "marks_450dpi_recrop:'L'->'1'(0.994)",
+        "key_450dpi_recrop:'c'->'C'(0.790)"
+      ]
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 24,
+      "section": "CS",
+      "sectionQuestionNumber": 14,
+      "keyPage": 2,
+      "type": "MSQ",
+      "marks": 1,
+      "officialKeyRaw": "A;C",
+      "minFieldConfidence": 0.6891,
+      "flags": [
+        "low_confidence:neg=0.689"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 25,
+      "section": "CS",
+      "sectionQuestionNumber": 15,
+      "keyPage": 2,
+      "type": "MSQ",
+      "marks": 1,
+      "officialKeyRaw": "A; C",
+      "minFieldConfidence": 0.7648,
+      "flags": [
+        "low_confidence:neg=0.765"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 26,
+      "section": "CS",
+      "sectionQuestionNumber": 16,
+      "keyPage": 2,
+      "type": "NAT",
+      "marks": 1,
+      "officialKeyRaw": "11 to 11",
+      "minFieldConfidence": 0.8126,
+      "flags": [
+        "low_confidence:neg=0.813"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 29,
+      "section": "CS",
+      "sectionQuestionNumber": 19,
+      "keyPage": 2,
+      "type": "NAT",
+      "marks": 1,
+      "officialKeyRaw": "65 to 65",
+      "minFieldConfidence": 0.8667,
+      "flags": [
+        "low_confidence:neg=0.867"
+      ],
+      "recropNotes": [
+        "marks_450dpi_recrop:''->'1'(0.981)"
+      ]
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 31,
+      "section": "CS",
+      "sectionQuestionNumber": 21,
+      "keyPage": 2,
+      "type": "NAT",
+      "marks": 1,
+      "officialKeyRaw": "86 to 86",
+      "minFieldConfidence": 0.8701,
+      "flags": [
+        "low_confidence:neg=0.870"
+      ],
+      "recropNotes": [
+        "marks_450dpi_recrop:'L'->'1'(0.996)"
+      ]
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 33,
+      "section": "CS",
+      "sectionQuestionNumber": 23,
+      "keyPage": 2,
+      "type": "NAT",
+      "marks": 1,
+      "officialKeyRaw": "819 to 820 OR 205 to 205",
+      "minFieldConfidence": 0.6699,
+      "flags": [
+        "low_confidence:neg=0.670"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 34,
+      "section": "CS",
+      "sectionQuestionNumber": 24,
+      "keyPage": 2,
+      "type": "NAT",
+      "marks": 1,
+      "officialKeyRaw": "-7.75 to -7.75",
+      "minFieldConfidence": 0.8569,
+      "flags": [
+        "low_confidence:neg=0.857"
+      ],
+      "recropNotes": [
+        "marks_450dpi_recrop:'L'->'1'(0.992)"
+      ]
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 37,
+      "section": "CS",
+      "sectionQuestionNumber": 27,
+      "keyPage": 2,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.7533,
+      "flags": [
+        "low_confidence:key=0.753"
+      ],
+      "recropNotes": [
+        "key_450dpi_checked:'C'(0.751)"
+      ]
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 40,
+      "section": "CS",
+      "sectionQuestionNumber": 30,
+      "keyPage": 2,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.7385,
+      "flags": [
+        "low_confidence:key=0.738"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'c'->'C'(0.738)"
+      ]
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 51,
+      "section": "CS",
+      "sectionQuestionNumber": 41,
+      "keyPage": 3,
+      "type": "MSQ",
+      "marks": 2,
+      "officialKeyRaw": "B",
+      "minFieldConfidence": 0.8654,
+      "flags": [
+        "low_confidence:neg=0.865"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 52,
+      "section": "CS",
+      "sectionQuestionNumber": 42,
+      "keyPage": 3,
+      "type": "MSQ",
+      "marks": 2,
+      "officialKeyRaw": "B; C; D",
+      "minFieldConfidence": 0.8667,
+      "flags": [
+        "low_confidence:neg=0.867"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 54,
+      "section": "CS",
+      "sectionQuestionNumber": 44,
+      "keyPage": 3,
+      "type": "MSQ",
+      "marks": 2,
+      "officialKeyRaw": "A; B; C",
+      "minFieldConfidence": 0.8701,
+      "flags": [
+        "low_confidence:neg=0.870"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 55,
+      "section": "CS",
+      "sectionQuestionNumber": 45,
+      "keyPage": 3,
+      "type": "MSQ",
+      "marks": 2,
+      "officialKeyRaw": "A; C",
+      "minFieldConfidence": 0.8897,
+      "flags": [
+        "low_confidence:key=0.890"
+      ],
+      "recropNotes": [
+        "key_450dpi_checked:'A; C'(0.759)"
+      ]
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 57,
+      "section": "CS",
+      "sectionQuestionNumber": 47,
+      "keyPage": 3,
+      "type": "MSQ",
+      "marks": 2,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.7121,
+      "flags": [
+        "low_confidence:key=0.712",
+        "low_confidence:neg=0.761"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'c'->'C'(0.712)"
+      ]
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 59,
+      "section": "CS",
+      "sectionQuestionNumber": 49,
+      "keyPage": 3,
+      "type": "NAT",
+      "marks": 2,
+      "officialKeyRaw": "50 to 52",
+      "minFieldConfidence": 0.8425,
+      "flags": [
+        "low_confidence:neg=0.842"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 61,
+      "section": "CS",
+      "sectionQuestionNumber": 51,
+      "keyPage": 3,
+      "type": "NAT",
+      "marks": 2,
+      "officialKeyRaw": "50 to 50",
+      "minFieldConfidence": 0.8541,
+      "flags": [
+        "low_confidence:neg=0.854"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 63,
+      "section": "CS",
+      "sectionQuestionNumber": 53,
+      "keyPage": 3,
+      "type": "NAT",
+      "marks": 2,
+      "officialKeyRaw": "17160 to 17160",
+      "minFieldConfidence": 0.8715,
+      "flags": [
+        "low_confidence:neg=0.871"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 64,
+      "section": "CS",
+      "sectionQuestionNumber": 54,
+      "keyPage": 3,
+      "type": "NAT",
+      "marks": 2,
+      "officialKeyRaw": "0.04 to 0.04",
+      "minFieldConfidence": 0.6899,
+      "flags": [
+        "low_confidence:neg=0.690"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 5,
+      "paperHeaderLabel": "CS-1",
+      "officialNumber": 65,
+      "section": "CS",
+      "sectionQuestionNumber": 55,
+      "keyPage": 3,
+      "type": "NAT",
+      "marks": 2,
+      "officialKeyRaw": "50 to 50",
+      "minFieldConfidence": 0.8928,
+      "flags": [
+        "low_confidence:neg=0.893"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 1,
+      "section": "GA",
+      "sectionQuestionNumber": 1,
+      "keyPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKeyRaw": "A",
+      "minFieldConfidence": 0.8887,
+      "flags": [
+        "low_confidence:session=0.889"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 5,
+      "section": "GA",
+      "sectionQuestionNumber": 5,
+      "keyPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.7957,
+      "flags": [
+        "low_confidence:key=0.796"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'C'->'C'(0.796)"
+      ]
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 6,
+      "section": "GA",
+      "sectionQuestionNumber": 6,
+      "keyPage": 4,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.8383,
+      "flags": [
+        "low_confidence:key=0.838"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'C'->'C'(0.838)"
+      ]
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 11,
+      "section": "CS",
+      "sectionQuestionNumber": 1,
+      "keyPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.7926,
+      "flags": [
+        "low_confidence:section=0.793"
+      ],
+      "recropNotes": [
+        "marks_450dpi_recrop:''->'1'(0.989)"
+      ]
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 12,
+      "section": "CS",
+      "sectionQuestionNumber": 2,
+      "keyPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.8255,
+      "flags": [
+        "low_confidence:key=0.826"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'c'->'C'(0.826)"
+      ]
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 13,
+      "section": "CS",
+      "sectionQuestionNumber": 3,
+      "keyPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.8002,
+      "flags": [
+        "low_confidence:section=0.878",
+        "low_confidence:key=0.800"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'c'->'C'(0.800)"
+      ]
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 14,
+      "section": "CS",
+      "sectionQuestionNumber": 4,
+      "keyPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.8162,
+      "flags": [
+        "low_confidence:key=0.816"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'c'->'C'(0.816)"
+      ]
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 16,
+      "section": "CS",
+      "sectionQuestionNumber": 6,
+      "keyPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKeyRaw": "D",
+      "minFieldConfidence": 0.846,
+      "flags": [
+        "low_confidence:section=0.846"
+      ],
+      "recropNotes": [
+        "marks_450dpi_recrop:'T'->'1'(0.992)"
+      ]
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 17,
+      "section": "CS",
+      "sectionQuestionNumber": 7,
+      "keyPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.7902,
+      "flags": [
+        "low_confidence:section=0.790",
+        "low_confidence:key=0.816"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'C'->'C'(0.816)"
+      ]
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 18,
+      "section": "CS",
+      "sectionQuestionNumber": 8,
+      "keyPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKeyRaw": "B",
+      "minFieldConfidence": 0.9,
+      "flags": [
+        "low_confidence:section=0.900"
+      ],
+      "recropNotes": [
+        "marks_450dpi_recrop:'T'->'1'(0.996)"
+      ]
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 19,
+      "section": "CS",
+      "sectionQuestionNumber": 9,
+      "keyPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.7596,
+      "flags": [
+        "low_confidence:key=0.760"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'c'->'C'(0.760)"
+      ]
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 20,
+      "section": "CS",
+      "sectionQuestionNumber": 10,
+      "keyPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.7353,
+      "flags": [
+        "low_confidence:section=0.735",
+        "low_confidence:key=0.792"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'c'->'C'(0.792)"
+      ]
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 21,
+      "section": "CS",
+      "sectionQuestionNumber": 11,
+      "keyPage": 4,
+      "type": "MSQ",
+      "marks": 1,
+      "officialKeyRaw": "B; C",
+      "minFieldConfidence": 0.6489,
+      "flags": [
+        "low_confidence:section=0.801",
+        "low_confidence:neg=0.649"
+      ],
+      "recropNotes": [
+        "marks_450dpi_recrop:''->'1'(0.997)"
+      ]
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 23,
+      "section": "CS",
+      "sectionQuestionNumber": 13,
+      "keyPage": 5,
+      "type": "MSQ",
+      "marks": 1,
+      "officialKeyRaw": "D",
+      "minFieldConfidence": 0.8171,
+      "flags": [
+        "low_confidence:neg=0.817"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 24,
+      "section": "CS",
+      "sectionQuestionNumber": 14,
+      "keyPage": 5,
+      "type": "MSQ",
+      "marks": 1,
+      "officialKeyRaw": "A;C;D",
+      "minFieldConfidence": 0.7305,
+      "flags": [
+        "low_confidence:section=0.885",
+        "low_confidence:neg=0.730"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 25,
+      "section": "CS",
+      "sectionQuestionNumber": 15,
+      "keyPage": 5,
+      "type": "MSQ",
+      "marks": 1,
+      "officialKeyRaw": "B;D",
+      "minFieldConfidence": 0.7108,
+      "flags": [
+        "low_confidence:section=0.733",
+        "low_confidence:key=0.882",
+        "low_confidence:neg=0.711"
+      ],
+      "recropNotes": [
+        "key_450dpi_checked:'B; D'(0.765)"
+      ]
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 27,
+      "section": "CS",
+      "sectionQuestionNumber": 17,
+      "keyPage": 5,
+      "type": "NAT",
+      "marks": 1,
+      "officialKeyRaw": "256 to 256",
+      "minFieldConfidence": 0.7583,
+      "flags": [
+        "low_confidence:neg=0.758"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 28,
+      "section": "CS",
+      "sectionQuestionNumber": 18,
+      "keyPage": 5,
+      "type": "NAT",
+      "marks": 1,
+      "officialKeyRaw": "3 to 3",
+      "minFieldConfidence": 0.6735,
+      "flags": [
+        "low_confidence:neg=0.673"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'3 to 3'->'3 to 3'(0.998)"
+      ]
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 29,
+      "section": "CS",
+      "sectionQuestionNumber": 19,
+      "keyPage": 5,
+      "type": "NAT",
+      "marks": 1,
+      "officialKeyRaw": "2 to 2",
+      "minFieldConfidence": 0.5887,
+      "flags": [
+        "low_confidence:neg=0.589"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 30,
+      "section": "CS",
+      "sectionQuestionNumber": 20,
+      "keyPage": 5,
+      "type": "NAT",
+      "marks": 1,
+      "officialKeyRaw": "80000 to 80000",
+      "minFieldConfidence": 0.7118,
+      "flags": [
+        "low_confidence:neg=0.712"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 31,
+      "section": "CS",
+      "sectionQuestionNumber": 21,
+      "keyPage": 5,
+      "type": "NAT",
+      "marks": 1,
+      "officialKeyRaw": "698 to 698",
+      "minFieldConfidence": 0.8254,
+      "flags": [
+        "low_confidence:neg=0.825"
+      ],
+      "recropNotes": [
+        "marks_450dpi_recrop:''->'1'(0.994)"
+      ]
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 32,
+      "section": "CS",
+      "sectionQuestionNumber": 22,
+      "keyPage": 5,
+      "type": "NAT",
+      "marks": 1,
+      "officialKeyRaw": "15.00 to 16.00",
+      "minFieldConfidence": 0.7154,
+      "flags": [
+        "low_confidence:neg=0.715"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 33,
+      "section": "CS",
+      "sectionQuestionNumber": 23,
+      "keyPage": 5,
+      "type": "NAT",
+      "marks": 1,
+      "officialKeyRaw": "15 to 15",
+      "minFieldConfidence": 0.5793,
+      "flags": [
+        "low_confidence:section=0.758",
+        "low_confidence:neg=0.579"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 34,
+      "section": "CS",
+      "sectionQuestionNumber": 24,
+      "keyPage": 5,
+      "type": "NAT",
+      "marks": 1,
+      "officialKeyRaw": "4 to 4",
+      "minFieldConfidence": 0.6623,
+      "flags": [
+        "low_confidence:neg=0.662"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 36,
+      "section": "CS",
+      "sectionQuestionNumber": 26,
+      "keyPage": 5,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKeyRaw": "B",
+      "minFieldConfidence": 0.8124,
+      "flags": [
+        "low_confidence:section=0.812"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 37,
+      "section": "CS",
+      "sectionQuestionNumber": 27,
+      "keyPage": 5,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKeyRaw": "A",
+      "minFieldConfidence": 0.8979,
+      "flags": [
+        "low_confidence:section=0.898"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 38,
+      "section": "CS",
+      "sectionQuestionNumber": 28,
+      "keyPage": 5,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKeyRaw": "B",
+      "minFieldConfidence": 0.8876,
+      "flags": [
+        "low_confidence:section=0.888"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 39,
+      "section": "CS",
+      "sectionQuestionNumber": 29,
+      "keyPage": 5,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKeyRaw": "D",
+      "minFieldConfidence": 0.8796,
+      "flags": [
+        "low_confidence:section=0.880"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 40,
+      "section": "CS",
+      "sectionQuestionNumber": 30,
+      "keyPage": 5,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKeyRaw": "D",
+      "minFieldConfidence": 0.898,
+      "flags": [
+        "low_confidence:section=0.898"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 43,
+      "section": "CS",
+      "sectionQuestionNumber": 33,
+      "keyPage": 5,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKeyRaw": "A",
+      "minFieldConfidence": 0.8105,
+      "flags": [
+        "low_confidence:section=0.811"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 44,
+      "section": "CS",
+      "sectionQuestionNumber": 34,
+      "keyPage": 5,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.7214,
+      "flags": [
+        "low_confidence:section=0.721",
+        "low_confidence:key=0.798"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'c'->'C'(0.798)"
+      ]
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 46,
+      "section": "CS",
+      "sectionQuestionNumber": 36,
+      "keyPage": 6,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.7681,
+      "flags": [
+        "low_confidence:key=0.768"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'C'->'C'(0.768)"
+      ]
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 47,
+      "section": "CS",
+      "sectionQuestionNumber": 37,
+      "keyPage": 6,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKeyRaw": "B",
+      "minFieldConfidence": 0.8848,
+      "flags": [
+        "low_confidence:section=0.885"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 48,
+      "section": "CS",
+      "sectionQuestionNumber": 38,
+      "keyPage": 6,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKeyRaw": "A",
+      "minFieldConfidence": 0.7331,
+      "flags": [
+        "low_confidence:section=0.733"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 49,
+      "section": "CS",
+      "sectionQuestionNumber": 39,
+      "keyPage": 6,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKeyRaw": "C",
+      "minFieldConfidence": 0.8599,
+      "flags": [
+        "low_confidence:key=0.860"
+      ],
+      "recropNotes": [
+        "key_450dpi_recrop:'C'->'C'(0.860)"
+      ]
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 51,
+      "section": "CS",
+      "sectionQuestionNumber": 41,
+      "keyPage": 6,
+      "type": "MSQ",
+      "marks": 2,
+      "officialKeyRaw": "B; C; D",
+      "minFieldConfidence": 0.6735,
+      "flags": [
+        "low_confidence:type=0.824",
+        "low_confidence:neg=0.673"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 52,
+      "section": "CS",
+      "sectionQuestionNumber": 42,
+      "keyPage": 6,
+      "type": "MSQ",
+      "marks": 2,
+      "officialKeyRaw": "A; D",
+      "minFieldConfidence": 0.5887,
+      "flags": [
+        "low_confidence:neg=0.589"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 53,
+      "section": "CS",
+      "sectionQuestionNumber": 43,
+      "keyPage": 6,
+      "type": "MSQ",
+      "marks": 2,
+      "officialKeyRaw": "A; B; C",
+      "minFieldConfidence": 0.7118,
+      "flags": [
+        "low_confidence:neg=0.712"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 54,
+      "section": "CS",
+      "sectionQuestionNumber": 44,
+      "keyPage": 6,
+      "type": "MSQ",
+      "marks": 2,
+      "officialKeyRaw": "A; D",
+      "minFieldConfidence": 0.8254,
+      "flags": [
+        "low_confidence:neg=0.825"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 55,
+      "section": "CS",
+      "sectionQuestionNumber": 45,
+      "keyPage": 6,
+      "type": "MSQ",
+      "marks": 2,
+      "officialKeyRaw": "B; C",
+      "minFieldConfidence": 0.7154,
+      "flags": [
+        "low_confidence:neg=0.715"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 56,
+      "section": "CS",
+      "sectionQuestionNumber": 46,
+      "keyPage": 6,
+      "type": "MSQ",
+      "marks": 2,
+      "officialKeyRaw": "A; B",
+      "minFieldConfidence": 0.5793,
+      "flags": [
+        "low_confidence:section=0.770",
+        "low_confidence:neg=0.579"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 57,
+      "section": "CS",
+      "sectionQuestionNumber": 47,
+      "keyPage": 6,
+      "type": "MSQ",
+      "marks": 2,
+      "officialKeyRaw": "A; B; C",
+      "minFieldConfidence": 0.6623,
+      "flags": [
+        "low_confidence:neg=0.662"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 59,
+      "section": "CS",
+      "sectionQuestionNumber": 49,
+      "keyPage": 6,
+      "type": "NAT",
+      "marks": 2,
+      "officialKeyRaw": "60 to 60",
+      "minFieldConfidence": 0.7179,
+      "flags": [
+        "low_confidence:section=0.812",
+        "low_confidence:neg=0.718"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 60,
+      "section": "CS",
+      "sectionQuestionNumber": 50,
+      "keyPage": 6,
+      "type": "NAT",
+      "marks": 2,
+      "officialKeyRaw": "59049 to 59049",
+      "minFieldConfidence": 0.6069,
+      "flags": [
+        "low_confidence:neg=0.607"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 61,
+      "section": "CS",
+      "sectionQuestionNumber": 51,
+      "keyPage": 6,
+      "type": "NAT",
+      "marks": 2,
+      "officialKeyRaw": "8 to 8",
+      "minFieldConfidence": 0.6965,
+      "flags": [
+        "low_confidence:neg=0.697"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 62,
+      "section": "CS",
+      "sectionQuestionNumber": 52,
+      "keyPage": 6,
+      "type": "NAT",
+      "marks": 2,
+      "officialKeyRaw": "6 to 6",
+      "minFieldConfidence": 0.7485,
+      "flags": [
+        "low_confidence:neg=0.749"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 63,
+      "section": "CS",
+      "sectionQuestionNumber": 53,
+      "keyPage": 6,
+      "type": "NAT",
+      "marks": 2,
+      "officialKeyRaw": "1.87 to 1.88",
+      "minFieldConfidence": 0.6194,
+      "flags": [
+        "low_confidence:neg=0.619"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 64,
+      "section": "CS",
+      "sectionQuestionNumber": 54,
+      "keyPage": 6,
+      "type": "NAT",
+      "marks": 2,
+      "officialKeyRaw": "130 to 140",
+      "minFieldConfidence": 0.7411,
+      "flags": [
+        "low_confidence:neg=0.741"
+      ],
+      "recropNotes": []
+    },
+    {
+      "sessionNumber": 6,
+      "paperHeaderLabel": "CS-2",
+      "officialNumber": 65,
+      "section": "CS",
+      "sectionQuestionNumber": 55,
+      "keyPage": 6,
+      "type": "NAT",
+      "marks": 2,
+      "officialKeyRaw": "929 to 929",
+      "minFieldConfidence": 0.7713,
+      "flags": [
+        "low_confidence:neg=0.771"
+      ],
+      "recropNotes": []
+    }
+  ]
+}

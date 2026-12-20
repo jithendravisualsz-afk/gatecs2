@@ -1,0 +1,103 @@
+[
+  {
+    "year": 2018,
+    "session": "CS",
+    "set_label": "Standard Set",
+    "expected_count": 65,
+    "paper_path": "documents/2018-paper-CS2018.pdf",
+    "key_path": "documents/2018-paper-CS2018.pdf",
+    "adapter": "embedded_section_scoped"
+  },
+  {
+    "year": 2017,
+    "session": "CS1",
+    "set_label": "Set 1",
+    "expected_count": 65,
+    "paper_path": "documents/2017-paper-CS1.pdf",
+    "key_path": "documents/2017-key-Set1-CS1.pdf",
+    "adapter": "separate_continuous",
+    "header_mode": "question_number"
+  },
+  {
+    "year": 2017,
+    "session": "CS2",
+    "set_label": "Set 2",
+    "expected_count": 65,
+    "paper_path": "documents/2017-paper-CS2-2017.pdf",
+    "key_path": "documents/2017-key-Set2-CS2.pdf",
+    "adapter": "separate_continuous",
+    "header_mode": "question_number"
+  },
+  {
+    "year": 2016,
+    "session": "CS1",
+    "set_label": "Set 1",
+    "expected_count": 65,
+    "paper_path": "documents/2016-paper-CS2016.pdf",
+    "key_path": "documents/2016-key-Set1-CS-1_AnsKey.pdf",
+    "adapter": "embedded_section_scoped",
+    "page_range": [1, 22]
+  },
+  {
+    "year": 2016,
+    "session": "CS2",
+    "set_label": "Set 2",
+    "expected_count": 65,
+    "paper_path": "documents/2016-paper-CS2016.pdf",
+    "key_path": "documents/2016-key-Set2-CS-2_AnsKey.pdf",
+    "adapter": "embedded_section_scoped",
+    "page_range": [23, 43]
+  },
+  {
+    "year": 2014,
+    "session": "CS1",
+    "set_label": "Set 1",
+    "expected_count": 65,
+    "paper_path": "documents/2014-paper-cs_2014.pdf",
+    "key_path": "documents/2014-key-CS01_2014.pdf",
+    "adapter": "embedded_section_scoped",
+    "page_range": [6, 21]
+  },
+  {
+    "year": 2014,
+    "session": "CS2",
+    "set_label": "Set 2",
+    "expected_count": 65,
+    "paper_path": "documents/2014-paper-cs_2014.pdf",
+    "key_path": "documents/2014-key-CS02_2014.pdf",
+    "adapter": "embedded_section_scoped",
+    "page_range": [28, 44]
+  },
+  {
+    "year": 2014,
+    "session": "CS3",
+    "set_label": "Set 3",
+    "expected_count": 65,
+    "paper_path": "documents/2014-paper-cs_2014.pdf",
+    "key_path": "documents/2014-paper-cs_2014.pdf",
+    "adapter": "embedded_section_scoped",
+    "page_range": [51, 66],
+    "key_page_range": [67, 67]
+  },
+  {
+    "year": 2013,
+    "session": "CS",
+    "set_label": "Standard Set",
+    "expected_count": 65,
+    "paper_path": "documents/2013-paper-CS2013.pdf",
+    "key_path": "documents/2013-key-StandardSet-CS.pdf",
+    "adapter": "booklet_ors_continuous",
+    "page_range": [2, 15]
+  },
+  {
+    "year": 2012,
+    "session": "CS",
+    "set_label": "Standard Set",
+    "expected_count": 65,
+    "paper_path": "documents/2012-paper-CS2012.pdf",
+    "key_path": "documents/2012-paper-CS2012.pdf",
+    "adapter": "booklet_ors_continuous",
+    "page_range": [1, 17],
+    "key_page_range": [18, 19]
+  }
+]

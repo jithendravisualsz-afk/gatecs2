@@ -1,0 +1,5993 @@
+[
+  {
+    "id": "gate-2026-cs1-q11",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "MCQ",
+    "marks": 1,
+    "year": 2026,
+    "session": "CS1",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2026 CS1",
+    "title": null,
+    "statement": null,
+    "options": [
+      {
+        "id": "A",
+        "text": null,
+        "archiveOrderedHash": "4bd4451e3c4807359a80a3291eeba442eeb01658e3c1b484abade53eb18c2383"
+      },
+      {
+        "id": "B",
+        "text": null,
+        "archiveOrderedHash": "060b9c1e24d5830c9743db70e6433d8fc0a9fa5a6a8a204bc245e7fe565db938"
+      },
+      {
+        "id": "C",
+        "text": null,
+        "archiveOrderedHash": "970f4499300a0b66929800b50422c8c5d32dbc7cfb507161bc82c287ff53a50b"
+      },
+      {
+        "id": "D",
+        "text": null,
+        "archiveOrderedHash": "9d5cb9bdfd4d8355ecb1185c7d13344c07faa05b177286812283014defd1e7f9"
+      }
+    ],
+    "correctAnswer": "B",
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS1",
+      "setLabel": "Set 1",
+      "section": "CS-1",
+      "officialNumber": 11,
+      "archiveNumber": 1,
+      "archiveId": "GATE-2026-CS-Set1-Q1",
+      "cacheFile": null,
+      "cacheId": null,
+      "officialKeyRaw": "B",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "B"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2026-paper-CS1.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf",
+      "paperPath": "documents/2026-paper-CS1.pdf",
+      "paperSha256": "ccfa649cdb671e2ac777b266a3eba7729f902122ec5cd3553fef01dac409ed96",
+      "paperPage": 10,
+      "paperPages": [
+        10
+      ],
+      "contentLocator": "documents/2026-paper-CS1.pdf#page=10",
+      "keyId": "2026-key-CS1_Keys.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/CS1_Keys.pdf",
+      "keyPath": "documents/2026-key-CS1_Keys.pdf",
+      "keySha256": "7386d012225f9feb7dad1c9ab20c7f7bfc60b2ec91a1f768a49f5bd5bb9b2f28",
+      "keyPage": 1,
+      "officialSessionNumber": 3
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "reciprocal_tfidf_strong_candidate",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": true,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2026-cs1-q58",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-rv",
+    "type": "NAT",
+    "marks": 2,
+    "year": 2026,
+    "session": "CS1",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2026 CS1",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 4.25,
+    "minAnswer": 4.24,
+    "maxAnswer": 4.26,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS1",
+      "setLabel": "Set 1",
+      "section": "CS-1",
+      "officialNumber": 58,
+      "archiveNumber": 48,
+      "archiveId": "GATE-2026-CS-Set1-Q48",
+      "cacheFile": "cache/gate-cse-2026-set-1.json",
+      "cacheId": 1126148,
+      "officialKeyRaw": "4.24 to 4.26",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "4.24",
+            "4.26"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2026-paper-CS1.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf",
+      "paperPath": "documents/2026-paper-CS1.pdf",
+      "paperSha256": "ccfa649cdb671e2ac777b266a3eba7729f902122ec5cd3553fef01dac409ed96",
+      "paperPage": 44,
+      "paperPages": [
+        44
+      ],
+      "contentLocator": "documents/2026-paper-CS1.pdf#page=44",
+      "keyId": "2026-key-CS1_Keys.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/CS1_Keys.pdf",
+      "keyPath": "documents/2026-key-CS1_Keys.pdf",
+      "keySha256": "7386d012225f9feb7dad1c9ab20c7f7bfc60b2ec91a1f768a49f5bd5bb9b2f28",
+      "keyPage": 2,
+      "officialSessionNumber": 3
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [],
+      "discrepancies": [
+        "resolved_pool_match (cache#Q48, sim=0.4985, margin=0.4407)"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2026-cs2-q14",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-dist",
+    "type": "MCQ",
+    "marks": 1,
+    "year": 2026,
+    "session": "CS2",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2026 CS2",
+    "title": null,
+    "statement": null,
+    "options": [
+      {
+        "id": "A",
+        "text": null,
+        "archiveOrderedHash": "8bce7c5d0d0df95dffd21d7ec1a85df95f66973fc955b5b7b64dd1b085ad3871"
+      },
+      {
+        "id": "B",
+        "text": null,
+        "archiveOrderedHash": "7fb5dd9a76d396347b4b53acb904e0c2aba5b7b31eeab989d46d072a5a1ce139"
+      },
+      {
+        "id": "C",
+        "text": null,
+        "archiveOrderedHash": "ac5b523afef5f129878dbb973ac8fc947d1a6787bea8e6ac05545ce26161c658"
+      },
+      {
+        "id": "D",
+        "text": null,
+        "archiveOrderedHash": "f9680b058213205441a926af3558de09dcd66706a9556b477adad8877a023cfc"
+      }
+    ],
+    "correctAnswer": "B",
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS2",
+      "setLabel": "Set 2",
+      "section": "CS-2",
+      "officialNumber": 14,
+      "archiveNumber": 4,
+      "archiveId": "GATE-2026-CS-Set2-Q4",
+      "cacheFile": null,
+      "cacheId": null,
+      "officialKeyRaw": "B",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "B"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2026-paper-CS2.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf",
+      "paperPath": "documents/2026-paper-CS2.pdf",
+      "paperSha256": "5016950bc4e5c96676fb526e3247bab243a3dde422b6cb40a8531cc9b45f36ff",
+      "paperPage": 12,
+      "paperPages": [
+        12,
+        13
+      ],
+      "contentLocator": "documents/2026-paper-CS2.pdf#page=12",
+      "keyId": "2026-key-CS2_Keys.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/CS2_Keys.pdf",
+      "keyPath": "documents/2026-key-CS2_Keys.pdf",
+      "keySha256": "21cf19f9d4d5b1e93f87e0c8dd1dfe8edd06c1f4c8b3d4fc68b9d2529ea77f22",
+      "keyPage": 1,
+      "officialSessionNumber": 4
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "reciprocal_tfidf_strong_candidate",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": true,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2026-cs2-q63",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "NAT",
+    "marks": 2,
+    "year": 2026,
+    "session": "CS2",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2026 CS2",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.5,
+    "minAnswer": 0.5,
+    "maxAnswer": 0.5,
+    "tolerance": 0,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS2",
+      "setLabel": "Set 2",
+      "section": "CS-2",
+      "officialNumber": 63,
+      "archiveNumber": 53,
+      "archiveId": "GATE-2026-CS-Set2-Q53",
+      "cacheFile": null,
+      "cacheId": null,
+      "officialKeyRaw": "0.5 to 0.5",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.5",
+            "0.5"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2026-paper-CS2.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf",
+      "paperPath": "documents/2026-paper-CS2.pdf",
+      "paperSha256": "5016950bc4e5c96676fb526e3247bab243a3dde422b6cb40a8531cc9b45f36ff",
+      "paperPage": 41,
+      "paperPages": [
+        41
+      ],
+      "contentLocator": "documents/2026-paper-CS2.pdf#page=41",
+      "keyId": "2026-key-CS2_Keys.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/CS2_Keys.pdf",
+      "keyPath": "documents/2026-key-CS2_Keys.pdf",
+      "keySha256": "21cf19f9d4d5b1e93f87e0c8dd1dfe8edd06c1f4c8b3d4fc68b9d2529ea77f22",
+      "keyPage": 2,
+      "officialSessionNumber": 4
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "reciprocal_tfidf_strong_candidate",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2025-cs1-q32",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "NAT",
+    "marks": 1,
+    "year": 2025,
+    "session": "CS1",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2025 CS1",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.5,
+    "minAnswer": 0.49,
+    "maxAnswer": 0.51,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS1",
+      "setLabel": "Set 1",
+      "section": "CS-1",
+      "officialNumber": 32,
+      "archiveNumber": 22,
+      "archiveId": "GATE-2025-CS-Set1-Q22",
+      "cacheFile": null,
+      "cacheId": null,
+      "officialKeyRaw": "0.49 to 0.51",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.49",
+            "0.51"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2025-paper-CS12025.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf",
+      "paperPath": "documents/2025-paper-CS12025.pdf",
+      "paperSha256": "81a6517cc058c3a471dce9a39a6bb2291f4fff9aa7ebebe6a5f337f61e25ee81",
+      "paperPage": 32,
+      "paperPages": [
+        32
+      ],
+      "contentLocator": "documents/2025-paper-CS12025.pdf#page=32",
+      "keyId": "2025-key-CS1_Keys.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2025_Key/CS1_Keys.pdf",
+      "keyPath": "documents/2025-key-CS1_Keys.pdf",
+      "keySha256": "5de4a3171f8e9629832f2080b178e802fc81945e44826ac45e82c635d9959f2e",
+      "keyPage": 2,
+      "officialSessionNumber": 1
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "reciprocal_tfidf_strong_candidate",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2025-cs1-q56",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-dist",
+    "type": "NAT",
+    "marks": 2,
+    "year": 2025,
+    "session": "CS1",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2025 CS1",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.9505,
+    "minAnswer": 0.949,
+    "maxAnswer": 0.952,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS1",
+      "setLabel": "Set 1",
+      "section": "CS-1",
+      "officialNumber": 56,
+      "archiveNumber": 46,
+      "archiveId": "GATE-2025-CS-Set1-Q46",
+      "cacheFile": null,
+      "cacheId": null,
+      "officialKeyRaw": "0.949 to 0.952",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.949",
+            "0.952"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2025-paper-CS12025.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf",
+      "paperPath": "documents/2025-paper-CS12025.pdf",
+      "paperSha256": "81a6517cc058c3a471dce9a39a6bb2291f4fff9aa7ebebe6a5f337f61e25ee81",
+      "paperPage": 56,
+      "paperPages": [
+        56
+      ],
+      "contentLocator": "documents/2025-paper-CS12025.pdf#page=56",
+      "keyId": "2025-key-CS1_Keys.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2025_Key/CS1_Keys.pdf",
+      "keyPath": "documents/2025-key-CS1_Keys.pdf",
+      "keySha256": "5de4a3171f8e9629832f2080b178e802fc81945e44826ac45e82c635d9959f2e",
+      "keyPage": 2,
+      "officialSessionNumber": 1
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "reciprocal_tfidf_strong_candidate",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2025-cs1-q58",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-rv",
+    "type": "NAT",
+    "marks": 2,
+    "year": 2025,
+    "session": "CS1",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2025 CS1",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.301,
+    "minAnswer": 0.3,
+    "maxAnswer": 0.302,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS1",
+      "setLabel": "Set 1",
+      "section": "CS-1",
+      "officialNumber": 58,
+      "archiveNumber": 48,
+      "archiveId": "GATE-2025-CS-Set1-Q48",
+      "cacheFile": "cache/gate-cse-2025-set-1.json",
+      "cacheId": 1125148,
+      "officialKeyRaw": "0.300 to 0.302",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.300",
+            "0.302"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2025-paper-CS12025.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf",
+      "paperPath": "documents/2025-paper-CS12025.pdf",
+      "paperSha256": "81a6517cc058c3a471dce9a39a6bb2291f4fff9aa7ebebe6a5f337f61e25ee81",
+      "paperPage": 58,
+      "paperPages": [
+        58
+      ],
+      "contentLocator": "documents/2025-paper-CS12025.pdf#page=58",
+      "keyId": "2025-key-CS1_Keys.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2025_Key/CS1_Keys.pdf",
+      "keyPath": "documents/2025-key-CS1_Keys.pdf",
+      "keySha256": "5de4a3171f8e9629832f2080b178e802fc81945e44826ac45e82c635d9959f2e",
+      "keyPage": 2,
+      "officialSessionNumber": 1
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [],
+      "discrepancies": [
+        "resolved_pool_match (cache#Q48, sim=0.7398, margin=0.6805)"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2025-cs2-q64",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "NAT",
+    "marks": 2,
+    "year": 2025,
+    "session": "CS2",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2025 CS2",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.5,
+    "minAnswer": 0.5,
+    "maxAnswer": 0.5,
+    "tolerance": 0,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS2",
+      "setLabel": "Set 2",
+      "section": "CS-2",
+      "officialNumber": 64,
+      "archiveNumber": 54,
+      "archiveId": "GATE-2025-CS-Set2-Q54",
+      "cacheFile": null,
+      "cacheId": null,
+      "officialKeyRaw": "0.5 to 0.5",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.5",
+            "0.5"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2025-paper-CS22025.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf",
+      "paperPath": "documents/2025-paper-CS22025.pdf",
+      "paperSha256": "6ed18668acb46b636ca0badf132d904756e4377a9972e8484a05eaebe9f17ddd",
+      "paperPage": 47,
+      "paperPages": [
+        47
+      ],
+      "contentLocator": "documents/2025-paper-CS22025.pdf#page=47",
+      "keyId": "2025-key-CS2_Keys.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2025_Key/CS2_Keys.pdf",
+      "keyPath": "documents/2025-key-CS2_Keys.pdf",
+      "keySha256": "cd046a9c634aad151adff94bae3addbcb846fb8ab78710e415c684b4b8bb966a",
+      "keyPage": 2,
+      "officialSessionNumber": 2
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "reciprocal_tfidf_strong_candidate",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2025-cs2-q65",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-dist",
+    "type": "NAT",
+    "marks": 2,
+    "year": 2025,
+    "session": "CS2",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2025 CS2",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.75,
+    "minAnswer": 0.7,
+    "maxAnswer": 0.8,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS2",
+      "setLabel": "Set 2",
+      "section": "CS-2",
+      "officialNumber": 65,
+      "archiveNumber": 55,
+      "archiveId": "GATE-2025-CS-Set2-Q55",
+      "cacheFile": null,
+      "cacheId": null,
+      "officialKeyRaw": "0.70 to 0.80",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.70",
+            "0.80"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2025-paper-CS22025.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf",
+      "paperPath": "documents/2025-paper-CS22025.pdf",
+      "paperSha256": "6ed18668acb46b636ca0badf132d904756e4377a9972e8484a05eaebe9f17ddd",
+      "paperPage": 48,
+      "paperPages": [
+        48
+      ],
+      "contentLocator": "documents/2025-paper-CS22025.pdf#page=48",
+      "keyId": "2025-key-CS2_Keys.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2025_Key/CS2_Keys.pdf",
+      "keyPath": "documents/2025-key-CS2_Keys.pdf",
+      "keySha256": "cd046a9c634aad151adff94bae3addbcb846fb8ab78710e415c684b4b8bb966a",
+      "keyPage": 2,
+      "officialSessionNumber": 2
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "reciprocal_tfidf_strong_candidate",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2024-cs1-q14",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "MCQ",
+    "marks": 1,
+    "year": 2024,
+    "session": "CS1",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2024 CS1",
+    "title": null,
+    "statement": null,
+    "options": [
+      {
+        "id": "A",
+        "text": null,
+        "archiveOrderedHash": "3479e430ad06199e87488f9470bae420cff360cb7de614d6ee32faa2a8992726"
+      },
+      {
+        "id": "B",
+        "text": null,
+        "archiveOrderedHash": "f36b3f294b76eecd8d5ca7a02df5d51c20614255df60c624e173b4e88544ae9d"
+      },
+      {
+        "id": "C",
+        "text": null,
+        "archiveOrderedHash": "8f7e2c0adee84e7cd8fc6922b900cddb94b4a042247bb36d33680df9e41b30dc"
+      },
+      {
+        "id": "D",
+        "text": null,
+        "archiveOrderedHash": "c847841c3ff9a77548b6f3b1cce84d2b7baf3daf2f2834c5cf43bf16d1ee5135"
+      }
+    ],
+    "correctAnswer": "B",
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS1",
+      "setLabel": "Set 1",
+      "section": "CS-1",
+      "officialNumber": 14,
+      "archiveNumber": 4,
+      "archiveId": "GATE-2024-CS-Set1-Q4",
+      "cacheFile": null,
+      "cacheId": null,
+      "officialKeyRaw": "B",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "B"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2024-paper-CS124S5.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf",
+      "paperPath": "documents/2024-paper-CS124S5.pdf",
+      "paperSha256": "18cf9ac15c01bdbf9d767c7a402d63234a28ae91c8ec227090ba5a5fdef121dd",
+      "paperPage": 9,
+      "paperPages": [
+        9
+      ],
+      "contentLocator": "documents/2024-paper-CS124S5.pdf#page=9",
+      "keyId": "2024-key-CS1FinalAnswerKey.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2024/CS1FinalAnswerKey.pdf",
+      "keyPath": "documents/2024-key-CS1FinalAnswerKey.pdf",
+      "keySha256": "f713276ef5a4cc59d6c5925ba7e4c72f6f669ab6866956cc45cb8f3e0f5817cf",
+      "keyPage": 1,
+      "officialSessionNumber": 5
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "reciprocal_tfidf_strong_candidate",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": true,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2024-cs1-q27",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "MSQ",
+    "marks": 1,
+    "year": 2024,
+    "session": "CS1",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2024 CS1",
+    "title": null,
+    "statement": null,
+    "options": [
+      {
+        "id": "A",
+        "text": null,
+        "archiveOrderedHash": "e233bd2603491efb34496ae5dd886d52021bf1bc28cc178c75ac246e33660b72"
+      },
+      {
+        "id": "B",
+        "text": null,
+        "archiveOrderedHash": "8521478e6fc026c0abbd8e0a674fcee9966de2ad6a8fba425c4a275b0645445e"
+      },
+      {
+        "id": "C",
+        "text": null,
+        "archiveOrderedHash": "d8271c5c6c312cca3e627e511bfbf9e53fc5f76860b8b33469fcdf8c6d01ee56"
+      },
+      {
+        "id": "D",
+        "text": null,
+        "archiveOrderedHash": "aa823a50f91f5f8d854e108709305748ab4e38379f36ac265b75be512b8cda60"
+      }
+    ],
+    "correctAnswer": [
+      "B",
+      "C"
+    ],
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS1",
+      "setLabel": "Set 1",
+      "section": "CS-1",
+      "officialNumber": 27,
+      "archiveNumber": 17,
+      "archiveId": "GATE-2024-CS-Set1-Q17",
+      "cacheFile": "cache/gate-cse-2024-set-1.json",
+      "cacheId": 1124117,
+      "officialKeyRaw": "B;C",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "B",
+            "C"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2024-paper-CS124S5.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf",
+      "paperPath": "documents/2024-paper-CS124S5.pdf",
+      "paperSha256": "18cf9ac15c01bdbf9d767c7a402d63234a28ae91c8ec227090ba5a5fdef121dd",
+      "paperPage": 18,
+      "paperPages": [
+        18
+      ],
+      "contentLocator": "documents/2024-paper-CS124S5.pdf#page=18",
+      "keyId": "2024-key-CS1FinalAnswerKey.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2024/CS1FinalAnswerKey.pdf",
+      "keyPath": "documents/2024-key-CS1FinalAnswerKey.pdf",
+      "keySha256": "f713276ef5a4cc59d6c5925ba7e4c72f6f669ab6866956cc45cb8f3e0f5817cf",
+      "keyPage": 1,
+      "officialSessionNumber": 5
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": true,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [],
+      "discrepancies": [
+        "resolved_pool_match (cache#Q17, sim=0.6086, margin=0.5319)"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2024-cs1-q63",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "NAT",
+    "marks": 2,
+    "year": 2024,
+    "session": "CS1",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2024 CS1",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.375,
+    "minAnswer": 0.37,
+    "maxAnswer": 0.38,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS1",
+      "setLabel": "Set 1",
+      "section": "CS-1",
+      "officialNumber": 63,
+      "archiveNumber": 53,
+      "archiveId": "GATE-2024-CS-Set1-Q53",
+      "cacheFile": null,
+      "cacheId": null,
+      "officialKeyRaw": "0.370 to 0.380",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.370",
+            "0.380"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2024-paper-CS124S5.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf",
+      "paperPath": "documents/2024-paper-CS124S5.pdf",
+      "paperSha256": "18cf9ac15c01bdbf9d767c7a402d63234a28ae91c8ec227090ba5a5fdef121dd",
+      "paperPage": 35,
+      "paperPages": [
+        35
+      ],
+      "contentLocator": "documents/2024-paper-CS124S5.pdf#page=35",
+      "keyId": "2024-key-CS1FinalAnswerKey.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2024/CS1FinalAnswerKey.pdf",
+      "keyPath": "documents/2024-key-CS1FinalAnswerKey.pdf",
+      "keySha256": "f713276ef5a4cc59d6c5925ba7e4c72f6f669ab6866956cc45cb8f3e0f5817cf",
+      "keyPage": 2,
+      "officialSessionNumber": 5
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "reciprocal_tfidf_strong_candidate",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2024-cs2-q18",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "MCQ",
+    "marks": 1,
+    "year": 2024,
+    "session": "CS2",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2024 CS2",
+    "title": null,
+    "statement": null,
+    "options": [
+      {
+        "id": "A",
+        "text": null,
+        "archiveOrderedHash": "b8ef47a311367d96b8f60cc284f6d2b95488b69fc1513e3b3d64d06caa89d34a"
+      },
+      {
+        "id": "B",
+        "text": null,
+        "archiveOrderedHash": "0dc401b8575bcf766a38fbc715c51bce7b4c002c36bfef6002b9ec48cf354680"
+      },
+      {
+        "id": "C",
+        "text": null,
+        "archiveOrderedHash": "befc3a2e91d309631bc4e1df0913de3a3389eef41722e4f843d7d800c2a8ef57"
+      },
+      {
+        "id": "D",
+        "text": null,
+        "archiveOrderedHash": "81f16fe3ccb02677287adace4b04781bb8f6d52ceecce10610c69035642e0590"
+      }
+    ],
+    "correctAnswer": "B",
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS2",
+      "setLabel": "Set 2",
+      "section": "CS-2",
+      "officialNumber": 18,
+      "archiveNumber": 8,
+      "archiveId": "GATE-2024-CS-Set2-Q8",
+      "cacheFile": null,
+      "cacheId": null,
+      "officialKeyRaw": "B",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "B"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2024-paper-CS224S6.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf",
+      "paperPath": "documents/2024-paper-CS224S6.pdf",
+      "paperSha256": "b5012f2e7da399f4129e9ac5c1713493e3374ba9c9d30d600383dc535b3b5072",
+      "paperPage": 13,
+      "paperPages": [
+        13
+      ],
+      "contentLocator": "documents/2024-paper-CS224S6.pdf#page=13",
+      "keyId": "2024-key-CS2FinalAnswerKey.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2024/CS2FinalAnswerKey.pdf",
+      "keyPath": "documents/2024-key-CS2FinalAnswerKey.pdf",
+      "keySha256": "04ccb9fdda662d4c6674451525c73c5f599fce05ce6010f752a0803b5dad6948",
+      "keyPage": 1,
+      "officialSessionNumber": 6
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "reciprocal_tfidf_strong_candidate",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": true,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2024-cs2-q44",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-rv",
+    "type": "MCQ",
+    "marks": 2,
+    "year": 2024,
+    "session": "CS2",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2024 CS2",
+    "title": null,
+    "statement": null,
+    "options": [
+      {
+        "id": "A",
+        "text": null,
+        "archiveOrderedHash": "ac7f519dfe4a39eb5730788e04999acceefc64aa729155d5a6ea74fb2caec475"
+      },
+      {
+        "id": "B",
+        "text": null,
+        "archiveOrderedHash": "17c56bfc56dbabd97b7c71419782009d75c3301030fabc91d08ba24d7b3b926c"
+      },
+      {
+        "id": "C",
+        "text": null,
+        "archiveOrderedHash": "30ac0d6fa07a2042b1eb099c15338874578b94b621dfd6c343d72c1a40f18e12"
+      },
+      {
+        "id": "D",
+        "text": null,
+        "archiveOrderedHash": "26a8c753601435e9331af52bd58469e9941271210a9e5c757c286d4a92f01d79"
+      }
+    ],
+    "correctAnswer": "D",
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS2",
+      "setLabel": "Set 2",
+      "section": "CS-2",
+      "officialNumber": 44,
+      "archiveNumber": 34,
+      "archiveId": "GATE-2024-CS-Set2-Q34",
+      "cacheFile": null,
+      "cacheId": null,
+      "officialKeyRaw": "D",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "D"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2024-paper-CS224S6.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf",
+      "paperPath": "documents/2024-paper-CS224S6.pdf",
+      "paperSha256": "b5012f2e7da399f4129e9ac5c1713493e3374ba9c9d30d600383dc535b3b5072",
+      "paperPage": 31,
+      "paperPages": [
+        31
+      ],
+      "contentLocator": "documents/2024-paper-CS224S6.pdf#page=31",
+      "keyId": "2024-key-CS2FinalAnswerKey.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2024/CS2FinalAnswerKey.pdf",
+      "keyPath": "documents/2024-key-CS2FinalAnswerKey.pdf",
+      "keySha256": "04ccb9fdda662d4c6674451525c73c5f599fce05ce6010f752a0803b5dad6948",
+      "keyPage": 2,
+      "officialSessionNumber": 6
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "reciprocal_tfidf_strong_candidate",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": true,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2023-cs-q53",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "MSQ",
+    "marks": 2,
+    "year": 2023,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2023 CS",
+    "title": null,
+    "statement": null,
+    "options": [
+      {
+        "id": "A",
+        "text": null,
+        "archiveOrderedHash": "2ad392da8628b4f0d630665b738e063d0e0ee9a255b861db11785069795256f0"
+      },
+      {
+        "id": "B",
+        "text": null,
+        "archiveOrderedHash": "5491a6e7ec93e27b41bc3f42cceb8504d937f33650d069825fe497afe0a7abe1"
+      },
+      {
+        "id": "C",
+        "text": null,
+        "archiveOrderedHash": "5fee5a3cde243f87251fd75bd9718ba115a3d4f29355cba0facc8ca0f6aa1875"
+      },
+      {
+        "id": "D",
+        "text": null,
+        "archiveOrderedHash": "f798a1a3343a57acd998b41fa73dfedfa278d5af035998adfe66ccbe54eaafef"
+      }
+    ],
+    "correctAnswer": [
+      "C",
+      "D"
+    ],
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 53,
+      "archiveNumber": 43,
+      "archiveId": "GATE-2023-CS-Q43",
+      "cacheFile": null,
+      "cacheId": null,
+      "officialKeyRaw": "C, D",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C",
+            "D"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2023-paper-cs_2023.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf",
+      "paperPath": "documents/2023-paper-cs_2023.pdf",
+      "paperSha256": "c2170087597455affd95bf8e667e8a5f92f4ae48248470932ec160adc21e0fc0",
+      "paperPage": 56,
+      "paperPages": [
+        56,
+        57
+      ],
+      "contentLocator": "documents/2023-paper-cs_2023.pdf#page=56",
+      "keyId": "2023-key-CS_ANS_GATE2023.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/CS_ANS_GATE2023.pdf",
+      "keyPath": "documents/2023-key-CS_ANS_GATE2023.pdf",
+      "keySha256": "80fae0c7c43c6ee3c8b467e2187a1ff3d2984b377aa03940b0d143867a18dc60",
+      "keyPage": 2,
+      "officialSessionNumber": 1
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "reciprocal_tfidf_strong_candidate",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": true,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2021-cs1-q28",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-dist",
+    "type": "NAT",
+    "marks": 1,
+    "year": 2021,
+    "session": "CS1",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2021 CS1",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.37,
+    "minAnswer": 0.35,
+    "maxAnswer": 0.39,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS1",
+      "setLabel": "Set 1",
+      "section": "CS",
+      "officialNumber": 28,
+      "sectionQuestionNumber": 18,
+      "archiveNumber": 18,
+      "archiveId": "GATE-2021-CS-Set1-Q18",
+      "cacheFile": "cache/gate-cse-2021-set-1.json",
+      "cacheId": 1121118,
+      "officialKeyRaw": "0.35 to 0.39",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.35",
+            "0.39"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2021-paper-cs_2021.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2021/cs_2021.pdf",
+      "paperPath": "documents/2021-paper-cs_2021.pdf",
+      "paperSha256": "d7c76b951939118d67ba5c8db784db713289997f6ffa65d0056aea65b1a1a0e3",
+      "paperPage": 20,
+      "paperPages": [
+        20
+      ],
+      "contentLocator": "documents/2021-paper-cs_2021.pdf#page=20",
+      "keyId": "2021-key-cs_merged_2021.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/cs_merged_2021.pdf",
+      "keyPath": "documents/2021-key-cs_merged_2021.pdf",
+      "keySha256": "856c52ae348b6b0583fdb1ee3d7664e9d5752bc50068ca6b33d334b2c453edd4",
+      "keyPage": 2,
+      "officialSessionNumber": 5
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "ocr_key_candidate_adapter",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "verify_ocr_key_and_transcribe_scanned_stem"
+      ],
+      "discrepancies": [],
+      "keySource": "ocr_visually_verified",
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9592,
+        "fields": {
+          "qno": 0.9998,
+          "type": 0.9986,
+          "section": 0.9592,
+          "session": 0.9996,
+          "key": 0.9759,
+          "marks": 0.9977,
+          "neg": 0.9733
+        }
+      }
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2021-cs1-q45",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-stats",
+    "type": "MCQ",
+    "marks": 2,
+    "year": 2021,
+    "session": "CS1",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2021 CS1",
+    "title": null,
+    "statement": null,
+    "options": [
+      {
+        "id": "A",
+        "text": null,
+        "archiveOrderedHash": null
+      },
+      {
+        "id": "B",
+        "text": null,
+        "archiveOrderedHash": null
+      },
+      {
+        "id": "C",
+        "text": null,
+        "archiveOrderedHash": null
+      },
+      {
+        "id": "D",
+        "text": null,
+        "archiveOrderedHash": null
+      }
+    ],
+    "correctAnswer": "D",
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS1",
+      "setLabel": "Set 1",
+      "section": "CS",
+      "officialNumber": 45,
+      "sectionQuestionNumber": 35,
+      "archiveNumber": 35,
+      "archiveId": "GATE-2021-CS-Set1-Q35",
+      "cacheFile": "cache/gate-cse-2021-set-1.json",
+      "cacheId": 1121135,
+      "officialKeyRaw": "D",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "D"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2021-paper-cs_2021.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2021/cs_2021.pdf",
+      "paperPath": "documents/2021-paper-cs_2021.pdf",
+      "paperSha256": "d7c76b951939118d67ba5c8db784db713289997f6ffa65d0056aea65b1a1a0e3",
+      "paperPage": 29,
+      "paperPages": [
+        29,
+        30
+      ],
+      "contentLocator": "documents/2021-paper-cs_2021.pdf#page=29",
+      "keyId": "2021-key-cs_merged_2021.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/cs_merged_2021.pdf",
+      "keyPath": "documents/2021-key-cs_merged_2021.pdf",
+      "keySha256": "856c52ae348b6b0583fdb1ee3d7664e9d5752bc50068ca6b33d334b2c453edd4",
+      "keyPage": 3,
+      "officialSessionNumber": 5
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "ocr_key_candidate_adapter",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": true,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "verify_ocr_key_and_transcribe_scanned_stem"
+      ],
+      "discrepancies": [],
+      "keySource": "ocr_visually_verified",
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9795,
+        "fields": {
+          "qno": 0.9992,
+          "type": 0.9795,
+          "section": 0.9819,
+          "session": 0.9989,
+          "key": 0.9939,
+          "marks": 0.9995,
+          "neg": 0.9974
+        }
+      }
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2021-cs1-q64",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "NAT",
+    "marks": 2,
+    "year": 2021,
+    "session": "CS1",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2021 CS1",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.04,
+    "minAnswer": 0.04,
+    "maxAnswer": 0.04,
+    "tolerance": 0,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS1",
+      "setLabel": "Set 1",
+      "section": "CS",
+      "officialNumber": 64,
+      "sectionQuestionNumber": 54,
+      "archiveNumber": 54,
+      "archiveId": "GATE-2021-CS-Set1-Q54",
+      "cacheFile": "cache/gate-cse-2021-set-1.json",
+      "cacheId": 1121154,
+      "officialKeyRaw": "0.04 to 0.04",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.04",
+            "0.04"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2021-paper-cs_2021.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2021/cs_2021.pdf",
+      "paperPath": "documents/2021-paper-cs_2021.pdf",
+      "paperSha256": "d7c76b951939118d67ba5c8db784db713289997f6ffa65d0056aea65b1a1a0e3",
+      "paperPage": 41,
+      "paperPages": [
+        41
+      ],
+      "contentLocator": "documents/2021-paper-cs_2021.pdf#page=41",
+      "keyId": "2021-key-cs_merged_2021.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/cs_merged_2021.pdf",
+      "keyPath": "documents/2021-key-cs_merged_2021.pdf",
+      "keySha256": "856c52ae348b6b0583fdb1ee3d7664e9d5752bc50068ca6b33d334b2c453edd4",
+      "keyPage": 3,
+      "officialSessionNumber": 5
+    },
+    "assets": {
+      "hasRasterDiagram": true,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": true,
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20211/q54.jpg"
+      ]
+    },
+    "verification": {
+      "status": "quarantined",
+      "formatAdapter": "ocr_key_candidate_adapter",
+      "quarantined": true,
+      "quarantineReasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "extraction_required",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "verify_ocr_key_and_transcribe_scanned_stem"
+      ],
+      "discrepancies": [],
+      "keySource": "ocr_visually_verified",
+      "ocrConfidence": {
+        "minFieldConfidence": 0.6899,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9992,
+          "section": 0.9828,
+          "session": 0.9997,
+          "key": 0.977,
+          "marks": 0.988,
+          "neg": 0.6899
+        }
+      }
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2021-cs2-q32",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-dist",
+    "type": "NAT",
+    "marks": 1,
+    "year": 2021,
+    "session": "CS2",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2021 CS2",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 15.5,
+    "minAnswer": 15.0,
+    "maxAnswer": 16.0,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS2",
+      "setLabel": "Set 2",
+      "section": "CS",
+      "officialNumber": 32,
+      "sectionQuestionNumber": 22,
+      "archiveNumber": 22,
+      "archiveId": "GATE-2021-CS-Set2-Q22",
+      "cacheFile": "cache/gate-cse-2021-set-2.json",
+      "cacheId": 1121222,
+      "officialKeyRaw": "15.00 to 16.00",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "15.00",
+            "16.00"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2021-paper-cs_2021.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2021/cs_2021.pdf",
+      "paperPath": "documents/2021-paper-cs_2021.pdf",
+      "paperSha256": "d7c76b951939118d67ba5c8db784db713289997f6ffa65d0056aea65b1a1a0e3",
+      "paperPage": 65,
+      "paperPages": [
+        65
+      ],
+      "contentLocator": "documents/2021-paper-cs_2021.pdf#page=65",
+      "keyId": "2021-key-cs_merged_2021.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/cs_merged_2021.pdf",
+      "keyPath": "documents/2021-key-cs_merged_2021.pdf",
+      "keySha256": "856c52ae348b6b0583fdb1ee3d7664e9d5752bc50068ca6b33d334b2c453edd4",
+      "keyPage": 5,
+      "officialSessionNumber": 6
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "ocr_key_candidate_adapter",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "verify_ocr_key_and_transcribe_scanned_stem"
+      ],
+      "discrepancies": [],
+      "keySource": "ocr_visually_verified",
+      "ocrConfidence": {
+        "minFieldConfidence": 0.7154,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9994,
+          "section": 0.9778,
+          "session": 0.9993,
+          "key": 0.9972,
+          "marks": 1.0,
+          "neg": 0.7154
+        }
+      }
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2021-cs2-q39",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-rv",
+    "type": "MCQ",
+    "marks": 2,
+    "year": 2021,
+    "session": "CS2",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2021 CS2",
+    "title": null,
+    "statement": null,
+    "options": [
+      {
+        "id": "A",
+        "text": null,
+        "archiveOrderedHash": null
+      },
+      {
+        "id": "B",
+        "text": null,
+        "archiveOrderedHash": null
+      },
+      {
+        "id": "C",
+        "text": null,
+        "archiveOrderedHash": null
+      },
+      {
+        "id": "D",
+        "text": null,
+        "archiveOrderedHash": null
+      }
+    ],
+    "correctAnswer": "D",
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS2",
+      "setLabel": "Set 2",
+      "section": "CS",
+      "officialNumber": 39,
+      "sectionQuestionNumber": 29,
+      "archiveNumber": 29,
+      "archiveId": "GATE-2021-CS-Set2-Q29",
+      "cacheFile": "cache/gate-cse-2021-set-2.json",
+      "cacheId": 1121229,
+      "officialKeyRaw": "D",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "D"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2021-paper-cs_2021.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2021/cs_2021.pdf",
+      "paperPath": "documents/2021-paper-cs_2021.pdf",
+      "paperSha256": "d7c76b951939118d67ba5c8db784db713289997f6ffa65d0056aea65b1a1a0e3",
+      "paperPage": 70,
+      "paperPages": [
+        70,
+        71
+      ],
+      "contentLocator": "documents/2021-paper-cs_2021.pdf#page=70",
+      "keyId": "2021-key-cs_merged_2021.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/cs_merged_2021.pdf",
+      "keyPath": "documents/2021-key-cs_merged_2021.pdf",
+      "keySha256": "856c52ae348b6b0583fdb1ee3d7664e9d5752bc50068ca6b33d334b2c453edd4",
+      "keyPage": 5,
+      "officialSessionNumber": 6
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "ocr_key_candidate_adapter",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": true,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "verify_ocr_key_and_transcribe_scanned_stem"
+      ],
+      "discrepancies": [],
+      "keySource": "ocr_visually_verified",
+      "ocrConfidence": {
+        "minFieldConfidence": 0.8796,
+        "fields": {
+          "qno": 0.9999,
+          "type": 0.9932,
+          "section": 0.8796,
+          "session": 0.9994,
+          "key": 0.9981,
+          "marks": 0.9894,
+          "neg": 0.9997
+        }
+      }
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2021-cs2-q43",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "MCQ",
+    "marks": 2,
+    "year": 2021,
+    "session": "CS2",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2021 CS2",
+    "title": null,
+    "statement": null,
+    "options": [
+      {
+        "id": "A",
+        "text": null,
+        "archiveOrderedHash": null
+      },
+      {
+        "id": "B",
+        "text": null,
+        "archiveOrderedHash": null
+      },
+      {
+        "id": "C",
+        "text": null,
+        "archiveOrderedHash": null
+      },
+      {
+        "id": "D",
+        "text": null,
+        "archiveOrderedHash": null
+      }
+    ],
+    "correctAnswer": "A",
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS2",
+      "setLabel": "Set 2",
+      "section": "CS",
+      "officialNumber": 43,
+      "sectionQuestionNumber": 33,
+      "archiveNumber": 33,
+      "archiveId": "GATE-2021-CS-Set2-Q33",
+      "cacheFile": "cache/gate-cse-2021-set-2.json",
+      "cacheId": 1121233,
+      "officialKeyRaw": "A",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "A"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2021-paper-cs_2021.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2021/cs_2021.pdf",
+      "paperPath": "documents/2021-paper-cs_2021.pdf",
+      "paperSha256": "d7c76b951939118d67ba5c8db784db713289997f6ffa65d0056aea65b1a1a0e3",
+      "paperPage": 73,
+      "paperPages": [
+        73,
+        74
+      ],
+      "contentLocator": "documents/2021-paper-cs_2021.pdf#page=73",
+      "keyId": "2021-key-cs_merged_2021.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/cs_merged_2021.pdf",
+      "keyPath": "documents/2021-key-cs_merged_2021.pdf",
+      "keySha256": "856c52ae348b6b0583fdb1ee3d7664e9d5752bc50068ca6b33d334b2c453edd4",
+      "keyPage": 5,
+      "officialSessionNumber": 6
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "ocr_key_candidate_adapter",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": true,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "verify_ocr_key_and_transcribe_scanned_stem"
+      ],
+      "discrepancies": [],
+      "keySource": "ocr_visually_verified",
+      "ocrConfidence": {
+        "minFieldConfidence": 0.8105,
+        "fields": {
+          "qno": 0.9997,
+          "type": 0.9861,
+          "section": 0.8105,
+          "session": 0.9997,
+          "key": 0.9978,
+          "marks": 0.9816,
+          "neg": 0.9996
+        }
+      }
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2020-cs-q27",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "NAT",
+    "marks": 1,
+    "year": 2020,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2020 CS",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.125,
+    "minAnswer": 0.125,
+    "maxAnswer": 0.125,
+    "tolerance": 0,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 27,
+      "sectionQuestionNumber": 17,
+      "archiveNumber": 17,
+      "archiveId": "GATE-2020-CS-Q17",
+      "cacheFile": "cache/gate-cse-2020.json",
+      "cacheId": 1120117,
+      "officialKeyRaw": "0.125 to 0.125",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.125",
+            "0.125"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2020-paper-cs_2020.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+      "paperPath": "documents/2020-paper-cs_2020.pdf",
+      "paperSha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+      "paperPage": 8,
+      "paperPages": [
+        8
+      ],
+      "contentLocator": "documents/2020-paper-cs_2020.pdf#page=8",
+      "keyId": "2020-paper-cs_2020.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+      "keyPath": "documents/2020-paper-cs_2020.pdf",
+      "keySha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+      "keyPage": 17,
+      "officialSessionNumber": 6
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 1,
+      "rasterImageNames": [
+        "p8:xref125"
+      ],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "embedded_section_scoped_ocr_stems",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_reciprocal_tfidf",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "raster_text_strips_no_diagram"
+      ],
+      "discrepancies": [],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2020-cs-q55",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "NAT",
+    "marks": 2,
+    "year": 2020,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2020 CS",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.5,
+    "minAnswer": 0.5,
+    "maxAnswer": 0.5,
+    "tolerance": 0,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 55,
+      "sectionQuestionNumber": 45,
+      "archiveNumber": 45,
+      "archiveId": "GATE-2020-CS-Q45",
+      "cacheFile": "cache/gate-cse-2020.json",
+      "cacheId": 1120145,
+      "officialKeyRaw": "0.5 to 0.5",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.5",
+            "0.5"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2020-paper-cs_2020.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+      "paperPath": "documents/2020-paper-cs_2020.pdf",
+      "paperSha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+      "paperPage": 14,
+      "paperPages": [
+        14
+      ],
+      "contentLocator": "documents/2020-paper-cs_2020.pdf#page=14",
+      "keyId": "2020-paper-cs_2020.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2020/cs_2020.pdf",
+      "keyPath": "documents/2020-paper-cs_2020.pdf",
+      "keySha256": "4fb52131a7579e742e38f3c8e4c14c69b9d5d883b996490d197503eec5315be6",
+      "keyPage": 18,
+      "officialSessionNumber": 6
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 1,
+      "rasterImageNames": [
+        "p14:xref229"
+      ],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "embedded_section_scoped_ocr_stems",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_reciprocal_tfidf",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "raster_text_strips_no_diagram"
+      ],
+      "discrepancies": [],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2019-cs-q32",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "NAT",
+    "marks": 1,
+    "year": 2019,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2019 CS",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.503,
+    "minAnswer": 0.502,
+    "maxAnswer": 0.504,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 32,
+      "sectionQuestionNumber": 22,
+      "archiveNumber": 22,
+      "archiveId": "GATE-2019-CS-Q22",
+      "cacheFile": "cache/gate-cse-2019.json",
+      "cacheId": 1119122,
+      "officialKeyRaw": "0.502 to 0.504",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.502",
+            "0.504"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2019-paper-cs_2019.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperPath": "documents/2019-paper-cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "paperPage": 8,
+      "paperPages": [
+        8
+      ],
+      "contentLocator": "documents/2019-paper-cs_2019.pdf#page=8",
+      "keyId": "2019-paper-cs_2019.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "keyPath": "documents/2019-paper-cs_2019.pdf",
+      "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "keyPage": 18,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "ocr_key_candidate_adapter",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "verify_ocr_key_and_transcribe_scanned_stem"
+      ],
+      "discrepancies": [],
+      "keySource": "ocr_visually_verified",
+      "ocrConfidence": {
+        "minFieldConfidence": 0.7965,
+        "fields": {
+          "qno": 1.0,
+          "type": 0.9987,
+          "section": 0.7965,
+          "key": 0.9841,
+          "marks": 0.9985
+        }
+      }
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2019-cs-q57",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-dist",
+    "type": "NAT",
+    "marks": 2,
+    "year": 2019,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2019 CS",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.8,
+    "minAnswer": 0.8,
+    "maxAnswer": 0.8,
+    "tolerance": 0,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 57,
+      "sectionQuestionNumber": 47,
+      "archiveNumber": 47,
+      "archiveId": "GATE-2019-CS-Q47",
+      "cacheFile": "cache/gate-cse-2019.json",
+      "cacheId": 1119147,
+      "officialKeyRaw": "0.8 to 0.8",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.8",
+            "0.8"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2019-paper-cs_2019.pdf",
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperPath": "documents/2019-paper-cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "paperPage": 14,
+      "paperPages": [
+        14
+      ],
+      "contentLocator": "documents/2019-paper-cs_2019.pdf#page=14",
+      "keyId": "2019-paper-cs_2019.pdf",
+      "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "keyPath": "documents/2019-paper-cs_2019.pdf",
+      "keySha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "keyPage": 19,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "ocr_key_candidate_adapter",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "verify_ocr_key_and_transcribe_scanned_stem"
+      ],
+      "discrepancies": [],
+      "keySource": "ocr_visually_verified",
+      "ocrConfidence": {
+        "minFieldConfidence": 0.9734,
+        "fields": {
+          "qno": 1.0,
+          "type": 0.9995,
+          "section": 0.9734,
+          "key": 0.9984,
+          "marks": 0.984
+        }
+      }
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2018-cs-q25",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "NAT",
+    "marks": 1,
+    "year": 2018,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2018 CS",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.0225,
+    "minAnswer": 0.021,
+    "maxAnswer": 0.024,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 25,
+      "sectionQuestionNumber": 15,
+      "archiveNumber": 15,
+      "archiveId": "GATE-2018-CS-Q15",
+      "cacheFile": "cache/gate-cse-2018.json",
+      "cacheId": 1118115,
+      "officialKeyRaw": "0.021 to 0.024",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.021",
+            "0.024"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2018-paper-CS2018.pdf",
+      "paperUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "paperPath": "documents/2018-paper-CS2018.pdf",
+      "paperSha256": "971ed8ef730e66e382b416a77e8b5123e8345fa27ab53c3371122077e9c49926",
+      "paperPage": 8,
+      "paperPages": [
+        8
+      ],
+      "contentLocator": "documents/2018-paper-CS2018.pdf#page=8",
+      "keyId": "2018-paper-CS2018.pdf",
+      "keyUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "keyPath": "documents/2018-paper-CS2018.pdf",
+      "keySha256": "971ed8ef730e66e382b416a77e8b5123e8345fa27ab53c3371122077e9c49926",
+      "keyPage": 25,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "embedded_section_scoped",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "individual_cache_reciprocal_tfidf",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2018-cs-q54",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "NAT",
+    "marks": 2,
+    "year": 2018,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2018 CS",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.61,
+    "minAnswer": 0.6,
+    "maxAnswer": 0.62,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 54,
+      "sectionQuestionNumber": 44,
+      "archiveNumber": 44,
+      "archiveId": "GATE-2018-CS-Q44",
+      "cacheFile": "cache/gate-cse-2018.json",
+      "cacheId": 1118144,
+      "officialKeyRaw": "0.60 to 0.62",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.60",
+            "0.62"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2018-paper-CS2018.pdf",
+      "paperUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "paperPath": "documents/2018-paper-CS2018.pdf",
+      "paperSha256": "971ed8ef730e66e382b416a77e8b5123e8345fa27ab53c3371122077e9c49926",
+      "paperPage": 19,
+      "paperPages": [
+        19
+      ],
+      "contentLocator": "documents/2018-paper-CS2018.pdf#page=19",
+      "keyId": "2018-paper-CS2018.pdf",
+      "keyUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "keyPath": "documents/2018-paper-CS2018.pdf",
+      "keySha256": "971ed8ef730e66e382b416a77e8b5123e8345fa27ab53c3371122077e9c49926",
+      "keyPage": 26,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/2018/q44.jpg"
+      ]
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "embedded_section_scoped",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "individual_cache_reciprocal_tfidf",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2017-cs1-q19",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-stats",
+    "type": "NAT",
+    "marks": 1,
+    "year": 2017,
+    "session": "CS1",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2017 CS1",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.0,
+    "minAnswer": 0.0,
+    "maxAnswer": 0.0,
+    "tolerance": 0,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS1",
+      "setLabel": "Set 1",
+      "section": "CS-1",
+      "officialNumber": 19,
+      "sectionQuestionNumber": null,
+      "archiveNumber": 19,
+      "archiveId": "GATE-2017-CS-Set1-Q19",
+      "cacheFile": "cache/gate-cse-2017-set-1.json",
+      "cacheId": 1117119,
+      "officialKeyRaw": "0.0 to 0.0",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.0",
+            "0.0"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2017-paper-CS1.pdf",
+      "paperUrl": "https://web.archive.org/web/20170712112248id_/http://www.gate.iitg.ac.in:80/2017questions/CS1.pdf",
+      "paperPath": "documents/2017-paper-CS1.pdf",
+      "paperSha256": "8ea4127fc760858fed77772a612f2c23d339c8f3dd58a660bf335a53682891f6",
+      "paperPage": 10,
+      "paperPages": [
+        10
+      ],
+      "contentLocator": "documents/2017-paper-CS1.pdf#page=10",
+      "keyId": "2017-key-Set1-CS1.pdf",
+      "keyUrl": "https://web.archive.org/web/20170712112242id_/http://www.gate.iitg.ac.in:80/2017answers/CS1.pdf",
+      "keyPath": "documents/2017-key-Set1-CS1.pdf",
+      "keySha256": "e5d87261f31dd205df4073fe9de172da5755765995607e7f032152a35c66a67e",
+      "keyPage": 1,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "separate_continuous",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.039, margin=0.001, reciprocal=False)"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2017-cs2-q26",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "MCQ",
+    "marks": 2,
+    "year": 2017,
+    "session": "CS2",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2017 CS2",
+    "title": null,
+    "statement": null,
+    "options": [
+      {
+        "id": "A",
+        "text": null,
+        "archiveOrderedHash": null
+      },
+      {
+        "id": "B",
+        "text": null,
+        "archiveOrderedHash": null
+      },
+      {
+        "id": "C",
+        "text": null,
+        "archiveOrderedHash": null
+      },
+      {
+        "id": "D",
+        "text": null,
+        "archiveOrderedHash": null
+      }
+    ],
+    "correctAnswer": "A",
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS2",
+      "setLabel": "Set 2",
+      "section": "CS-2",
+      "officialNumber": 26,
+      "sectionQuestionNumber": null,
+      "archiveNumber": 26,
+      "archiveId": "GATE-2017-CS-Set2-Q26",
+      "cacheFile": "cache/gate-cse-2017-set-2.json",
+      "cacheId": 1117226,
+      "officialKeyRaw": "A",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "A"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2017-paper-CS2-2017.pdf",
+      "paperUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "paperPath": "documents/2017-paper-CS2-2017.pdf",
+      "paperSha256": "d9d7df696d326acc8344e94e3a9577cf792ca120579eb5dc5e7e337124a7c390",
+      "paperPage": 10,
+      "paperPages": [
+        10
+      ],
+      "contentLocator": "documents/2017-paper-CS2-2017.pdf#page=10",
+      "keyId": "2017-key-Set2-CS2.pdf",
+      "keyUrl": "https://web.archive.org/web/20170709083153id_/http://www.gate.iitg.ac.in:80/2017answers/CS2.pdf",
+      "keyPath": "documents/2017-key-Set2-CS2.pdf",
+      "keySha256": "5853f7ade0bff6021a359c23ae9f74c6d37bf90c0d366be68e0a651d80b93aa1",
+      "keyPage": 1,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "separate_continuous",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": true,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2017-cs2-q31",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-rv",
+    "type": "MCQ",
+    "marks": 2,
+    "year": 2017,
+    "session": "CS2",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2017 CS2",
+    "title": null,
+    "statement": null,
+    "options": [
+      {
+        "id": "A",
+        "text": null,
+        "archiveOrderedHash": null
+      },
+      {
+        "id": "B",
+        "text": null,
+        "archiveOrderedHash": null
+      },
+      {
+        "id": "C",
+        "text": null,
+        "archiveOrderedHash": null
+      },
+      {
+        "id": "D",
+        "text": null,
+        "archiveOrderedHash": null
+      }
+    ],
+    "correctAnswer": "B",
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS2",
+      "setLabel": "Set 2",
+      "section": "CS-2",
+      "officialNumber": 31,
+      "sectionQuestionNumber": null,
+      "archiveNumber": 31,
+      "archiveId": "GATE-2017-CS-Set2-Q31",
+      "cacheFile": "cache/gate-cse-2017-set-2.json",
+      "cacheId": 1117231,
+      "officialKeyRaw": "B",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "B"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2017-paper-CS2-2017.pdf",
+      "paperUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "paperPath": "documents/2017-paper-CS2-2017.pdf",
+      "paperSha256": "d9d7df696d326acc8344e94e3a9577cf792ca120579eb5dc5e7e337124a7c390",
+      "paperPage": 12,
+      "paperPages": [
+        12
+      ],
+      "contentLocator": "documents/2017-paper-CS2-2017.pdf#page=12",
+      "keyId": "2017-key-Set2-CS2.pdf",
+      "keyUrl": "https://web.archive.org/web/20170709083153id_/http://www.gate.iitg.ac.in:80/2017answers/CS2.pdf",
+      "keyPath": "documents/2017-key-Set2-CS2.pdf",
+      "keySha256": "5853f7ade0bff6021a359c23ae9f74c6d37bf90c0d366be68e0a651d80b93aa1",
+      "keyPage": 1,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "separate_continuous",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": true,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.054, margin=0.02, reciprocal=False)"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2017-cs2-q48",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-dist",
+    "type": "NAT",
+    "marks": 2,
+    "year": 2017,
+    "session": "CS2",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2017 CS2",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 54.0,
+    "minAnswer": 54.0,
+    "maxAnswer": 54.0,
+    "tolerance": 0,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS2",
+      "setLabel": "Set 2",
+      "section": "CS-2",
+      "officialNumber": 48,
+      "sectionQuestionNumber": null,
+      "archiveNumber": 48,
+      "archiveId": "GATE-2017-CS-Set2-Q48",
+      "cacheFile": "cache/gate-cse-2017-set-2.json",
+      "cacheId": 1117248,
+      "officialKeyRaw": "54.0 to 54.0",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "54.0",
+            "54.0"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2017-paper-CS2-2017.pdf",
+      "paperUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "paperPath": "documents/2017-paper-CS2-2017.pdf",
+      "paperSha256": "d9d7df696d326acc8344e94e3a9577cf792ca120579eb5dc5e7e337124a7c390",
+      "paperPage": 20,
+      "paperPages": [
+        20
+      ],
+      "contentLocator": "documents/2017-paper-CS2-2017.pdf#page=20",
+      "keyId": "2017-key-Set2-CS2.pdf",
+      "keyUrl": "https://web.archive.org/web/20170709083153id_/http://www.gate.iitg.ac.in:80/2017answers/CS2.pdf",
+      "keyPath": "documents/2017-key-Set2-CS2.pdf",
+      "keySha256": "5853f7ade0bff6021a359c23ae9f74c6d37bf90c0d366be68e0a651d80b93aa1",
+      "keyPage": 2,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "separate_continuous",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [],
+      "discrepancies": [
+        "cache_tfidf_below_threshold (sim=0.057, margin=0.021, reciprocal=False)"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2016-cs1-q14",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-rv",
+    "type": "NAT",
+    "marks": 1,
+    "year": 2016,
+    "session": "CS1",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2016 CS1",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.5,
+    "minAnswer": 0.5,
+    "maxAnswer": 0.5,
+    "tolerance": 0,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS1",
+      "setLabel": "Set 1",
+      "section": "CS-1",
+      "officialNumber": 14,
+      "sectionQuestionNumber": 4,
+      "archiveNumber": 4,
+      "archiveId": "GATE-2016-CS-Set1-Q4",
+      "cacheFile": "cache/gate-cse-2016-set-1.json",
+      "cacheId": 1116104,
+      "officialKeyRaw": "0.5 : 0.5",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.5",
+            "0.5"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2016-paper-CS2016.pdf",
+      "paperUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "paperPath": "documents/2016-paper-CS2016.pdf",
+      "paperSha256": "979f307a3cebf1abf5fe8938e93d81a434ccb82bc9e34879d2b508b4e2addef2",
+      "paperPage": 4,
+      "paperPages": [
+        4
+      ],
+      "contentLocator": "documents/2016-paper-CS2016.pdf#page=4",
+      "keyId": "2016-key-Set1-CS-1_AnsKey.pdf",
+      "keyUrl": "https://web.archive.org/web/20170809201103id_/http://www.gate.iisc.ac.in:80/GATE2016_ans_keys_final/CS-1_AnsKey.pdf",
+      "keyPath": "documents/2016-key-Set1-CS-1_AnsKey.pdf",
+      "keySha256": "f03004d37893d97530a4607d2880fdb3c8d8f6dca6f86a16a204db1d34e59058",
+      "keyPage": 1,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "embedded_section_scoped",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "individual_cache_reciprocal_tfidf",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2016-cs1-q39",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "NAT",
+    "marks": 2,
+    "year": 2016,
+    "session": "CS1",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2016 CS1",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.335,
+    "minAnswer": 0.33,
+    "maxAnswer": 0.34,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS1",
+      "setLabel": "Set 1",
+      "section": "CS-1",
+      "officialNumber": 39,
+      "sectionQuestionNumber": 29,
+      "archiveNumber": 29,
+      "archiveId": "GATE-2016-CS-Set1-Q29",
+      "cacheFile": "cache/gate-cse-2016-set-1.json",
+      "cacheId": 1116129,
+      "officialKeyRaw": "0.33 : 0.34",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.33",
+            "0.34"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2016-paper-CS2016.pdf",
+      "paperUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "paperPath": "documents/2016-paper-CS2016.pdf",
+      "paperSha256": "979f307a3cebf1abf5fe8938e93d81a434ccb82bc9e34879d2b508b4e2addef2",
+      "paperPage": 12,
+      "paperPages": [
+        12
+      ],
+      "contentLocator": "documents/2016-paper-CS2016.pdf#page=12",
+      "keyId": "2016-key-Set1-CS-1_AnsKey.pdf",
+      "keyUrl": "https://web.archive.org/web/20170809201103id_/http://www.gate.iisc.ac.in:80/GATE2016_ans_keys_final/CS-1_AnsKey.pdf",
+      "keyPath": "documents/2016-key-Set1-CS-1_AnsKey.pdf",
+      "keySha256": "f03004d37893d97530a4607d2880fdb3c8d8f6dca6f86a16a204db1d34e59058",
+      "keyPage": 1,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "embedded_section_scoped",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "individual_cache_reciprocal_tfidf",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2016-cs2-q15",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "NAT",
+    "marks": 1,
+    "year": 2016,
+    "session": "CS2",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2016 CS2",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.55,
+    "minAnswer": 0.55,
+    "maxAnswer": 0.55,
+    "tolerance": 0,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS2",
+      "setLabel": "Set 2",
+      "section": "CS-2",
+      "officialNumber": 15,
+      "sectionQuestionNumber": 5,
+      "archiveNumber": 5,
+      "archiveId": "GATE-2016-CS-Set2-Q5",
+      "cacheFile": "cache/gate-cse-2016-set-2.json",
+      "cacheId": 1116205,
+      "officialKeyRaw": "0.55 : 0.55",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.55",
+            "0.55"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2016-paper-CS2016.pdf",
+      "paperUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "paperPath": "documents/2016-paper-CS2016.pdf",
+      "paperSha256": "979f307a3cebf1abf5fe8938e93d81a434ccb82bc9e34879d2b508b4e2addef2",
+      "paperPage": 27,
+      "paperPages": [
+        27
+      ],
+      "contentLocator": "documents/2016-paper-CS2016.pdf#page=27",
+      "keyId": "2016-key-Set2-CS-2_AnsKey.pdf",
+      "keyUrl": "https://web.archive.org/web/20170809143304id_/http://www.gate.iisc.ac.in:80/GATE2016_ans_keys_final/CS-2_AnsKey.pdf",
+      "keyPath": "documents/2016-key-Set2-CS-2_AnsKey.pdf",
+      "keySha256": "8a7d72fe5ec2bee31a39e437a915c71f6b681765795708d8c063f73924565a86",
+      "keyPage": 1,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "embedded_section_scoped",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "individual_cache_reciprocal_tfidf",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2015-cs2-q59",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "NAT",
+    "marks": 2,
+    "year": 2015,
+    "session": "CS2",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2015 CS2",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.95,
+    "minAnswer": 0.95,
+    "maxAnswer": 0.95,
+    "tolerance": 0,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS2",
+      "setLabel": "Set 2",
+      "section": "CS",
+      "officialNumber": 59,
+      "sectionQuestionNumber": 49,
+      "archiveNumber": 49,
+      "archiveId": "GATE-2015-CS-Set2-Q49",
+      "cacheFile": "cache/gate-cse-2015-set-2.json",
+      "cacheId": 1115249,
+      "officialKeyRaw": "0.95",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.95",
+            "0.95"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2015-paper-CS2015.pdf",
+      "paperUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "paperPath": "documents/2015-paper-CS2015.pdf",
+      "paperSha256": "1e282618680e247cba75fb368db530ea03560341e463b0a77098d60316e9bfc8",
+      "paperPage": 49,
+      "paperPages": [
+        49
+      ],
+      "contentLocator": "documents/2015-paper-CS2015.pdf#page=49",
+      "keyId": "2015-paper-CS2015.pdf",
+      "keyUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "keyPath": "documents/2015-paper-CS2015.pdf",
+      "keySha256": "1e282618680e247cba75fb368db530ea03560341e463b0a77098d60316e9bfc8",
+      "keyPage": 49,
+      "officialSessionNumber": 6
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 1,
+      "rasterImageNames": [
+        "p49:stem_strip"
+      ],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "mixed_2015_inline_green_tick",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "raster_stem_image_extraction_required"
+      ],
+      "discrepancies": [],
+      "keySource": "official_text_and_green_tick_pixel"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2015-cs3-q61",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-rv",
+    "type": "NAT",
+    "marks": 2,
+    "year": 2015,
+    "session": "CS3",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2015 CS3",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.75,
+    "minAnswer": 0.75,
+    "maxAnswer": 0.75,
+    "tolerance": 0,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS3",
+      "setLabel": "Set 3",
+      "section": "CS",
+      "officialNumber": 61,
+      "sectionQuestionNumber": 51,
+      "archiveNumber": 51,
+      "archiveId": "GATE-2015-CS-Set3-Q51",
+      "cacheFile": "cache/gate-cse-2015-set-3.json",
+      "cacheId": 1115351,
+      "officialKeyRaw": "0.75",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.75",
+            "0.75"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2015-paper-CS2015.pdf",
+      "paperUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "paperPath": "documents/2015-paper-CS2015.pdf",
+      "paperSha256": "1e282618680e247cba75fb368db530ea03560341e463b0a77098d60316e9bfc8",
+      "paperPage": 77,
+      "paperPages": [
+        77
+      ],
+      "contentLocator": "documents/2015-paper-CS2015.pdf#page=77",
+      "keyId": "2015-paper-CS2015.pdf",
+      "keyUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "keyPath": "documents/2015-paper-CS2015.pdf",
+      "keySha256": "1e282618680e247cba75fb368db530ea03560341e463b0a77098d60316e9bfc8",
+      "keyPage": 77,
+      "officialSessionNumber": 7
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 1,
+      "rasterImageNames": [
+        "p77:stem_strip"
+      ],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "mixed_2015_inline_green_tick",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "raster_stem_image_extraction_required"
+      ],
+      "discrepancies": [],
+      "keySource": "official_text_and_green_tick_pixel"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2014-cs1-q12",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-dist",
+    "type": "NAT",
+    "marks": 1,
+    "year": 2014,
+    "session": "CS1",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2014 CS1",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.255,
+    "minAnswer": 0.24,
+    "maxAnswer": 0.27,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS1",
+      "setLabel": "Set 1",
+      "section": "CS",
+      "officialNumber": 12,
+      "sectionQuestionNumber": 2,
+      "archiveNumber": 2,
+      "archiveId": "GATE-2014-CS-Set1-Q2",
+      "cacheFile": "cache/gate-cse-2014-set-1.json",
+      "cacheId": 1114102,
+      "officialKeyRaw": "0.24 to 0.27",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.24",
+            "0.27"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2014-paper-cs_2014.pdf",
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/cs_2014.pdf",
+      "paperPath": "documents/2014-paper-cs_2014.pdf",
+      "paperSha256": "ffff763b2bde2242dfb7bac952947e2fee791ce99c23642907e76cd6b22641c9",
+      "paperPage": 8,
+      "paperPages": [
+        8
+      ],
+      "contentLocator": "documents/2014-paper-cs_2014.pdf#page=8",
+      "keyId": "2014-key-CS01_2014.pdf",
+      "keyUrl": "https://web.archive.org/web/20181024022845id_/http://gate.iitk.ac.in:80/GATE2015/docs/KEYS2014/CS01_2014.pdf",
+      "keyPath": "documents/2014-key-CS01_2014.pdf",
+      "keySha256": "4ee56f8fb5d896efed15be67a53ce82841ba7f7663d4d1ae3cd432b13369cbfe",
+      "keyPage": 1,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "embedded_section_scoped",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "individual_cache_reciprocal_tfidf",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2014-cs1-q58",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "NAT",
+    "marks": 2,
+    "year": 2014,
+    "session": "CS1",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2014 CS1",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 10,
+    "minAnswer": 10,
+    "maxAnswer": 10,
+    "tolerance": 0,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS1",
+      "setLabel": "Set 1",
+      "section": "CS",
+      "officialNumber": 58,
+      "sectionQuestionNumber": 48,
+      "archiveNumber": 48,
+      "archiveId": "GATE-2014-CS-Set1-Q48",
+      "cacheFile": "cache/gate-cse-2014-set-1.json",
+      "cacheId": 1114148,
+      "officialKeyRaw": "10 to 10",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "10",
+            "10"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2014-paper-cs_2014.pdf",
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/cs_2014.pdf",
+      "paperPath": "documents/2014-paper-cs_2014.pdf",
+      "paperSha256": "ffff763b2bde2242dfb7bac952947e2fee791ce99c23642907e76cd6b22641c9",
+      "paperPage": 19,
+      "paperPages": [
+        19
+      ],
+      "contentLocator": "documents/2014-paper-cs_2014.pdf#page=19",
+      "keyId": "2014-key-CS01_2014.pdf",
+      "keyUrl": "https://web.archive.org/web/20181024022845id_/http://gate.iitk.ac.in:80/GATE2015/docs/KEYS2014/CS01_2014.pdf",
+      "keyPath": "documents/2014-key-CS01_2014.pdf",
+      "keySha256": "4ee56f8fb5d896efed15be67a53ce82841ba7f7663d4d1ae3cd432b13369cbfe",
+      "keyPage": 1,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "embedded_section_scoped",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "individual_cache_reciprocal_tfidf",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2014-cs2-q11",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "NAT",
+    "marks": 1,
+    "year": 2014,
+    "session": "CS2",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2014 CS2",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 11.9,
+    "minAnswer": 11.85,
+    "maxAnswer": 11.95,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS2",
+      "setLabel": "Set 2",
+      "section": "CS",
+      "officialNumber": 11,
+      "sectionQuestionNumber": 1,
+      "archiveNumber": 1,
+      "archiveId": "GATE-2014-CS-Set2-Q1",
+      "cacheFile": "cache/gate-cse-2014-set-2.json",
+      "cacheId": 1114201,
+      "officialKeyRaw": "11.85 to 11.95",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "11.85",
+            "11.95"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2014-paper-cs_2014.pdf",
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/cs_2014.pdf",
+      "paperPath": "documents/2014-paper-cs_2014.pdf",
+      "paperSha256": "ffff763b2bde2242dfb7bac952947e2fee791ce99c23642907e76cd6b22641c9",
+      "paperPage": 30,
+      "paperPages": [
+        30
+      ],
+      "contentLocator": "documents/2014-paper-cs_2014.pdf#page=30",
+      "keyId": "2014-key-CS02_2014.pdf",
+      "keyUrl": "https://web.archive.org/web/20141114032315id_/http://gate.iitk.ac.in:80/GATE2015/docs/KEYS2014/CS02_2014.pdf",
+      "keyPath": "documents/2014-key-CS02_2014.pdf",
+      "keySha256": "2672e2cd276d7e4390370f9c11d2d2bb3f110e84309c3666eb8a7a2b9d208f65",
+      "keyPage": 1,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "embedded_section_scoped",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "individual_cache_reciprocal_tfidf",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2014-cs2-q12",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-rv",
+    "type": "NAT",
+    "marks": 1,
+    "year": 2014,
+    "session": "CS2",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2014 CS2",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 3.85,
+    "minAnswer": 3.8,
+    "maxAnswer": 3.9,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS2",
+      "setLabel": "Set 2",
+      "section": "CS",
+      "officialNumber": 12,
+      "sectionQuestionNumber": 2,
+      "archiveNumber": 2,
+      "archiveId": "GATE-2014-CS-Set2-Q2",
+      "cacheFile": "cache/gate-cse-2014-set-2.json",
+      "cacheId": 1114202,
+      "officialKeyRaw": "3.8 to 3.9",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "3.8",
+            "3.9"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2014-paper-cs_2014.pdf",
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/cs_2014.pdf",
+      "paperPath": "documents/2014-paper-cs_2014.pdf",
+      "paperSha256": "ffff763b2bde2242dfb7bac952947e2fee791ce99c23642907e76cd6b22641c9",
+      "paperPage": 30,
+      "paperPages": [
+        30
+      ],
+      "contentLocator": "documents/2014-paper-cs_2014.pdf#page=30",
+      "keyId": "2014-key-CS02_2014.pdf",
+      "keyUrl": "https://web.archive.org/web/20141114032315id_/http://gate.iitk.ac.in:80/GATE2015/docs/KEYS2014/CS02_2014.pdf",
+      "keyPath": "documents/2014-key-CS02_2014.pdf",
+      "keySha256": "2672e2cd276d7e4390370f9c11d2d2bb3f110e84309c3666eb8a7a2b9d208f65",
+      "keyPage": 1,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "embedded_section_scoped",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "individual_cache_reciprocal_tfidf",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2014-cs2-q58",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "NAT",
+    "marks": 2,
+    "year": 2014,
+    "session": "CS2",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2014 CS2",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.26,
+    "minAnswer": 0.259,
+    "maxAnswer": 0.261,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS2",
+      "setLabel": "Set 2",
+      "section": "CS",
+      "officialNumber": 58,
+      "sectionQuestionNumber": 48,
+      "archiveNumber": 48,
+      "archiveId": "GATE-2014-CS-Set2-Q48",
+      "cacheFile": "cache/gate-cse-2014-set-2.json",
+      "cacheId": 1114248,
+      "officialKeyRaw": "0.259 to 0.261",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.259",
+            "0.261"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2014-paper-cs_2014.pdf",
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/cs_2014.pdf",
+      "paperPath": "documents/2014-paper-cs_2014.pdf",
+      "paperSha256": "ffff763b2bde2242dfb7bac952947e2fee791ce99c23642907e76cd6b22641c9",
+      "paperPage": 42,
+      "paperPages": [
+        42
+      ],
+      "contentLocator": "documents/2014-paper-cs_2014.pdf#page=42",
+      "keyId": "2014-key-CS02_2014.pdf",
+      "keyUrl": "https://web.archive.org/web/20141114032315id_/http://gate.iitk.ac.in:80/GATE2015/docs/KEYS2014/CS02_2014.pdf",
+      "keyPath": "documents/2014-key-CS02_2014.pdf",
+      "keySha256": "2672e2cd276d7e4390370f9c11d2d2bb3f110e84309c3666eb8a7a2b9d208f65",
+      "keyPage": 1,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "embedded_section_scoped",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "exact_stem_sha256_match",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2014-cs3-q58",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "NAT",
+    "marks": 2,
+    "year": 2014,
+    "session": "CS3",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2014 CS3",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": 0.25,
+    "minAnswer": 0.25,
+    "maxAnswer": 0.25,
+    "tolerance": 0,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS3",
+      "setLabel": "Set 3",
+      "section": "CS",
+      "officialNumber": 58,
+      "sectionQuestionNumber": 48,
+      "archiveNumber": 48,
+      "archiveId": "GATE-2014-CS-Set3-Q48",
+      "cacheFile": "cache/gate-cse-2014-set-3.json",
+      "cacheId": 1114348,
+      "officialKeyRaw": "0.25 to 0.25",
+      "answerRule": {
+        "kind": "accepted_ranges",
+        "ranges": [
+          [
+            "0.25",
+            "0.25"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2014-paper-cs_2014.pdf",
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/cs_2014.pdf",
+      "paperPath": "documents/2014-paper-cs_2014.pdf",
+      "paperSha256": "ffff763b2bde2242dfb7bac952947e2fee791ce99c23642907e76cd6b22641c9",
+      "paperPage": 64,
+      "paperPages": [
+        64
+      ],
+      "contentLocator": "documents/2014-paper-cs_2014.pdf#page=64",
+      "keyId": "2014-paper-cs_2014.pdf",
+      "keyUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/cs_2014.pdf",
+      "keyPath": "documents/2014-paper-cs_2014.pdf",
+      "keySha256": "ffff763b2bde2242dfb7bac952947e2fee791ce99c23642907e76cd6b22641c9",
+      "keyPage": 67,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "embedded_section_scoped",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "individual_cache_reciprocal_tfidf",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": true,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2013-cs-q02",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-dist",
+    "type": "MCQ",
+    "marks": 1,
+    "year": 2013,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2013 CS",
+    "title": null,
+    "statement": null,
+    "options": [
+      {
+        "id": "A",
+        "text": null,
+        "archiveOrderedHash": "f2bde931202462ca357b2b8e69a647c9811e0d4e9d3569601b31d00d995e4868"
+      },
+      {
+        "id": "B",
+        "text": null,
+        "archiveOrderedHash": "d24e473f7a620d9c5c2a10eb58fcbf3aada81bcd2a48f643f20075e05783df7f"
+      },
+      {
+        "id": "C",
+        "text": null,
+        "archiveOrderedHash": "a51d8ee593bf983de46d9e3f598a4d1163211bf1fee74d1b77a3de629f2f6366"
+      },
+      {
+        "id": "D",
+        "text": null,
+        "archiveOrderedHash": "fb52873460da0f59cfea4d805f516a3506070f3696541786386511068a4b75de"
+      }
+    ],
+    "correctAnswer": "C",
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 2,
+      "sectionQuestionNumber": null,
+      "archiveNumber": 2,
+      "archiveId": "GATE-2013-CS-Q2",
+      "cacheFile": "cache/gate-cse-2013.json",
+      "cacheId": 1113102,
+      "officialKeyRaw": "C",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2013-paper-CS2013.pdf",
+      "paperUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "paperPath": "documents/2013-paper-CS2013.pdf",
+      "paperSha256": "6744b7c782d44902fd64ddd4d5c53a9b6495e961cdb717da5693a202ed5ecdda",
+      "paperPage": 3,
+      "paperPages": [
+        3
+      ],
+      "contentLocator": "documents/2013-paper-CS2013.pdf#page=3",
+      "keyId": "2013-key-StandardSet-CS.pdf",
+      "keyUrl": "https://web.archive.org/web/20141021113945id_/http://gate.iitk.ac.in:80/GATE2015/docs/KEYS2013/CS.pdf",
+      "keyPath": "documents/2013-key-StandardSet-CS.pdf",
+      "keySha256": "8dec600fbeb2c78b0f9af489cea3a130b1976d3f0d5ed793743f4dbdd237747d",
+      "keyPage": 1,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "booklet_ors_continuous",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "exact_stem_sha256_match",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": true,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2012-cs-q21",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-rv",
+    "type": "MCQ",
+    "marks": 1,
+    "year": 2012,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2012 CS",
+    "title": null,
+    "statement": null,
+    "options": [
+      {
+        "id": "A",
+        "text": null,
+        "archiveOrderedHash": "48ffc5c3fb2115630b678794b9e8840265ed5289793c613917cfe42caa414e5c"
+      },
+      {
+        "id": "B",
+        "text": null,
+        "archiveOrderedHash": "7e4deb8c66c5ceb871bc9f93708c0b6a5933be80c7aaa7a88877caef361f87a9"
+      },
+      {
+        "id": "C",
+        "text": null,
+        "archiveOrderedHash": "378e84d3fa030092e7f6aecaaa1df164e15311e41a42eac5c4ebd578921cc741"
+      },
+      {
+        "id": "D",
+        "text": null,
+        "archiveOrderedHash": "b6cf76792f968e8b34d956558334df5bf4be9afa4f91342cd960349ebb8dd71a"
+      }
+    ],
+    "correctAnswer": "C",
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 21,
+      "sectionQuestionNumber": null,
+      "archiveNumber": 21,
+      "archiveId": "GATE-2012-CS-Q21",
+      "cacheFile": "cache/gate-cse-2012.json",
+      "cacheId": 1112121,
+      "officialKeyRaw": "C",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "C"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2012-paper-CS2012.pdf",
+      "paperUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "paperPath": "documents/2012-paper-CS2012.pdf",
+      "paperSha256": "c2742712d2e60d89a3a37a5c2d0bf9fdc40c259d0b88a03c661c608304fd2809",
+      "paperPage": 4,
+      "paperPages": [
+        4
+      ],
+      "contentLocator": "documents/2012-paper-CS2012.pdf#page=4",
+      "keyId": "2012-paper-CS2012.pdf",
+      "keyUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "keyPath": "documents/2012-paper-CS2012.pdf",
+      "keySha256": "c2742712d2e60d89a3a37a5c2d0bf9fdc40c259d0b88a03c661c608304fd2809",
+      "keyPage": 18,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "booklet_ors_continuous",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "individual_cache_reciprocal_tfidf",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": true,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2012-cs-q33",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": "MCQ",
+    "marks": 2,
+    "year": 2012,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2012 CS",
+    "title": null,
+    "statement": null,
+    "options": [
+      {
+        "id": "A",
+        "text": null,
+        "archiveOrderedHash": "c9d51d636ba0b201d7326a7237773d778f0fa19ed230612bcb76850f625ec919"
+      },
+      {
+        "id": "B",
+        "text": null,
+        "archiveOrderedHash": "b184516af405e917b3be843de8ec493ce3f371f0ff649c95ce65c89057f55719"
+      },
+      {
+        "id": "C",
+        "text": null,
+        "archiveOrderedHash": "bea06655ed78b41c1332435ddcde8c38d8931ce868808f7fcaab612853e255b4"
+      },
+      {
+        "id": "D",
+        "text": null,
+        "archiveOrderedHash": "97b178b388ed37dfb7da67509d3c29a5c0faa06f996dbee1ca1eb735dc212e49"
+      }
+    ],
+    "correctAnswer": "B",
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 33,
+      "sectionQuestionNumber": null,
+      "archiveNumber": 33,
+      "archiveId": "GATE-2012-CS-Q33",
+      "cacheFile": "cache/gate-cse-2012.json",
+      "cacheId": 1112133,
+      "officialKeyRaw": "B",
+      "answerRule": {
+        "kind": "accepted_choices",
+        "alternatives": [
+          [
+            "B"
+          ]
+        ]
+      }
+    },
+    "source": {
+      "paperId": "2012-paper-CS2012.pdf",
+      "paperUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "paperPath": "documents/2012-paper-CS2012.pdf",
+      "paperSha256": "c2742712d2e60d89a3a37a5c2d0bf9fdc40c259d0b88a03c661c608304fd2809",
+      "paperPage": 7,
+      "paperPages": [
+        7
+      ],
+      "contentLocator": "documents/2012-paper-CS2012.pdf#page=7",
+      "keyId": "2012-paper-CS2012.pdf",
+      "keyUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "keyPath": "documents/2012-paper-CS2012.pdf",
+      "keySha256": "c2742712d2e60d89a3a37a5c2d0bf9fdc40c259d0b88a03c661c608304fd2809",
+      "keyPage": 18,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "key_and_identity_verified_pending_content_review",
+      "formatAdapter": "booklet_ors_continuous",
+      "quarantined": false,
+      "quarantineReasons": [],
+      "keyVerified": true,
+      "identityMatched": true,
+      "identityMethod": "exact_stem_sha256_match",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": true,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": false,
+      "manualReviewReasons": [
+        "content_redacted_pending_redistribution_clearance"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ],
+      "keySource": "official_text_layer"
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2011-cs-q03",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": null,
+    "marks": null,
+    "year": 2011,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2011 CS",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": null,
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 3,
+      "sectionQuestionNumber": 3,
+      "archiveNumber": 3,
+      "archiveId": "GATE-2011-CS-Q3",
+      "cacheFile": "cache/gate-cse-2011.json",
+      "cacheId": 1111103,
+      "officialKeyRaw": null,
+      "answerRule": null,
+      "declaredType": "MCQ",
+      "declaredMarks": 1
+    },
+    "source": {
+      "paperId": "2011-paper-cs_2011.pdf",
+      "paperUrl": "https://web.archive.org/web/20220204093545id_/https://gate.iitkgp.ac.in/documents/gatepapers/2011/cs_2011.pdf",
+      "paperPath": "documents/2011-paper-cs_2011.pdf",
+      "paperSha256": "d84d37b374ed77906a34c410f7fba96af7127808b7697466a0183aa4f82b3acc",
+      "paperPage": 2,
+      "paperPages": [
+        2
+      ],
+      "contentLocator": "documents/2011-paper-cs_2011.pdf#page=2",
+      "keyId": "2011-paper-cs_2011.pdf",
+      "keyUrl": "https://web.archive.org/web/20220204093545id_/https://gate.iitkgp.ac.in/documents/gatepapers/2011/cs_2011.pdf",
+      "keyPath": "documents/2011-paper-cs_2011.pdf",
+      "keySha256": "d84d37b374ed77906a34c410f7fba96af7127808b7697466a0183aa4f82b3acc",
+      "keyPage": null,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "quarantined",
+      "formatAdapter": "scanned_no_official_key",
+      "quarantined": true,
+      "quarantineReasons": [
+        "scanned_pdf_no_text_layer",
+        "no_official_key_published"
+      ],
+      "keyVerified": false,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "scanned_paper_ocr_and_authoritative_key_required"
+      ],
+      "discrepancies": [
+        "supporting_third_party_cache_rows=65 (not used as official evidence)"
+      ],
+      "keySource": "none_published",
+      "communitySupport": {
+        "source": "archive_community_verified",
+        "archiveId": "GATE-2011-CS-Q3",
+        "answer": null,
+        "similarity": 0.9608,
+        "usedAsOfficialKey": false
+      }
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2011-cs-q18",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-stats",
+    "type": null,
+    "marks": null,
+    "year": 2011,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2011 CS",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": null,
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 18,
+      "sectionQuestionNumber": 18,
+      "archiveNumber": 18,
+      "archiveId": "GATE-2011-CS-Q18",
+      "cacheFile": "cache/gate-cse-2011.json",
+      "cacheId": 1111118,
+      "officialKeyRaw": null,
+      "answerRule": null,
+      "declaredType": "MCQ",
+      "declaredMarks": 1
+    },
+    "source": {
+      "paperId": "2011-paper-cs_2011.pdf",
+      "paperUrl": "https://web.archive.org/web/20220204093545id_/https://gate.iitkgp.ac.in/documents/gatepapers/2011/cs_2011.pdf",
+      "paperPath": "documents/2011-paper-cs_2011.pdf",
+      "paperSha256": "d84d37b374ed77906a34c410f7fba96af7127808b7697466a0183aa4f82b3acc",
+      "paperPage": 5,
+      "paperPages": [
+        5
+      ],
+      "contentLocator": "documents/2011-paper-cs_2011.pdf#page=5",
+      "keyId": "2011-paper-cs_2011.pdf",
+      "keyUrl": "https://web.archive.org/web/20220204093545id_/https://gate.iitkgp.ac.in/documents/gatepapers/2011/cs_2011.pdf",
+      "keyPath": "documents/2011-paper-cs_2011.pdf",
+      "keySha256": "d84d37b374ed77906a34c410f7fba96af7127808b7697466a0183aa4f82b3acc",
+      "keyPage": null,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "quarantined",
+      "formatAdapter": "scanned_no_official_key",
+      "quarantined": true,
+      "quarantineReasons": [
+        "scanned_pdf_no_text_layer",
+        "no_official_key_published"
+      ],
+      "keyVerified": false,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "scanned_paper_ocr_and_authoritative_key_required"
+      ],
+      "discrepancies": [
+        "supporting_third_party_cache_rows=65 (not used as official evidence)"
+      ],
+      "keySource": "none_published",
+      "communitySupport": {
+        "source": "archive_community_verified",
+        "archiveId": "GATE-2011-CS-Q18",
+        "answer": null,
+        "similarity": 0.8273,
+        "usedAsOfficialKey": false
+      }
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2011-cs-q33",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-stats",
+    "type": null,
+    "marks": null,
+    "year": 2011,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2011 CS",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": null,
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 33,
+      "sectionQuestionNumber": 33,
+      "archiveNumber": 33,
+      "archiveId": "GATE-2011-CS-Q33",
+      "cacheFile": "cache/gate-cse-2011.json",
+      "cacheId": 1111133,
+      "officialKeyRaw": null,
+      "answerRule": null,
+      "declaredType": "MCQ",
+      "declaredMarks": 2
+    },
+    "source": {
+      "paperId": "2011-paper-cs_2011.pdf",
+      "paperUrl": "https://web.archive.org/web/20220204093545id_/https://gate.iitkgp.ac.in/documents/gatepapers/2011/cs_2011.pdf",
+      "paperPath": "documents/2011-paper-cs_2011.pdf",
+      "paperSha256": "d84d37b374ed77906a34c410f7fba96af7127808b7697466a0183aa4f82b3acc",
+      "paperPage": 9,
+      "paperPages": [
+        9
+      ],
+      "contentLocator": "documents/2011-paper-cs_2011.pdf#page=9",
+      "keyId": "2011-paper-cs_2011.pdf",
+      "keyUrl": "https://web.archive.org/web/20220204093545id_/https://gate.iitkgp.ac.in/documents/gatepapers/2011/cs_2011.pdf",
+      "keyPath": "documents/2011-paper-cs_2011.pdf",
+      "keySha256": "d84d37b374ed77906a34c410f7fba96af7127808b7697466a0183aa4f82b3acc",
+      "keyPage": null,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "quarantined",
+      "formatAdapter": "scanned_no_official_key",
+      "quarantined": true,
+      "quarantineReasons": [
+        "scanned_pdf_no_text_layer",
+        "no_official_key_published"
+      ],
+      "keyVerified": false,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "scanned_paper_ocr_and_authoritative_key_required"
+      ],
+      "discrepancies": [
+        "supporting_third_party_cache_rows=65 (not used as official evidence)"
+      ],
+      "keySource": "none_published",
+      "communitySupport": {
+        "source": "archive_community_verified",
+        "archiveId": "GATE-2011-CS-Q33",
+        "answer": null,
+        "similarity": 0.7763,
+        "usedAsOfficialKey": false
+      }
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2011-cs-q34",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": null,
+    "marks": null,
+    "year": 2011,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2011 CS",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": null,
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 34,
+      "sectionQuestionNumber": 34,
+      "archiveNumber": 34,
+      "archiveId": "GATE-2011-CS-Q34",
+      "cacheFile": "cache/gate-cse-2011.json",
+      "cacheId": 1111134,
+      "officialKeyRaw": null,
+      "answerRule": null,
+      "declaredType": "MCQ",
+      "declaredMarks": 2
+    },
+    "source": {
+      "paperId": "2011-paper-cs_2011.pdf",
+      "paperUrl": "https://web.archive.org/web/20220204093545id_/https://gate.iitkgp.ac.in/documents/gatepapers/2011/cs_2011.pdf",
+      "paperPath": "documents/2011-paper-cs_2011.pdf",
+      "paperSha256": "d84d37b374ed77906a34c410f7fba96af7127808b7697466a0183aa4f82b3acc",
+      "paperPage": 9,
+      "paperPages": [
+        9
+      ],
+      "contentLocator": "documents/2011-paper-cs_2011.pdf#page=9",
+      "keyId": "2011-paper-cs_2011.pdf",
+      "keyUrl": "https://web.archive.org/web/20220204093545id_/https://gate.iitkgp.ac.in/documents/gatepapers/2011/cs_2011.pdf",
+      "keyPath": "documents/2011-paper-cs_2011.pdf",
+      "keySha256": "d84d37b374ed77906a34c410f7fba96af7127808b7697466a0183aa4f82b3acc",
+      "keyPage": null,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "quarantined",
+      "formatAdapter": "scanned_no_official_key",
+      "quarantined": true,
+      "quarantineReasons": [
+        "scanned_pdf_no_text_layer",
+        "no_official_key_published"
+      ],
+      "keyVerified": false,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "scanned_paper_ocr_and_authoritative_key_required"
+      ],
+      "discrepancies": [
+        "supporting_third_party_cache_rows=65 (not used as official evidence)"
+      ],
+      "keySource": "none_published",
+      "communitySupport": {
+        "source": "archive_community_verified",
+        "archiveId": "GATE-2011-CS-Q34",
+        "answer": null,
+        "similarity": 0.9232,
+        "usedAsOfficialKey": false
+      }
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2010-cs-q26",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": null,
+    "marks": null,
+    "year": 2010,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2010 CS",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": null,
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 26,
+      "sectionQuestionNumber": 26,
+      "archiveNumber": 26,
+      "archiveId": "GATE-2010-CS-Q26",
+      "cacheFile": "cache/gate-cse-2010.json",
+      "cacheId": 1110126,
+      "officialKeyRaw": null,
+      "answerRule": null,
+      "declaredType": "MCQ",
+      "declaredMarks": 2
+    },
+    "source": {
+      "paperId": "2010-paper-CS2010.pdf",
+      "paperUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "paperPath": "documents/2010-paper-CS2010.pdf",
+      "paperSha256": "93889cef9e383267038125f87c7e5e3377b762d619f2781121aac6cd7f2030d6",
+      "paperPage": 6,
+      "paperPages": [
+        6
+      ],
+      "contentLocator": "documents/2010-paper-CS2010.pdf#page=6",
+      "keyId": "2010-paper-CS2010.pdf",
+      "keyUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "keyPath": "documents/2010-paper-CS2010.pdf",
+      "keySha256": "93889cef9e383267038125f87c7e5e3377b762d619f2781121aac6cd7f2030d6",
+      "keyPage": null,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "quarantined",
+      "formatAdapter": "scanned_no_official_key",
+      "quarantined": true,
+      "quarantineReasons": [
+        "scanned_pdf_no_text_layer",
+        "no_official_key_published"
+      ],
+      "keyVerified": false,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "scanned_paper_ocr_and_authoritative_key_required"
+      ],
+      "discrepancies": [
+        "supporting_third_party_cache_rows=65 (not used as official evidence)"
+      ],
+      "keySource": "none_published",
+      "communitySupport": {
+        "source": "archive_community_verified",
+        "archiveId": "GATE-2010-CS-Q26",
+        "answer": null,
+        "similarity": 0.7551,
+        "usedAsOfficialKey": false
+      }
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2010-cs-q27",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": null,
+    "marks": null,
+    "year": 2010,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2010 CS",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": null,
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 27,
+      "sectionQuestionNumber": 27,
+      "archiveNumber": 27,
+      "archiveId": "GATE-2010-CS-Q27",
+      "cacheFile": "cache/gate-cse-2010.json",
+      "cacheId": 1110127,
+      "officialKeyRaw": null,
+      "answerRule": null,
+      "declaredType": "MCQ",
+      "declaredMarks": 2
+    },
+    "source": {
+      "paperId": "2010-paper-CS2010.pdf",
+      "paperUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "paperPath": "documents/2010-paper-CS2010.pdf",
+      "paperSha256": "93889cef9e383267038125f87c7e5e3377b762d619f2781121aac6cd7f2030d6",
+      "paperPage": 6,
+      "paperPages": [
+        6
+      ],
+      "contentLocator": "documents/2010-paper-CS2010.pdf#page=6",
+      "keyId": "2010-paper-CS2010.pdf",
+      "keyUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "keyPath": "documents/2010-paper-CS2010.pdf",
+      "keySha256": "93889cef9e383267038125f87c7e5e3377b762d619f2781121aac6cd7f2030d6",
+      "keyPage": null,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "quarantined",
+      "formatAdapter": "scanned_no_official_key",
+      "quarantined": true,
+      "quarantineReasons": [
+        "scanned_pdf_no_text_layer",
+        "no_official_key_published"
+      ],
+      "keyVerified": false,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "scanned_paper_ocr_and_authoritative_key_required"
+      ],
+      "discrepancies": [
+        "supporting_third_party_cache_rows=65 (not used as official evidence)"
+      ],
+      "keySource": "none_published",
+      "communitySupport": {
+        "source": "archive_community_verified",
+        "archiveId": "GATE-2010-CS-Q27",
+        "answer": null,
+        "similarity": 0.7445,
+        "usedAsOfficialKey": false
+      }
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2009-cs-q21",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": null,
+    "marks": null,
+    "year": 2009,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2009 CS",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": null,
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 21,
+      "sectionQuestionNumber": 21,
+      "archiveNumber": 21,
+      "archiveId": "GATE-2009-CS-Q21",
+      "cacheFile": "cache/gate-cse-2009.json",
+      "cacheId": 1109121,
+      "officialKeyRaw": null,
+      "answerRule": null,
+      "declaredType": "MCQ",
+      "declaredMarks": 2
+    },
+    "source": {
+      "paperId": "2009-paper-CS2009.pdf",
+      "paperUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "paperPath": "documents/2009-paper-CS2009.pdf",
+      "paperSha256": "d260584d7a0fdd14f3c7bd262e3e48c25eb6b2f75fe4df8889993b1b1c41b83a",
+      "paperPage": 5,
+      "paperPages": [
+        5
+      ],
+      "contentLocator": "documents/2009-paper-CS2009.pdf#page=5",
+      "keyId": "2009-paper-CS2009.pdf",
+      "keyUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "keyPath": "documents/2009-paper-CS2009.pdf",
+      "keySha256": "d260584d7a0fdd14f3c7bd262e3e48c25eb6b2f75fe4df8889993b1b1c41b83a",
+      "keyPage": null,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "quarantined",
+      "formatAdapter": "scanned_no_official_key",
+      "quarantined": true,
+      "quarantineReasons": [
+        "scanned_pdf_no_text_layer",
+        "no_official_key_published"
+      ],
+      "keyVerified": false,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "scanned_paper_ocr_and_authoritative_key_required"
+      ],
+      "discrepancies": [
+        "supporting_third_party_cache_rows=60 (not used as official evidence)"
+      ],
+      "keySource": "none_published",
+      "communitySupport": {
+        "source": "archive_community_verified",
+        "archiveId": "GATE-2009-CS-Q21",
+        "answer": null,
+        "similarity": 0.6844,
+        "usedAsOfficialKey": false
+      }
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2008-cs-q27",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": null,
+    "marks": null,
+    "year": 2008,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2008 CS",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": null,
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 27,
+      "sectionQuestionNumber": 27,
+      "archiveNumber": 27,
+      "archiveId": "GATE-2008-CS-Q27",
+      "cacheFile": "cache/gate-cse-2008.json",
+      "cacheId": 1108127,
+      "officialKeyRaw": null,
+      "answerRule": null,
+      "declaredType": "MCQ",
+      "declaredMarks": 2
+    },
+    "source": {
+      "paperId": "2008-paper-CS2008.pdf",
+      "paperUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "paperPath": "documents/2008-paper-CS2008.pdf",
+      "paperSha256": "f01fcd02a9a5544d1f89959eca288fe967bb537ed00513b46e5fe8f9f97f7202",
+      "paperPage": 5,
+      "paperPages": [
+        5
+      ],
+      "contentLocator": "documents/2008-paper-CS2008.pdf#page=5",
+      "keyId": "2008-paper-CS2008.pdf",
+      "keyUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "keyPath": "documents/2008-paper-CS2008.pdf",
+      "keySha256": "f01fcd02a9a5544d1f89959eca288fe967bb537ed00513b46e5fe8f9f97f7202",
+      "keyPage": null,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "quarantined",
+      "formatAdapter": "scanned_no_official_key",
+      "quarantined": true,
+      "quarantineReasons": [
+        "scanned_pdf_no_text_layer",
+        "no_official_key_published"
+      ],
+      "keyVerified": false,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "scanned_paper_ocr_and_authoritative_key_required"
+      ],
+      "discrepancies": [
+        "supporting_third_party_cache_rows=85 (not used as official evidence)"
+      ],
+      "keySource": "none_published",
+      "communitySupport": {
+        "source": "archive_community_verified",
+        "archiveId": "GATE-2008-CS-Q27",
+        "answer": null,
+        "similarity": 0.8114,
+        "usedAsOfficialKey": false
+      }
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2008-cs-q29",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-dist",
+    "type": null,
+    "marks": null,
+    "year": 2008,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2008 CS",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": null,
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 29,
+      "sectionQuestionNumber": 29,
+      "archiveNumber": 29,
+      "archiveId": "GATE-2008-CS-Q29",
+      "cacheFile": "cache/gate-cse-2008.json",
+      "cacheId": 1108129,
+      "officialKeyRaw": null,
+      "answerRule": null,
+      "declaredType": "MCQ",
+      "declaredMarks": 2
+    },
+    "source": {
+      "paperId": "2008-paper-CS2008.pdf",
+      "paperUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "paperPath": "documents/2008-paper-CS2008.pdf",
+      "paperSha256": "f01fcd02a9a5544d1f89959eca288fe967bb537ed00513b46e5fe8f9f97f7202",
+      "paperPage": 6,
+      "paperPages": [
+        6
+      ],
+      "contentLocator": "documents/2008-paper-CS2008.pdf#page=6",
+      "keyId": "2008-paper-CS2008.pdf",
+      "keyUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "keyPath": "documents/2008-paper-CS2008.pdf",
+      "keySha256": "f01fcd02a9a5544d1f89959eca288fe967bb537ed00513b46e5fe8f9f97f7202",
+      "keyPage": null,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "quarantined",
+      "formatAdapter": "scanned_no_official_key",
+      "quarantined": true,
+      "quarantineReasons": [
+        "scanned_pdf_no_text_layer",
+        "no_official_key_published"
+      ],
+      "keyVerified": false,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "scanned_paper_ocr_and_authoritative_key_required"
+      ],
+      "discrepancies": [
+        "supporting_third_party_cache_rows=85 (not used as official evidence)"
+      ],
+      "keySource": "none_published",
+      "communitySupport": {
+        "source": "archive_community_verified",
+        "archiveId": "GATE-2008-CS-Q29",
+        "answer": null,
+        "similarity": 0.4765,
+        "usedAsOfficialKey": false
+      }
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  },
+  {
+    "id": "gate-2007-cs-q24",
+    "recordKind": "pyq_metadata_only",
+    "playable": false,
+    "subjectId": "eng-math",
+    "chapterId": "em-probability",
+    "topicId": "em-prob-bayes",
+    "type": null,
+    "marks": null,
+    "year": 2007,
+    "session": "CS",
+    "verifiedPyq": false,
+    "isSample": false,
+    "sourceLabel": "GATE 2007 CS",
+    "title": null,
+    "statement": null,
+    "options": [],
+    "correctAnswer": null,
+    "minAnswer": null,
+    "maxAnswer": null,
+    "tolerance": null,
+    "difficulty": null,
+    "linkedDemoId": null,
+    "official": {
+      "exam": "GATE",
+      "branch": "CS",
+      "paper": "CS",
+      "setLabel": "Standard Set",
+      "section": "CS",
+      "officialNumber": 24,
+      "sectionQuestionNumber": 24,
+      "archiveNumber": 24,
+      "archiveId": "GATE-2007-CS-Q24",
+      "cacheFile": "cache/gate-cse-2007.json",
+      "cacheId": 1107124,
+      "officialKeyRaw": null,
+      "answerRule": null,
+      "declaredType": "MCQ",
+      "declaredMarks": 2
+    },
+    "source": {
+      "paperId": "2007-paper-CS2007.pdf",
+      "paperUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "paperPath": "documents/2007-paper-CS2007.pdf",
+      "paperSha256": "f3df0aaaf8a898ecd17380984636780d16d897a8d630463fdaab7f1d7187e463",
+      "paperPage": 5,
+      "paperPages": [
+        5
+      ],
+      "contentLocator": "documents/2007-paper-CS2007.pdf#page=5",
+      "keyId": "2007-paper-CS2007.pdf",
+      "keyUrl": "https://drive.google.com/file/d/1popAHO-cX69oQEx_tD0wZXL1tTrBljeO/view",
+      "keyPath": "documents/2007-paper-CS2007.pdf",
+      "keySha256": "f3df0aaaf8a898ecd17380984636780d16d897a8d630463fdaab7f1d7187e463",
+      "keyPage": null,
+      "officialSessionNumber": null
+    },
+    "assets": {
+      "hasRasterDiagram": false,
+      "rasterImageCount": 0,
+      "rasterImageNames": [],
+      "hasFigureCue": false,
+      "diagramExtractionRequired": false,
+      "thirdPartyImageRefs": []
+    },
+    "verification": {
+      "status": "quarantined",
+      "formatAdapter": "scanned_no_official_key",
+      "quarantined": true,
+      "quarantineReasons": [
+        "scanned_pdf_no_text_layer",
+        "no_official_key_published"
+      ],
+      "keyVerified": false,
+      "identityMatched": true,
+      "identityMethod": "ocr_stem_normalized_char_word_tfidf_unmatched_pool",
+      "typeValidated": true,
+      "marksValidated": true,
+      "optionOrderValidated": null,
+      "natRangeValidated": null,
+      "diagramStatus": "none",
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "scanned_paper_ocr_and_authoritative_key_required"
+      ],
+      "discrepancies": [
+        "supporting_third_party_cache_rows=85 (not used as official evidence)"
+      ],
+      "keySource": "none_published",
+      "communitySupport": {
+        "source": "archive_community_verified",
+        "archiveId": "GATE-2007-CS-Q24",
+        "answer": null,
+        "similarity": 0.8536,
+        "usedAsOfficialKey": false
+      }
+    },
+    "redistribution": {
+      "permissionStatus": "unresolved",
+      "canPublishText": false,
+      "canPublishDiagrams": false,
+      "canPublishThirdPartySolutions": false,
+      "basis": "Official organizer PDFs lack an explicit open republication license; third-party archive has no LICENSE file (see reports/licensing.md).",
+      "notes": "Question statement, options text, diagrams, hints, and solutions intentionally omitted/null until licensing is cleared."
+    }
+  }
+]

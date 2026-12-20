@@ -74,6 +74,42 @@ const AppContext = createContext(null);
 export function AppProvider({ children }) {
   const [state, setState] = useState(loadInitialState);
   const [searchOpen, setSearchOpen] = useState(false);
+  const [privateLaOverlays, setPrivateLaOverlays] = useState([]);
+  const [privateStudyAvailable, setPrivateStudyAvailable] = useState(false);
+
+  // Load local study overlays in Vite dev server ONLY (excluded from production builds)
+  useEffect(() => {
+    if (!import.meta.env.DEV || typeof window === 'undefined') return;
+    const host = String(window.location?.hostname || '').toLowerCase();
+    if (host !== 'localhost' && host !== '127.0.0.1' && host !== '::1' && host !== '[::1]') {
+      return;
+    }
+    let cancelled = false;
+    const endpoints = [
+      '/__private-study/linear-algebra.json',
+      '/__private-study/probability-stats.json',
+      '/__private-study/calculus.json',
+      '/__private-study/discrete-math.json',
+      '/__private-study/digital-logic.json',
+    ];
+    Promise.all(
+      endpoints.map((ep) =>
+        fetch(ep, { cache: 'no-store' })
+          .then((res) => (res.ok ? res.json() : null))
+          .catch(() => null)
+      )
+    ).then((payloads) => {
+      if (cancelled) return;
+      const merged = payloads.flatMap((p) => (p && Array.isArray(p.overlays) ? p.overlays : []));
+      if (merged.length > 0) {
+        setPrivateLaOverlays(merged);
+        setPrivateStudyAvailable(true);
+      }
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   // Sync theme class on <html>
   useEffect(() => {
@@ -295,9 +331,14 @@ export function AppProvider({ children }) {
     const attemptedEntries = Object.values(state.questionAttempts).filter(
       (a) => a && a.attempted
     );
+    const scoredEntries = attemptedEntries.filter((a) => !a.unscored);
     const solvedCount = attemptedEntries.length;
-    const correctCount = attemptedEntries.filter((a) => a.isCorrect).length;
-    const accuracy = solvedCount > 0 ? Math.round((correctCount / solvedCount) * 100) : 0;
+    const correctCount = scoredEntries.filter((a) => a.isCorrect).length;
+    const independentlySolvedCount = scoredEntries.filter(
+      (a) => a.isCorrect && a.solvedIndependently !== false && !a.hintUsed && !a.solutionViewedBeforeSubmit
+    ).length;
+    const hintAssistedCount = attemptedEntries.filter((a) => a.hintUsed).length;
+    const accuracy = scoredEntries.length > 0 ? Math.round((correctCount / scoredEntries.length) * 100) : 0;
 
     const totalMarksEarned = attemptedEntries.reduce(
       (sum, a) => sum + (typeof a.score === 'number' ? a.score : 0),
@@ -315,6 +356,8 @@ export function AppProvider({ children }) {
       totalQuestions: allQuestions.length,
       solvedQuestionsCount: solvedCount,
       correctCount,
+      independentlySolvedCount,
+      hintAssistedCount,
       accuracy,
       totalMarksEarned,
       mistakeCount: Object.keys(state.mistakes).length,
@@ -328,9 +371,13 @@ export function AppProvider({ children }) {
     };
   }, [state.completedTopics, state.questionAttempts, state.mistakes, state.bookmarks, state.revisedCards]);
 
+  const allowPrivateStudyActive = Boolean(import.meta.env.DEV) && privateStudyAvailable;
+
   const value = {
     state,
     stats,
+    privateLaOverlays,
+    allowPrivateStudyActive,
     searchOpen,
     setSearchOpen,
     toggleTheme,

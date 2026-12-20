@@ -1,0 +1,1364 @@
+{
+  "paper": "GATE 2020 CS",
+  "formatAdapter": "embedded_section_scoped",
+  "setLabel": "Standard Set",
+  "expectedCount": 65,
+  "actualCount": 65,
+  "totalMarks": 100,
+  "summary": {
+    "total": 65,
+    "type_MCQ": 42,
+    "section_GA": 10,
+    "quarantined": 65,
+    "section_CS": 55,
+    "type_NAT": 23
+  },
+  "validations": {
+    "allKeysParsedFromPdf": true,
+    "allPaperQuestionsFoundInPdf": true,
+    "allOptionOrdersValid": true,
+    "allNatRangesValid": true,
+    "totalMarksEquals100": true
+  },
+  "typeDiscrepanciesOfficialVsArchive": [],
+  "scoringBoundaryItems": [
+    {
+      "officialNumber": 17,
+      "type": "MCQ",
+      "raw": "MTA",
+      "issues": [
+        "scoring_boundary_marks_to_all"
+      ]
+    },
+    {
+      "officialNumber": 31,
+      "type": "NAT",
+      "raw": "13.3 to 13.3 OR 13.5 to 13.5",
+      "issues": [
+        "scoring_boundary_multiple_nat_ranges"
+      ]
+    }
+  ],
+  "diagramExtractionRequired": [
+    {
+      "officialNumber": 1,
+      "paperPage": 1,
+      "rasterImages": [
+        "p1:xref3444",
+        "p1:xref3445",
+        "p1:xref3446",
+        "p1:xref3447",
+        "p1:xref3448"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 2,
+      "paperPage": 1,
+      "rasterImages": [
+        "p1:xref3449",
+        "p1:xref3450",
+        "p1:xref3451",
+        "p1:xref3452",
+        "p1:xref3453"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 3,
+      "paperPage": 1,
+      "rasterImages": [
+        "p1:xref3454",
+        "p1:xref3455",
+        "p1:xref3456",
+        "p1:xref3457",
+        "p1:xref3458"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 4,
+      "paperPage": 1,
+      "rasterImages": [
+        "p1:xref3459",
+        "p1:xref3460",
+        "p1:xref3461",
+        "p1:xref3462",
+        "p1:xref3463"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 5,
+      "paperPage": 1,
+      "rasterImages": [
+        "p2:xref3",
+        "p2:xref4",
+        "p2:xref5",
+        "p2:xref6",
+        "p2:xref7",
+        "p2:xref8"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 6,
+      "paperPage": 2,
+      "rasterImages": [
+        "p2:xref8",
+        "p2:xref9",
+        "p2:xref10",
+        "p2:xref11",
+        "p2:xref12"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 7,
+      "paperPage": 2,
+      "rasterImages": [
+        "p2:xref13",
+        "p2:xref14",
+        "p2:xref15",
+        "p2:xref16",
+        "p2:xref17"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 8,
+      "paperPage": 2,
+      "rasterImages": [
+        "p2:xref18",
+        "p3:xref25",
+        "p3:xref26",
+        "p3:xref27",
+        "p3:xref28"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 9,
+      "paperPage": 3,
+      "rasterImages": [
+        "p3:xref29",
+        "p3:xref30",
+        "p3:xref31",
+        "p3:xref32",
+        "p3:xref33"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 10,
+      "paperPage": 3,
+      "rasterImages": [
+        "p3:xref34",
+        "p3:xref35",
+        "p3:xref36",
+        "p3:xref37",
+        "p3:xref38"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 11,
+      "paperPage": 3,
+      "rasterImages": [
+        "p3:xref39",
+        "p3:xref21",
+        "p3:xref22",
+        "p3:xref23",
+        "p3:xref24"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 12,
+      "paperPage": 3,
+      "rasterImages": [
+        "p4:xref42",
+        "p4:xref43",
+        "p4:xref44",
+        "p4:xref45",
+        "p4:xref46"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 13,
+      "paperPage": 4,
+      "rasterImages": [
+        "p4:xref47",
+        "p4:xref48",
+        "p4:xref49",
+        "p4:xref50",
+        "p4:xref51"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 14,
+      "paperPage": 4,
+      "rasterImages": [
+        "p4:xref52",
+        "p4:xref53",
+        "p4:xref54",
+        "p4:xref55",
+        "p4:xref56"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 15,
+      "paperPage": 5,
+      "rasterImages": [
+        "p5:xref59",
+        "p5:xref60",
+        "p5:xref61",
+        "p5:xref62",
+        "p5:xref63"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 16,
+      "paperPage": 5,
+      "rasterImages": [
+        "p5:xref64",
+        "p5:xref65",
+        "p5:xref66",
+        "p5:xref67",
+        "p5:xref68"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 17,
+      "paperPage": 5,
+      "rasterImages": [
+        "p5:xref69",
+        "p5:xref70",
+        "p5:xref71",
+        "p5:xref72",
+        "p5:xref73"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 18,
+      "paperPage": 5,
+      "rasterImages": [
+        "p5:xref74",
+        "p5:xref80",
+        "p5:xref82",
+        "p5:xref77",
+        "p5:xref78"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 19,
+      "paperPage": 5,
+      "rasterImages": [
+        "p5:xref79",
+        "p5:xref80",
+        "p5:xref81",
+        "p5:xref82",
+        "p5:xref83"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 20,
+      "paperPage": 5,
+      "rasterImages": [
+        "p6:xref86",
+        "p6:xref87",
+        "p6:xref88",
+        "p6:xref89",
+        "p6:xref90"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 21,
+      "paperPage": 6,
+      "rasterImages": [
+        "p6:xref91",
+        "p6:xref92",
+        "p6:xref93",
+        "p6:xref94",
+        "p6:xref95"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 22,
+      "paperPage": 6,
+      "rasterImages": [
+        "p6:xref96",
+        "p6:xref97",
+        "p6:xref98",
+        "p6:xref99",
+        "p6:xref100"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 23,
+      "paperPage": 6,
+      "rasterImages": [
+        "p7:xref103",
+        "p7:xref104",
+        "p7:xref105",
+        "p7:xref106",
+        "p7:xref107"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 24,
+      "paperPage": 7,
+      "rasterImages": [
+        "p7:xref108",
+        "p7:xref109",
+        "p7:xref110",
+        "p7:xref111",
+        "p7:xref112"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 25,
+      "paperPage": 7,
+      "rasterImages": [
+        "p7:xref113",
+        "p7:xref114",
+        "p7:xref115",
+        "p7:xref116",
+        "p7:xref117"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 26,
+      "paperPage": 7,
+      "rasterImages": [
+        "p7:xref118",
+        "p8:xref121",
+        "p8:xref122",
+        "p8:xref123",
+        "p8:xref124"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 27,
+      "paperPage": 8,
+      "rasterImages": [
+        "p8:xref125"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 28,
+      "paperPage": 8,
+      "rasterImages": [
+        "p8:xref126"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 29,
+      "paperPage": 8,
+      "rasterImages": [
+        "p8:xref127"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 30,
+      "paperPage": 8,
+      "rasterImages": [
+        "p8:xref128"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 31,
+      "paperPage": 8,
+      "rasterImages": [
+        "p8:xref129"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 32,
+      "paperPage": 8,
+      "rasterImages": [
+        "p8:xref130"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 33,
+      "paperPage": 8,
+      "rasterImages": [
+        "p8:xref131"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 35,
+      "paperPage": 9,
+      "rasterImages": [
+        "p9:xref135",
+        "p9:xref136"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 36,
+      "paperPage": 9,
+      "rasterImages": [
+        "p9:xref136",
+        "p9:xref137",
+        "p9:xref138",
+        "p9:xref139",
+        "p9:xref140"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 37,
+      "paperPage": 9,
+      "rasterImages": [
+        "p9:xref141",
+        "p9:xref142",
+        "p9:xref143",
+        "p9:xref144",
+        "p9:xref145"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 38,
+      "paperPage": 9,
+      "rasterImages": [
+        "p10:xref148",
+        "p10:xref149",
+        "p10:xref150",
+        "p10:xref151",
+        "p10:xref152"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 39,
+      "paperPage": 10,
+      "rasterImages": [
+        "p10:xref153",
+        "p10:xref154",
+        "p10:xref155",
+        "p10:xref156",
+        "p10:xref157"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 40,
+      "paperPage": 10,
+      "rasterImages": [
+        "p10:xref158",
+        "p10:xref159",
+        "p10:xref160",
+        "p10:xref161",
+        "p10:xref162"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 41,
+      "paperPage": 10,
+      "rasterImages": [
+        "p10:xref163",
+        "p10:xref164",
+        "p10:xref165",
+        "p10:xref166",
+        "p10:xref167"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 42,
+      "paperPage": 11,
+      "rasterImages": [
+        "p11:xref170",
+        "p11:xref171",
+        "p11:xref172",
+        "p11:xref173",
+        "p11:xref174"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 43,
+      "paperPage": 11,
+      "rasterImages": [
+        "p11:xref175",
+        "p11:xref176",
+        "p11:xref177",
+        "p11:xref178",
+        "p11:xref179"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 44,
+      "paperPage": 11,
+      "rasterImages": [
+        "p11:xref180",
+        "p11:xref181",
+        "p11:xref182",
+        "p11:xref183",
+        "p11:xref184"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 45,
+      "paperPage": 11,
+      "rasterImages": [
+        "p12:xref187",
+        "p12:xref188",
+        "p12:xref189",
+        "p12:xref190",
+        "p12:xref191"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 46,
+      "paperPage": 12,
+      "rasterImages": [
+        "p12:xref192",
+        "p12:xref193",
+        "p12:xref194",
+        "p12:xref195",
+        "p12:xref196"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 47,
+      "paperPage": 12,
+      "rasterImages": [
+        "p12:xref197",
+        "p12:xref198",
+        "p12:xref199",
+        "p12:xref200",
+        "p12:xref201"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 48,
+      "paperPage": 12,
+      "rasterImages": [
+        "p13:xref204",
+        "p13:xref205",
+        "p13:xref206",
+        "p13:xref207",
+        "p13:xref208"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 49,
+      "paperPage": 13,
+      "rasterImages": [
+        "p13:xref209",
+        "p13:xref210",
+        "p13:xref211",
+        "p13:xref212",
+        "p13:xref213"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 50,
+      "paperPage": 13,
+      "rasterImages": [
+        "p13:xref214",
+        "p13:xref215",
+        "p13:xref216",
+        "p13:xref217",
+        "p13:xref218"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 51,
+      "paperPage": 13,
+      "rasterImages": [
+        "p13:xref219",
+        "p13:xref220",
+        "p13:xref221",
+        "p13:xref222",
+        "p13:xref223"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 52,
+      "paperPage": 13,
+      "rasterImages": [
+        "p13:xref224"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 53,
+      "paperPage": 14,
+      "rasterImages": [
+        "p14:xref227"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 54,
+      "paperPage": 14,
+      "rasterImages": [
+        "p14:xref228"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 55,
+      "paperPage": 14,
+      "rasterImages": [
+        "p14:xref229"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 56,
+      "paperPage": 14,
+      "rasterImages": [
+        "p14:xref230"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 57,
+      "paperPage": 14,
+      "rasterImages": [
+        "p14:xref231"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 59,
+      "paperPage": 15,
+      "rasterImages": [
+        "p15:xref235"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 60,
+      "paperPage": 15,
+      "rasterImages": [
+        "p15:xref236"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 61,
+      "paperPage": 15,
+      "rasterImages": [
+        "p15:xref237"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 62,
+      "paperPage": 15,
+      "rasterImages": [
+        "p15:xref238"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 64,
+      "paperPage": 16,
+      "rasterImages": [
+        "p16:xref242"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 65,
+      "paperPage": 16,
+      "rasterImages": [
+        "p16:xref243"
+      ],
+      "thirdPartyImageRefs": []
+    }
+  ],
+  "quarantinedCount": 65,
+  "quarantinedItems": [
+    {
+      "officialNumber": 1,
+      "paperPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 2,
+      "paperPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 3,
+      "paperPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 4,
+      "paperPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 5,
+      "paperPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 6,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 7,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 8,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 9,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 10,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 11,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 12,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 13,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 14,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 15,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 16,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 17,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "scoring_boundary_marks_to_all",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 18,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 19,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 20,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 21,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 22,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 23,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 24,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 25,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 26,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 27,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 28,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 29,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 30,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 31,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "scoring_boundary_multiple_nat_ranges",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 32,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 33,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 34,
+      "paperPage": 8,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 35,
+      "paperPage": 9,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 36,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 37,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 38,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 39,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 40,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 41,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 42,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 43,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 44,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 45,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 46,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 47,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 48,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 49,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 50,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 51,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 52,
+      "paperPage": 13,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 53,
+      "paperPage": 14,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 54,
+      "paperPage": 14,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 55,
+      "paperPage": 14,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 56,
+      "paperPage": 14,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 57,
+      "paperPage": 14,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 58,
+      "paperPage": 14,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 59,
+      "paperPage": 15,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 60,
+      "paperPage": 15,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 61,
+      "paperPage": 15,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 62,
+      "paperPage": 15,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 63,
+      "paperPage": 15,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk"
+      ]
+    },
+    {
+      "officialNumber": 64,
+      "paperPage": 16,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 65,
+      "paperPage": 16,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_no_exact_hash_or_crosswalk",
+        "raster_diagram_extraction_required"
+      ]
+    }
+  ],
+  "redistributionPermissionStatus": "unresolved",
+  "outputCanonicalPath": "metadata/canonical-2020-cs.json"
+}

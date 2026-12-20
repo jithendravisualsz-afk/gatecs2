@@ -1,0 +1,2516 @@
+{
+  "papersProcessed": 8,
+  "totalRecords": 520,
+  "totalQuarantined": 168,
+  "totalNonQuarantined": 352,
+  "quarantineReasonCounts": {
+    "identity_unresolved_low_tfidf_similarity": 76,
+    "raster_diagram_extraction_required": 49,
+    "type_differs_official_vs_archive": 26,
+    "vector_diagram_detected": 19,
+    "key_label_differs_check_option_order": 11,
+    "taxonomy_unmapped": 6,
+    "scoring_boundary_marks_to_all": 1,
+    "scoring_boundary_multiple_msq_alternatives": 1,
+    "scoring_boundary_multiple_nat_ranges": 1
+  },
+  "quarantinedByPaper": {
+    "2026-CS1": 19,
+    "2026-CS2": 14,
+    "2025-CS1": 19,
+    "2025-CS2": 22,
+    "2024-CS1": 23,
+    "2024-CS2": 30,
+    "2023-CS": 17,
+    "2022-CS": 24
+  },
+  "items": [
+    {
+      "id": "gate-2026-cs1-q02",
+      "year": 2026,
+      "session": "CS1",
+      "officialNumber": 2,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2026-cs1-q07",
+      "year": 2026,
+      "session": "CS1",
+      "officialNumber": 7,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2026-cs1-q08",
+      "year": 2026,
+      "session": "CS1",
+      "officialNumber": 8,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.391, unverified_guess=GATE-2026-CS-Set1-Q63); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs1-q14",
+      "year": 2026,
+      "session": "CS1",
+      "officialNumber": 14,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.347, unverified_guess=GATE-2026-CS-Set1-Q4); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs1-q17",
+      "year": 2026,
+      "session": "CS1",
+      "officialNumber": 17,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.108, unverified_guess=GATE-2026-CS-Set1-Q7); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs1-q24",
+      "year": 2026,
+      "session": "CS1",
+      "officialNumber": 24,
+      "paperPage": 19,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "type_differs_official_vs_archive"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ"
+      ]
+    },
+    {
+      "id": "gate-2026-cs1-q27",
+      "year": 2026,
+      "session": "CS1",
+      "officialNumber": 27,
+      "paperPage": 21,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "type_differs_official_vs_archive"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ"
+      ]
+    },
+    {
+      "id": "gate-2026-cs1-q28",
+      "year": 2026,
+      "session": "CS1",
+      "officialNumber": 28,
+      "paperPage": 21,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.454, unverified_guess=GATE-2026-CS-Set1-Q21); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs1-q32",
+      "year": 2026,
+      "session": "CS1",
+      "officialNumber": 32,
+      "paperPage": 23,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.19, unverified_guess=GATE-2026-CS-Set1-Q22); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs1-q37",
+      "year": 2026,
+      "session": "CS1",
+      "officialNumber": 37,
+      "paperPage": 26,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.267, unverified_guess=GATE-2026-CS-Set1-Q27); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs1-q42",
+      "year": 2026,
+      "session": "CS1",
+      "officialNumber": 42,
+      "paperPage": 31,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2026-cs1-q43",
+      "year": 2026,
+      "session": "CS1",
+      "officialNumber": 43,
+      "paperPage": 32,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.451, unverified_guess=GATE-2026-CS-Set1-Q33); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs1-q46",
+      "year": 2026,
+      "session": "CS1",
+      "officialNumber": 46,
+      "paperPage": 35,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.284, unverified_guess=GATE-2026-CS-Set1-Q36); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs1-q47",
+      "year": 2026,
+      "session": "CS1",
+      "officialNumber": 47,
+      "paperPage": 35,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "type_differs_official_vs_archive"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ"
+      ]
+    },
+    {
+      "id": "gate-2026-cs1-q50",
+      "year": 2026,
+      "session": "CS1",
+      "officialNumber": 50,
+      "paperPage": 38,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.145, unverified_guess=GATE-2026-CS-Set1-Q40); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs1-q51",
+      "year": 2026,
+      "session": "CS1",
+      "officialNumber": 51,
+      "paperPage": 39,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.436, unverified_guess=GATE-2026-CS-Set1-Q41); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs1-q52",
+      "year": 2026,
+      "session": "CS1",
+      "officialNumber": 52,
+      "paperPage": 40,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.339, unverified_guess=GATE-2026-CS-Set1-Q42); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs1-q53",
+      "year": 2026,
+      "session": "CS1",
+      "officialNumber": 53,
+      "paperPage": 41,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.154, unverified_guess=GATE-2026-CS-Set1-Q15); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs1-q58",
+      "year": 2026,
+      "session": "CS1",
+      "officialNumber": 58,
+      "paperPage": 44,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.097, unverified_guess=GATE-2026-CS-Set1-Q56); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs2-q02",
+      "year": 2026,
+      "session": "CS2",
+      "officialNumber": 2,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2026-cs2-q07",
+      "year": 2026,
+      "session": "CS2",
+      "officialNumber": 7,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2026-cs2-q08",
+      "year": 2026,
+      "session": "CS2",
+      "officialNumber": 8,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2026-cs2-q09",
+      "year": 2026,
+      "session": "CS2",
+      "officialNumber": 9,
+      "paperPage": 8,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2026-cs2-q15",
+      "year": 2026,
+      "session": "CS2",
+      "officialNumber": 15,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.365, unverified_guess=GATE-2026-CS-Set2-Q5); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs2-q19",
+      "year": 2026,
+      "session": "CS2",
+      "officialNumber": 19,
+      "paperPage": 16,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.33, unverified_guess=GATE-2026-CS-Set2-Q50); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs2-q27",
+      "year": 2026,
+      "session": "CS2",
+      "officialNumber": 27,
+      "paperPage": 21,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.405, unverified_guess=GATE-2026-CS-Set2-Q17); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs2-q35",
+      "year": 2026,
+      "session": "CS2",
+      "officialNumber": 35,
+      "paperPage": 23,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.269, unverified_guess=GATE-2026-CS-Set2-Q25); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs2-q39",
+      "year": 2026,
+      "session": "CS2",
+      "officialNumber": 39,
+      "paperPage": 26,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.325, unverified_guess=GATE-2026-CS-Set2-Q29); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs2-q41",
+      "year": 2026,
+      "session": "CS2",
+      "officialNumber": 41,
+      "paperPage": 28,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.389, unverified_guess=GATE-2026-CS-Set2-Q31); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs2-q45",
+      "year": 2026,
+      "session": "CS2",
+      "officialNumber": 45,
+      "paperPage": 31,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2026-cs2-q47",
+      "year": 2026,
+      "session": "CS2",
+      "officialNumber": 47,
+      "paperPage": 33,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2026-cs2-q48",
+      "year": 2026,
+      "session": "CS2",
+      "officialNumber": 48,
+      "paperPage": 34,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.297, unverified_guess=GATE-2026-CS-Set2-Q38); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2026-cs2-q59",
+      "year": 2026,
+      "session": "CS2",
+      "officialNumber": 59,
+      "paperPage": 40,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2025-cs1-q05",
+      "year": 2025,
+      "session": "CS1",
+      "officialNumber": 5,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2025-cs1-q07",
+      "year": 2025,
+      "session": "CS1",
+      "officialNumber": 7,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2025-cs1-q09",
+      "year": 2025,
+      "session": "CS1",
+      "officialNumber": 9,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required",
+        "vector_diagram_detected"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2025-cs1-q15",
+      "year": 2025,
+      "session": "CS1",
+      "officialNumber": 15,
+      "paperPage": 15,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.437, unverified_guess=GATE-2025-CS-Set1-Q5); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2025-cs1-q20",
+      "year": 2025,
+      "session": "CS1",
+      "officialNumber": 20,
+      "paperPage": 20,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.249, unverified_guess=GATE-2025-CS-Set1-Q10); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2025-cs1-q21",
+      "year": 2025,
+      "session": "CS1",
+      "officialNumber": 21,
+      "paperPage": 21,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2025-cs1-q27",
+      "year": 2025,
+      "session": "CS1",
+      "officialNumber": 27,
+      "paperPage": 27,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "mapped_by_chapter_fallback: Computer Organization and Architecture > Machine Instructions and Addressing Modes > Instruction Cycle and Flow"
+      ]
+    },
+    {
+      "id": "gate-2025-cs1-q28",
+      "year": 2025,
+      "session": "CS1",
+      "officialNumber": 28,
+      "paperPage": 28,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "type_differs_official_vs_archive"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ"
+      ]
+    },
+    {
+      "id": "gate-2025-cs1-q40",
+      "year": 2025,
+      "session": "CS1",
+      "officialNumber": 40,
+      "paperPage": 40,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.431, unverified_guess=GATE-2025-CS-Set1-Q30); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2025-cs1-q41",
+      "year": 2025,
+      "session": "CS1",
+      "officialNumber": 41,
+      "paperPage": 41,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.315, unverified_guess=GATE-2025-CS-Set1-Q31); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2025-cs1-q49",
+      "year": 2025,
+      "session": "CS1",
+      "officialNumber": 49,
+      "paperPage": 49,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.42, unverified_guess=GATE-2025-CS-Set1-Q39); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2025-cs1-q50",
+      "year": 2025,
+      "session": "CS1",
+      "officialNumber": 50,
+      "paperPage": 50,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "type_differs_official_vs_archive",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ"
+      ]
+    },
+    {
+      "id": "gate-2025-cs1-q53",
+      "year": 2025,
+      "session": "CS1",
+      "officialNumber": 53,
+      "paperPage": 53,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2025-cs1-q55",
+      "year": 2025,
+      "session": "CS1",
+      "officialNumber": 55,
+      "paperPage": 55,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2025-cs1-q57",
+      "year": 2025,
+      "session": "CS1",
+      "officialNumber": 57,
+      "paperPage": 57,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2025-cs1-q58",
+      "year": 2025,
+      "session": "CS1",
+      "officialNumber": 58,
+      "paperPage": 58,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.422, unverified_guess=GATE-2025-CS-Set1-Q48); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2025-cs1-q60",
+      "year": 2025,
+      "session": "CS1",
+      "officialNumber": 60,
+      "paperPage": 60,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2025-cs1-q62",
+      "year": 2025,
+      "session": "CS1",
+      "officialNumber": 62,
+      "paperPage": 62,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2025-cs1-q63",
+      "year": 2025,
+      "session": "CS1",
+      "officialNumber": 63,
+      "paperPage": 63,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Programming and Data Structures > Core Concepts > Loop"
+      ]
+    },
+    {
+      "id": "gate-2025-cs2-q03",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 3,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.429, unverified_guess=GATE-2025-CS-Set2-Q58); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2025-cs2-q04",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 4,
+      "paperPage": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required",
+        "vector_diagram_detected"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2025-cs2-q08",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 8,
+      "paperPage": 8,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.207, unverified_guess=GATE-2025-CS-Set2-Q63); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2025-cs2-q09",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 9,
+      "paperPage": 9,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2025-cs2-q10",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 10,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2025-cs2-q11",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 11,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.161, unverified_guess=GATE-2025-CS-Set2-Q1); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2025-cs2-q12",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 12,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.319, unverified_guess=GATE-2025-CS-Set2-Q2); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2025-cs2-q14",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 14,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.441, unverified_guess=GATE-2025-CS-Set2-Q4); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2025-cs2-q28",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 28,
+      "paperPage": 22,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "type_differs_official_vs_archive"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ"
+      ]
+    },
+    {
+      "id": "gate-2025-cs2-q30",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 30,
+      "paperPage": 24,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.427, unverified_guess=GATE-2025-CS-Set2-Q20); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2025-cs2-q31",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 31,
+      "paperPage": 25,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2025-cs2-q33",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 33,
+      "paperPage": 26,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Programming and Data Structures > Core Concepts > Loop"
+      ]
+    },
+    {
+      "id": "gate-2025-cs2-q42",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 42,
+      "paperPage": 31,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.255, unverified_guess=GATE-2025-CS-Set2-Q32); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2025-cs2-q43",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 43,
+      "paperPage": 32,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2025-cs2-q44",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 44,
+      "paperPage": 33,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.309, unverified_guess=GATE-2025-CS-Set2-Q34); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2025-cs2-q45",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 45,
+      "paperPage": 34,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "type_differs_official_vs_archive"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ"
+      ]
+    },
+    {
+      "id": "gate-2025-cs2-q47",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 47,
+      "paperPage": 36,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "type_differs_official_vs_archive"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ"
+      ]
+    },
+    {
+      "id": "gate-2025-cs2-q51",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 51,
+      "paperPage": 39,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.125, unverified_guess=GATE-2025-CS-Set2-Q41); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2025-cs2-q52",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 52,
+      "paperPage": 40,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.371, unverified_guess=GATE-2025-CS-Set2-Q42); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2025-cs2-q53",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 53,
+      "paperPage": 41,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "type_differs_official_vs_archive"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ"
+      ]
+    },
+    {
+      "id": "gate-2025-cs2-q59",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 59,
+      "paperPage": 44,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2025-cs2-q60",
+      "year": 2025,
+      "session": "CS2",
+      "officialNumber": 60,
+      "paperPage": 45,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.373, unverified_guess=GATE-2025-CS-Set2-Q50); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q05",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 5,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.377, unverified_guess=GATE-2024-CS-Set1-Q60); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q08",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 8,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required",
+        "vector_diagram_detected"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2024-cs1-q10",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 10,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2024-cs1-q11",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 11,
+      "paperPage": 8,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.317, unverified_guess=GATE-2024-CS-Set1-Q1); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q12",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 12,
+      "paperPage": 8,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.419, unverified_guess=GATE-2024-CS-Set1-Q2); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q15",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 15,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.145, unverified_guess=GATE-2024-CS-Set1-Q14); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q20",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 20,
+      "paperPage": 14,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2024-cs1-q24",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 24,
+      "paperPage": 16,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "type_differs_official_vs_archive"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ",
+        "mapped_by_chapter_fallback: Operating Systems > Process Management > Threads and Multithreading"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q27",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 27,
+      "paperPage": 18,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.334, unverified_guess=GATE-2024-CS-Set1-Q17); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q28",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 28,
+      "paperPage": 18,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q35",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 35,
+      "paperPage": 21,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.179, unverified_guess=GATE-2024-CS-Set1-Q25); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q37",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 37,
+      "paperPage": 23,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.066, unverified_guess=GATE-2024-CS-Set1-Q27); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q38",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 38,
+      "paperPage": 24,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.284, unverified_guess=GATE-2024-CS-Set1-Q28); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q39",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 39,
+      "paperPage": 25,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.159, unverified_guess=GATE-2024-CS-Set1-Q29); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q40",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 40,
+      "paperPage": 26,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.199, unverified_guess=GATE-2024-CS-Set1-Q30); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q42",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 42,
+      "paperPage": 27,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.25, unverified_guess=GATE-2024-CS-Set1-Q32); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q45",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 45,
+      "paperPage": 28,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "type_differs_official_vs_archive"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q46",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 46,
+      "paperPage": 29,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.394, unverified_guess=GATE-2024-CS-Set1-Q36); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q48",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 48,
+      "paperPage": 30,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Programming and Data Structures > Core Concepts > Loop"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q49",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 49,
+      "paperPage": 30,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "type_differs_official_vs_archive"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q50",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 50,
+      "paperPage": 31,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q52",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 52,
+      "paperPage": 32,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Discrete Mathematics > Core Concepts > Group Theory"
+      ]
+    },
+    {
+      "id": "gate-2024-cs1-q64",
+      "year": 2024,
+      "session": "CS1",
+      "officialNumber": 64,
+      "paperPage": 36,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q04",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 4,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.269, unverified_guess=GATE-2024-CS-Set2-Q59); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q08",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 8,
+      "paperPage": 6,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required",
+        "vector_diagram_detected"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2024-cs2-q10",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 10,
+      "paperPage": 8,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2024-cs2-q14",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 14,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.441, unverified_guess=GATE-2024-CS-Set2-Q4); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q15",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 15,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.181, unverified_guess=GATE-2024-CS-Set2-Q5); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q16",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 16,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.267, unverified_guess=GATE-2024-CS-Set2-Q6); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q21",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 21,
+      "paperPage": 15,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.429, unverified_guess=GATE-2024-CS-Set2-Q11); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q22",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 22,
+      "paperPage": 16,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2024-cs2-q23",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 23,
+      "paperPage": 17,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "type_differs_official_vs_archive"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q24",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 24,
+      "paperPage": 17,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "type_differs_official_vs_archive",
+        "key_label_differs_check_option_order"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ",
+        "key_label_differs_check_option_order"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q25",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 25,
+      "paperPage": 18,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "type_differs_official_vs_archive",
+        "key_label_differs_check_option_order"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ",
+        "key_label_differs_check_option_order"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q26",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 26,
+      "paperPage": 18,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "type_differs_official_vs_archive",
+        "key_label_differs_check_option_order"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ",
+        "key_label_differs_check_option_order"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q28",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 28,
+      "paperPage": 19,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "type_differs_official_vs_archive",
+        "key_label_differs_check_option_order"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ",
+        "key_label_differs_check_option_order"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q29",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 29,
+      "paperPage": 20,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "type_differs_official_vs_archive",
+        "key_label_differs_check_option_order"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ",
+        "key_label_differs_check_option_order"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q30",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 30,
+      "paperPage": 20,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "type_differs_official_vs_archive",
+        "key_label_differs_check_option_order"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ",
+        "key_label_differs_check_option_order"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q31",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 31,
+      "paperPage": 21,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "type_differs_official_vs_archive"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q33",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 33,
+      "paperPage": 22,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "type_differs_official_vs_archive",
+        "key_label_differs_check_option_order"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ",
+        "key_label_differs_check_option_order"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q40",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 40,
+      "paperPage": 27,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.226, unverified_guess=GATE-2024-CS-Set2-Q30); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q41",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 41,
+      "paperPage": 28,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2024-cs2-q46",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 46,
+      "paperPage": 32,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "type_differs_official_vs_archive",
+        "key_label_differs_check_option_order"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ",
+        "key_label_differs_check_option_order"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q48",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 48,
+      "paperPage": 33,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "type_differs_official_vs_archive",
+        "key_label_differs_check_option_order"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ",
+        "key_label_differs_check_option_order"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q49",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 49,
+      "paperPage": 34,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "type_differs_official_vs_archive",
+        "key_label_differs_check_option_order"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ",
+        "key_label_differs_check_option_order"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q50",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 50,
+      "paperPage": 35,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "type_differs_official_vs_archive",
+        "key_label_differs_check_option_order",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ",
+        "key_label_differs_check_option_order"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q51",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 51,
+      "paperPage": 36,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "type_differs_official_vs_archive"
+      ],
+      "discrepancies": [
+        "type_differs: official=MSQ vs archive=MCQ"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q52",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 52,
+      "paperPage": 36,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.272, unverified_guess=GATE-2024-CS-Set2-Q42); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q59",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 59,
+      "paperPage": 38,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q60",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 60,
+      "paperPage": 38,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q62",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 62,
+      "paperPage": 39,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.24, unverified_guess=GATE-2024-CS-Set2-Q52); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q63",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 63,
+      "paperPage": 39,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Discrete Mathematics > Core Concepts > Group Theory"
+      ]
+    },
+    {
+      "id": "gate-2024-cs2-q65",
+      "year": 2024,
+      "session": "CS2",
+      "officialNumber": 65,
+      "paperPage": 40,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.183, unverified_guess=GATE-2024-CS-Set2-Q49); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2023-cs-q02",
+      "year": 2023,
+      "session": "CS",
+      "officialNumber": 2,
+      "paperPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "scoring_boundary_marks_to_all"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2023-cs-q03",
+      "year": 2023,
+      "session": "CS",
+      "officialNumber": 3,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.245, unverified_guess=GATE-2023-CS-Q58); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2023-cs-q05",
+      "year": 2023,
+      "session": "CS",
+      "officialNumber": 5,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2023-cs-q10",
+      "year": 2023,
+      "session": "CS",
+      "officialNumber": 10,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2023-cs-q14",
+      "year": 2023,
+      "session": "CS",
+      "officialNumber": 14,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2023-cs-q15",
+      "year": 2023,
+      "session": "CS",
+      "officialNumber": 15,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.304, unverified_guess=GATE-2023-CS-Q5); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2023-cs-q19",
+      "year": 2023,
+      "session": "CS",
+      "officialNumber": 19,
+      "paperPage": 16,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2023-cs-q21",
+      "year": 2023,
+      "session": "CS",
+      "officialNumber": 21,
+      "paperPage": 19,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2023-cs-q27",
+      "year": 2023,
+      "session": "CS",
+      "officialNumber": 27,
+      "paperPage": 25,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "scoring_boundary_multiple_msq_alternatives"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2023-cs-q30",
+      "year": 2023,
+      "session": "CS",
+      "officialNumber": 30,
+      "paperPage": 28,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity",
+        "scoring_boundary_multiple_nat_ranges",
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.233, unverified_guess=GATE-2023-CS-Q20); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2023-cs-q31",
+      "year": 2023,
+      "session": "CS",
+      "officialNumber": 31,
+      "paperPage": 29,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.276, unverified_guess=GATE-2023-CS-Q21); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2023-cs-q37",
+      "year": 2023,
+      "session": "CS",
+      "officialNumber": 37,
+      "paperPage": 37,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2023-cs-q40",
+      "year": 2023,
+      "session": "CS",
+      "officialNumber": 40,
+      "paperPage": 41,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2023-cs-q43",
+      "year": 2023,
+      "session": "CS",
+      "officialNumber": 43,
+      "paperPage": 45,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2023-cs-q44",
+      "year": 2023,
+      "session": "CS",
+      "officialNumber": 44,
+      "paperPage": 46,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2023-cs-q47",
+      "year": 2023,
+      "session": "CS",
+      "officialNumber": 47,
+      "paperPage": 50,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2023-cs-q62",
+      "year": 2023,
+      "session": "CS",
+      "officialNumber": 62,
+      "paperPage": 65,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2022-cs-q02",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 2,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.307, unverified_guess=GATE-2022-CS-Q57); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2022-cs-q03",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 3,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.336, unverified_guess=GATE-2022-CS-Q58); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2022-cs-q05",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 5,
+      "paperPage": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2022-cs-q10",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 10,
+      "paperPage": 10,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2022-cs-q12",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 12,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2022-cs-q13",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 13,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.77, unverified_guess=GATE-2022-CS-Q13); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2022-cs-q15",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 15,
+      "paperPage": 13,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2022-cs-q22",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 22,
+      "paperPage": 18,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": []
+    },
+    {
+      "id": "gate-2022-cs-q27",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 27,
+      "paperPage": 21,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "taxonomy_unmapped"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key",
+        "broad_archive_taxonomy_requires_review: Discrete Mathematics > Core Concepts > Group Theory"
+      ]
+    },
+    {
+      "id": "gate-2022-cs-q29",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 29,
+      "paperPage": 22,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.288, unverified_guess=GATE-2022-CS-Q19); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2022-cs-q31",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 31,
+      "paperPage": 22,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.396, unverified_guess=GATE-2022-CS-Q21); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2022-cs-q34",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 34,
+      "paperPage": 23,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.402, unverified_guess=GATE-2022-CS-Q56); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2022-cs-q36",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 36,
+      "paperPage": 24,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.383, unverified_guess=GATE-2022-CS-Q26); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2022-cs-q38",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 38,
+      "paperPage": 25,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.514, unverified_guess=GATE-2022-CS-Q13); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2022-cs-q40",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 40,
+      "paperPage": 26,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "mapped_by_chapter_fallback: Computer Organization and Architecture > Machine Instructions and Addressing Modes > Instruction Cycle and Flow"
+      ]
+    },
+    {
+      "id": "gate-2022-cs-q44",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 44,
+      "paperPage": 29,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "mapped_by_chapter_fallback: Programming and Data Structures > Programming in C > Pointers and Pointer Arithmetic"
+      ]
+    },
+    {
+      "id": "gate-2022-cs-q45",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 45,
+      "paperPage": 30,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.148, unverified_guess=GATE-2022-CS-Q35); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2022-cs-q47",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 47,
+      "paperPage": 31,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.41, unverified_guess=GATE-2022-CS-Q37); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2022-cs-q50",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 50,
+      "paperPage": 33,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2022-cs-q51",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 51,
+      "paperPage": 34,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.22, unverified_guess=GATE-2022-CS-Q13); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2022-cs-q53",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 53,
+      "paperPage": 35,
+      "type": "MSQ",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.239, unverified_guess=GATE-2022-CS-Q43); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2022-cs-q56",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 56,
+      "paperPage": 38,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity",
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.408, unverified_guess=GATE-2022-CS-Q46); quarantined without assuming numbering offset"
+      ]
+    },
+    {
+      "id": "gate-2022-cs-q57",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 57,
+      "paperPage": 38,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ],
+      "discrepancies": [
+        "blank_archive_answer_filled_from_official_key"
+      ]
+    },
+    {
+      "id": "gate-2022-cs-q65",
+      "year": 2022,
+      "session": "CS",
+      "officialNumber": 65,
+      "paperPage": 41,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ],
+      "discrepancies": [
+        "TF-IDF unresolved (sim=0.064, unverified_guess=GATE-2022-CS-Q33); quarantined without assuming numbering offset"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,819 @@
+[
+  {
+    "overlayVersion": "1.0.0",
+    "questionId": "gate-2011-cs-q49",
+    "statement": {
+      "markdown": "Mock Problem (2007–2011 Unkeyed Boundary): Evaluate an operating-systems scheduling policy where no official GATE 2011 answer key was published (`officialKeyVerified: false`).",
+      "sourceMode": "original_rewritten_problem",
+      "hasCodeBlock": false,
+      "hasTable": false
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Policy A"
+      },
+      {
+        "id": "B",
+        "text": "Policy B"
+      },
+      {
+        "id": "C",
+        "text": "Policy C"
+      },
+      {
+        "id": "D",
+        "text": "Policy D (community answer reference)"
+      }
+    ],
+    "katexValidation": {
+      "engine": "katex",
+      "delimitersNormalized": true,
+      "errorCount": 0,
+      "validatedAt": "2026-12-18T01:55:30.667155+00:00"
+    },
+    "diagram": {
+      "required": false,
+      "dependencyType": "none",
+      "renderMode": "none",
+      "assetPath": null,
+      "inlineSvg": null,
+      "altText": null,
+      "caption": null,
+      "sourcePage": null,
+      "copyrightBasis": "none"
+    },
+    "hint": "Verify that pre-2012 records remain excluded from official scoring.",
+    "explanation": "Because IIT Madras did not publish an official answer key for GATE 2011, `gateScoring.js` leaves official evaluation unscored (`0` marks) while displaying community consensus (`D`) separately.",
+    "detailedSolution": {
+      "approachSummary": "Because IIT Madras did not publish an official answer key for GATE 2011, `gateScoring.js` leaves official evaluation unscored (`0` marks) while displaying community consensus (`D`) separately.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enforce answer separation",
+          "content": "`eligibleForOfficialScore` stays `false` regardless of community support."
+        }
+      ],
+      "commonPitfalls": [
+        "Promoting `communitySupport.answer` into `correctAnswer` for `2007–2011` records."
+      ],
+      "referenceResponse": "D",
+      "derivedAnswerMatchesReference": true
+    },
+    "difficulty": {
+      "level": "hard",
+      "score": 4,
+      "estimatedSeconds": 210,
+      "rationale": "2-mark MCQ; requires visual diagram interpretation."
+    },
+    "answerSeparation": {
+      "officialKeyVerified": false,
+      "officialKeySource": "none_published",
+      "communitySupportUsed": true,
+      "eligibleForOfficialScore": false,
+      "displayBadge": "Community Verified (No Official Key Published)"
+    },
+    "clearanceGate": {
+      "permissionStatus": "non_infringing_original_recreation",
+      "permissionReference": "local-mock-pipeline-fixture-v1",
+      "sourceTextBasis": "original_authored",
+      "diagramBasis": "none",
+      "explanationBasis": "original_authored_verified",
+      "approvedForProductionMerge": false
+    }
+  },
+  {
+    "overlayVersion": "1.0.0",
+    "questionId": "gate-2013-cs-q53",
+    "statement": {
+      "markdown": "Mock Problem (2013 Linked Pair Follow-Up): Using the schema relation from the predecessor question ($Q52$), determine which normal form constraint is preserved (**C**).",
+      "sourceMode": "original_rewritten_problem",
+      "hasCodeBlock": false,
+      "hasTable": false
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Only 1NF"
+      },
+      {
+        "id": "B",
+        "text": "Fails 2NF"
+      },
+      {
+        "id": "C",
+        "text": "In 3NF and lossless"
+      },
+      {
+        "id": "D",
+        "text": "Lossy decomposition"
+      }
+    ],
+    "katexValidation": {
+      "engine": "katex",
+      "delimitersNormalized": true,
+      "errorCount": 0,
+      "validatedAt": "2026-12-18T01:55:30.663805+00:00"
+    },
+    "diagram": {
+      "required": false,
+      "dependencyType": "none",
+      "renderMode": "none",
+      "assetPath": null,
+      "inlineSvg": null,
+      "altText": null,
+      "caption": null,
+      "sourcePage": null,
+      "copyrightBasis": "none"
+    },
+    "hint": "Remember linked follow-up questions (`2013 Q53`) award marks only when prerequisite `Q52` is answered correctly.",
+    "explanation": "Under the 2010–2013 GATE linked-pair scheme, `Q53` earns $2$ marks for **C** with $0$ negative penalty, gated on `Q52` being correct.",
+    "detailedSolution": {
+      "approachSummary": "Under the 2010–2013 GATE linked-pair scheme, `Q53` earns $2$ marks for **C** with $0$ negative penalty, gated on `Q52` being correct.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply historical linked rule",
+          "content": "When prerequisite `Q52` holds, option **C** scores $2$; otherwise `Q53` is skipped with $0$ marks."
+        }
+      ],
+      "commonPitfalls": [
+        "Applying negative marking `-2/3` on follow-up linked questions (`wrongPenalty` is `0`)."
+      ],
+      "referenceResponse": "C",
+      "derivedAnswerMatchesReference": true
+    },
+    "difficulty": {
+      "level": "medium",
+      "score": 3,
+      "estimatedSeconds": 150,
+      "rationale": "2-mark MCQ."
+    },
+    "answerSeparation": {
+      "officialKeyVerified": true,
+      "officialKeySource": "official_text_layer",
+      "communitySupportUsed": false,
+      "eligibleForOfficialScore": true,
+      "displayBadge": "Official GATE Answer Key"
+    },
+    "clearanceGate": {
+      "permissionStatus": "non_infringing_original_recreation",
+      "permissionReference": "local-mock-pipeline-fixture-v1",
+      "sourceTextBasis": "original_authored",
+      "diagramBasis": "none",
+      "explanationBasis": "original_authored_verified",
+      "approvedForProductionMerge": false
+    }
+  },
+  {
+    "overlayVersion": "1.0.0",
+    "questionId": "gate-2020-cs-q38",
+    "statement": {
+      "markdown": "Mock Diagram Problem (Boolean Circuit): Consider the Boolean function $F(x, y, z) = x + \\overline{y}z$ implemented by the SVG gate diagram below. Which minterm sum equals $F$?",
+      "sourceMode": "original_rewritten_problem",
+      "hasCodeBlock": false,
+      "hasTable": false
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sum(0, 1, 2, 3)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sum(1, 4, 5, 6, 7)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sum(2, 4, 5, 6)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sum(0, 3, 5)$"
+      }
+    ],
+    "katexValidation": {
+      "engine": "katex",
+      "delimitersNormalized": true,
+      "errorCount": 0,
+      "validatedAt": "2026-12-18T01:55:30.660989+00:00"
+    },
+    "diagram": {
+      "required": true,
+      "dependencyType": "raster_diagram_extraction_required",
+      "renderMode": "recreated_original_svg",
+      "assetPath": null,
+      "inlineSvg": "<svg viewBox=\"0 0 360 150\" xmlns=\"http://www.w3.org/2000/svg\">\n  <text x=\"16\" y=\"34\" font-size=\"13\" font-family=\"monospace\" fill=\"currentColor\">x</text>\n  <text x=\"16\" y=\"74\" font-size=\"13\" font-family=\"monospace\" fill=\"currentColor\">y</text>\n  <text x=\"16\" y=\"116\" font-size=\"13\" font-family=\"monospace\" fill=\"currentColor\">z</text>\n  <line x1=\"32\" y1=\"30\" x2=\"180\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"2\" />\n  <line x1=\"32\" y1=\"70\" x2=\"80\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2\" />\n  <polygon points=\"80,54 80,86 112,70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" />\n  <circle cx=\"117\" cy=\"70\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" />\n  <line x1=\"121\" y1=\"70\" x2=\"180\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2\" />\n  <line x1=\"32\" y1=\"112\" x2=\"180\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"2\" />\n  <rect x=\"180\" y=\"60\" width=\"54\" height=\"64\" rx=\"8\" fill=\"none\" stroke=\"#4F46E5\" stroke-width=\"2\" />\n  <text x=\"207\" y=\"96\" text-anchor=\"middle\" font-size=\"12\" font-family=\"monospace\" fill=\"currentColor\">AND</text>\n  <line x1=\"234\" y1=\"92\" x2=\"262\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"2\" />\n  <line x1=\"180\" y1=\"30\" x2=\"262\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"2\" />\n  <rect x=\"262\" y=\"42\" width=\"52\" height=\"62\" rx=\"14\" fill=\"none\" stroke=\"#10B981\" stroke-width=\"2\" />\n  <text x=\"288\" y=\"77\" text-anchor=\"middle\" font-size=\"12\" font-family=\"monospace\" fill=\"currentColor\">OR</text>\n  <line x1=\"314\" y1=\"73\" x2=\"340\" y2=\"73\" stroke=\"currentColor\" stroke-width=\"2\" />\n  <text x=\"344\" y=\"77\" font-size=\"13\" font-family=\"monospace\" fill=\"currentColor\">F</text>\n</svg>",
+      "altText": "Original mock 3-input Boolean gate diagram computing F = x + y-bar z",
+      "caption": "Mock SVG Logic Circuit for F(x, y, z) = x + y'z",
+      "sourcePage": 10,
+      "copyrightBasis": "original_redrawn_svg"
+    },
+    "hint": "Write $x = \\sum(4, 5, 6, 7)$ and add minterms where $y = 0, z = 1$.",
+    "explanation": "Expanding $x + \\overline{y}z$ gives minterms $m_1$ ($001_2$) plus $m_4, m_5, m_6, m_7$ (where $x=1$), i.e. $\\sum(1, 4, 5, 6, 7)$ (Option **B**).",
+    "detailedSolution": {
+      "approachSummary": "Expanding $x + \\overline{y}z$ gives minterms $m_1$ ($001_2$) plus $m_4, m_5, m_6, m_7$ (where $x=1$), i.e. $\\sum(1, 4, 5, 6, 7)$ (Option **B**).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Read gate netlist",
+          "content": "Inverter produces $\\overline{y}$, `AND` forms $\\overline{y}z$, and `OR` yields $F = x + \\overline{y}z$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enumerate minterms",
+          "content": "$x=1 \\implies \\{4,5,6,7\\}$ and $(x,y,z)=(0,0,1) \\implies 1$, giving $\\sum(1,4,5,6,7)$."
+        }
+      ],
+      "commonPitfalls": [
+        "Forgetting minterm $m_5$ is already counted or inverting $z$ instead of $y$."
+      ],
+      "referenceResponse": "B",
+      "derivedAnswerMatchesReference": true
+    },
+    "difficulty": {
+      "level": "hard",
+      "score": 4,
+      "estimatedSeconds": 210,
+      "rationale": "2-mark MCQ; requires visual diagram interpretation."
+    },
+    "answerSeparation": {
+      "officialKeyVerified": true,
+      "officialKeySource": "official_text_layer",
+      "communitySupportUsed": false,
+      "eligibleForOfficialScore": true,
+      "displayBadge": "Official GATE Answer Key"
+    },
+    "clearanceGate": {
+      "permissionStatus": "non_infringing_original_recreation",
+      "permissionReference": "local-mock-pipeline-fixture-v1",
+      "sourceTextBasis": "original_authored",
+      "diagramBasis": "original_redrawn_svg",
+      "explanationBasis": "original_authored_verified",
+      "approvedForProductionMerge": false
+    }
+  },
+  {
+    "overlayVersion": "1.0.0",
+    "questionId": "gate-2021-cs1-q09",
+    "statement": {
+      "markdown": "Mock Problem (Multi-Choice MCQ): Two valid interpretations exist in a reading prompt where either $x \\ge 2$ or $x > 2$ satisfies the stated premise.",
+      "sourceMode": "original_rewritten_problem",
+      "hasCodeBlock": false,
+      "hasTable": false
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Premise holds only for $x < 0$"
+      },
+      {
+        "id": "B",
+        "text": "Premise holds only for $x = 0$"
+      },
+      {
+        "id": "C",
+        "text": "Interpretation 1 ($x \\ge 2$)"
+      },
+      {
+        "id": "D",
+        "text": "Interpretation 2 ($x > 2$)"
+      }
+    ],
+    "katexValidation": {
+      "engine": "katex",
+      "delimitersNormalized": true,
+      "errorCount": 0,
+      "validatedAt": "2026-12-18T01:55:30.654927+00:00"
+    },
+    "diagram": {
+      "required": false,
+      "dependencyType": "none",
+      "renderMode": "none",
+      "assetPath": null,
+      "inlineSvg": null,
+      "altText": null,
+      "caption": null,
+      "sourcePage": null,
+      "copyrightBasis": "none"
+    },
+    "hint": "Official multi-key MCQs accept every key listed in `official.answerRule.alternatives`.",
+    "explanation": "Both **C** and **D** are accepted by the official rule; choosing secondary valid key `D` must score full $2$ marks.",
+    "detailedSolution": {
+      "approachSummary": "Both **C** and **D** are accepted by the official rule; choosing secondary valid key `D` must score full $2$ marks.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Verify multi-key rule",
+          "content": "Check secondary alternative `D` against `[[\"C\"], [\"D\"]]`."
+        }
+      ],
+      "commonPitfalls": [
+        "Hardcoding only `alternatives[0]` instead of checking all accepted choices."
+      ],
+      "referenceResponse": "D",
+      "derivedAnswerMatchesReference": true
+    },
+    "difficulty": {
+      "level": "medium",
+      "score": 3,
+      "estimatedSeconds": 150,
+      "rationale": "2-mark MCQ."
+    },
+    "answerSeparation": {
+      "officialKeyVerified": true,
+      "officialKeySource": "ocr_visually_verified",
+      "communitySupportUsed": false,
+      "eligibleForOfficialScore": true,
+      "displayBadge": "Official GATE Answer Key"
+    },
+    "clearanceGate": {
+      "permissionStatus": "non_infringing_original_recreation",
+      "permissionReference": "local-mock-pipeline-fixture-v1",
+      "sourceTextBasis": "original_authored",
+      "diagramBasis": "none",
+      "explanationBasis": "original_authored_verified",
+      "approvedForProductionMerge": false
+    }
+  },
+  {
+    "overlayVersion": "1.0.0",
+    "questionId": "gate-2021-cs1-q33",
+    "statement": {
+      "markdown": "Mock Problem (Disjoint NAT Ranges): For a relational schema query count admitting either tuple count $205$ or interval $[819, 820]$, compute an accepted integer value.",
+      "sourceMode": "original_rewritten_problem",
+      "hasCodeBlock": false,
+      "hasTable": false
+    },
+    "options": [],
+    "katexValidation": {
+      "engine": "katex",
+      "delimitersNormalized": true,
+      "errorCount": 0,
+      "validatedAt": "2026-12-18T01:55:30.660989+00:00"
+    },
+    "diagram": {
+      "required": false,
+      "dependencyType": "none",
+      "renderMode": "none",
+      "assetPath": null,
+      "inlineSvg": null,
+      "altText": null,
+      "caption": null,
+      "sourcePage": null,
+      "copyrightBasis": "none"
+    },
+    "hint": "Verify whether the independent solution lands in `[819, 820]` or `[205, 205]`.",
+    "explanation": "Evaluating $205$ satisfies the second disjoint interval `[205, 205]` in `official.answerRule.ranges`.",
+    "detailedSolution": {
+      "approachSummary": "Evaluating $205$ satisfies the second disjoint interval `[205, 205]` in `official.answerRule.ranges`.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Check disjoint range",
+          "content": "Value $205 \\in [205, 205]$, while gap value $500$ is rejected."
+        }
+      ],
+      "commonPitfalls": [
+        "Collapsing disjoint `[a, b]` OR `[c, d]` ranges into a single bounding interval `[205, 820]`."
+      ],
+      "referenceResponse": 205,
+      "derivedAnswerMatchesReference": true
+    },
+    "difficulty": {
+      "level": "medium",
+      "score": 3,
+      "estimatedSeconds": 150,
+      "rationale": "1-mark NAT; NAT format eliminates guessing."
+    },
+    "answerSeparation": {
+      "officialKeyVerified": true,
+      "officialKeySource": "ocr_visually_verified",
+      "communitySupportUsed": false,
+      "eligibleForOfficialScore": true,
+      "displayBadge": "Official GATE Answer Key"
+    },
+    "clearanceGate": {
+      "permissionStatus": "non_infringing_original_recreation",
+      "permissionReference": "local-mock-pipeline-fixture-v1",
+      "sourceTextBasis": "original_authored",
+      "diagramBasis": "none",
+      "explanationBasis": "original_authored_verified",
+      "approvedForProductionMerge": false
+    }
+  },
+  {
+    "overlayVersion": "1.0.0",
+    "questionId": "gate-2023-cs-q02",
+    "statement": {
+      "markdown": "Mock Problem (MTA Boundary): Consider a question withdrawn from official evaluation (`Marks to All`) involving $\\sum_{i=1}^{n} i = \\frac{n(n+1)}{2}$.",
+      "sourceMode": "original_rewritten_problem",
+      "hasCodeBlock": false,
+      "hasTable": false
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Choice 1"
+      },
+      {
+        "id": "B",
+        "text": "Choice 2"
+      },
+      {
+        "id": "C",
+        "text": "Choice 3"
+      },
+      {
+        "id": "D",
+        "text": "Choice 4"
+      }
+    ],
+    "katexValidation": {
+      "engine": "katex",
+      "delimitersNormalized": true,
+      "errorCount": 0,
+      "validatedAt": "2026-12-18T01:55:30.021581+00:00"
+    },
+    "diagram": {
+      "required": false,
+      "dependencyType": "none",
+      "renderMode": "none",
+      "assetPath": null,
+      "inlineSvg": null,
+      "altText": null,
+      "caption": null,
+      "sourcePage": null,
+      "copyrightBasis": "none"
+    },
+    "hint": "This slot tests the official `marks_to_all` scoring path.",
+    "explanation": "Per official GATE MTA rules, full marks are credited regardless of option selected or left unattempted.",
+    "detailedSolution": {
+      "approachSummary": "Per official GATE MTA rules, full marks are credited regardless of option selected or left unattempted.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply MTA rule",
+          "content": "Full credit ($1$ mark) is awarded unconditionally."
+        }
+      ],
+      "commonPitfalls": [
+        "Treating MTA items as `0` marks when no option is selected."
+      ],
+      "referenceResponse": "",
+      "derivedAnswerMatchesReference": true
+    },
+    "difficulty": {
+      "level": "easy",
+      "score": 2,
+      "estimatedSeconds": 90,
+      "rationale": "1-mark MCQ; official Marks-to-All ambiguity edge case."
+    },
+    "answerSeparation": {
+      "officialKeyVerified": true,
+      "officialKeySource": "official_text_layer",
+      "communitySupportUsed": false,
+      "eligibleForOfficialScore": true,
+      "displayBadge": "Official GATE Answer Key"
+    },
+    "clearanceGate": {
+      "permissionStatus": "non_infringing_original_recreation",
+      "permissionReference": "local-mock-pipeline-fixture-v1",
+      "sourceTextBasis": "original_authored",
+      "diagramBasis": "none",
+      "explanationBasis": "original_authored_verified",
+      "approvedForProductionMerge": false
+    }
+  },
+  {
+    "overlayVersion": "1.0.0",
+    "questionId": "gate-2023-cs-q27",
+    "statement": {
+      "markdown": "Mock Problem (Multi-Set MSQ): Under scheduling tie-breaking conventions, evaluate which properties of priority scheduling hold without aging.",
+      "sourceMode": "original_rewritten_problem",
+      "hasCodeBlock": false,
+      "hasTable": false
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Ambiguous tie-breaker statement"
+      },
+      {
+        "id": "B",
+        "text": "Starvation is impossible"
+      },
+      {
+        "id": "C",
+        "text": "Low-priority processes may starve"
+      },
+      {
+        "id": "D",
+        "text": "Aging prevents indefinite blocking"
+      }
+    ],
+    "katexValidation": {
+      "engine": "katex",
+      "delimitersNormalized": true,
+      "errorCount": 0,
+      "validatedAt": "2026-12-18T01:55:30.659902+00:00"
+    },
+    "diagram": {
+      "required": false,
+      "dependencyType": "none",
+      "renderMode": "none",
+      "assetPath": null,
+      "inlineSvg": null,
+      "altText": null,
+      "caption": null,
+      "sourcePage": null,
+      "copyrightBasis": "none"
+    },
+    "hint": "Check both exact accepted MSQ sets permitted by the official key.",
+    "explanation": "Both `{A, C, D}` and `{C, D}` receive full credit under the official key.",
+    "detailedSolution": {
+      "approachSummary": "Both `{A, C, D}` and `{C, D}` receive full credit under the official key.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Verify secondary MSQ set",
+          "content": "Selecting `{C, D}` matches the second accepted alternative set cleanly."
+        }
+      ],
+      "commonPitfalls": [
+        "Grading only against the primary `correctAnswer` array and rejecting valid secondary sets."
+      ],
+      "referenceResponse": [
+        "C",
+        "D"
+      ],
+      "derivedAnswerMatchesReference": true
+    },
+    "difficulty": {
+      "level": "medium",
+      "score": 3,
+      "estimatedSeconds": 150,
+      "rationale": "1-mark MSQ; MSQ format eliminates guessing."
+    },
+    "answerSeparation": {
+      "officialKeyVerified": true,
+      "officialKeySource": "official_text_layer",
+      "communitySupportUsed": false,
+      "eligibleForOfficialScore": true,
+      "displayBadge": "Official GATE Answer Key"
+    },
+    "clearanceGate": {
+      "permissionStatus": "non_infringing_original_recreation",
+      "permissionReference": "local-mock-pipeline-fixture-v1",
+      "sourceTextBasis": "original_authored",
+      "diagramBasis": "none",
+      "explanationBasis": "original_authored_verified",
+      "approvedForProductionMerge": false
+    }
+  },
+  {
+    "overlayVersion": "1.0.0",
+    "questionId": "gate-2025-cs1-q22",
+    "statement": {
+      "markdown": "Mock Problem (MSQ): For a TCP sender using AIMD with congestion window $W$ segments and slow-start threshold $\\text{ssthresh}$, which statements hold under standard Reno recovery?",
+      "sourceMode": "original_rewritten_problem",
+      "hasCodeBlock": false,
+      "hasTable": false
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "On an RTO timeout, $\\text{ssthresh}$ increases to $2W$."
+      },
+      {
+        "id": "B",
+        "text": "During congestion avoidance, $W$ grows roughly by $1$ MSS per RTT."
+      },
+      {
+        "id": "C",
+        "text": "Three duplicate ACKs reset $W$ to $1$ MSS immediately."
+      },
+      {
+        "id": "D",
+        "text": "On fast retransmit after 3 duplicate ACKs, $\\text{ssthresh}$ is set to $\\lfloor W/2 \\rfloor$."
+      }
+    ],
+    "katexValidation": {
+      "engine": "katex",
+      "delimitersNormalized": true,
+      "errorCount": 0,
+      "validatedAt": "2026-12-18T01:55:30.014569+00:00"
+    },
+    "diagram": {
+      "required": false,
+      "dependencyType": "none",
+      "renderMode": "none",
+      "assetPath": null,
+      "inlineSvg": null,
+      "altText": null,
+      "caption": null,
+      "sourcePage": null,
+      "copyrightBasis": "none"
+    },
+    "hint": "Distinguish RTO timeout behavior from 3-duplicate-ACK fast recovery in TCP Reno.",
+    "explanation": "In TCP Reno congestion avoidance, $W$ grows additively by about $1$ MSS per RTT (B), and 3 duplicate ACKs halve $\\text{ssthresh}$ to $\\lfloor W/2 \\rfloor$ before fast recovery (D).",
+    "detailedSolution": {
+      "approachSummary": "In TCP Reno congestion avoidance, $W$ grows additively by about $1$ MSS per RTT (B), and 3 duplicate ACKs halve $\\text{ssthresh}$ to $\\lfloor W/2 \\rfloor$ before fast recovery (D).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Congestion avoidance growth",
+          "content": "Each ACK increments $W$ by $1/W$, yielding $\\approx 1$ MSS per RTT (B true)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Fast retransmit response",
+          "content": "Upon 3 duplicate ACKs, TCP Reno sets $\\text{ssthresh} = \\lfloor W/2 \\rfloor$ rather than resetting $W=1$ (D true, C false)."
+        }
+      ],
+      "commonPitfalls": [
+        "Confusing Tahoe (`cwnd = 1` on triple dup ACK) with Reno fast recovery."
+      ],
+      "referenceResponse": [
+        "B",
+        "D"
+      ],
+      "derivedAnswerMatchesReference": true
+    },
+    "difficulty": {
+      "level": "medium",
+      "score": 3,
+      "estimatedSeconds": 150,
+      "rationale": "1-mark MSQ; MSQ format eliminates guessing."
+    },
+    "answerSeparation": {
+      "officialKeyVerified": true,
+      "officialKeySource": "official_text_layer",
+      "communitySupportUsed": false,
+      "eligibleForOfficialScore": true,
+      "displayBadge": "Official GATE Answer Key"
+    },
+    "clearanceGate": {
+      "permissionStatus": "non_infringing_original_recreation",
+      "permissionReference": "local-mock-pipeline-fixture-v1",
+      "sourceTextBasis": "original_authored",
+      "diagramBasis": "none",
+      "explanationBasis": "original_authored_verified",
+      "approvedForProductionMerge": false
+    }
+  },
+  {
+    "overlayVersion": "1.0.0",
+    "questionId": "gate-2025-cs1-q29",
+    "statement": {
+      "markdown": "Mock Problem (NAT): Suppose three jobs $J_1, J_2, J_3$ arrive at $t=0$ with bursts $3, 7, 11$ and run non-preemptively in order. What is the completion time of $J_3$?\n\n```text\nOrder: J1 (3) -> J2 (7) -> J3 (11)\n```",
+      "sourceMode": "original_rewritten_problem",
+      "hasCodeBlock": true,
+      "hasTable": false
+    },
+    "options": [],
+    "katexValidation": {
+      "engine": "katex",
+      "delimitersNormalized": true,
+      "errorCount": 0,
+      "validatedAt": "2026-12-18T01:55:30.014569+00:00"
+    },
+    "diagram": {
+      "required": false,
+      "dependencyType": "none",
+      "renderMode": "none",
+      "assetPath": null,
+      "inlineSvg": null,
+      "altText": null,
+      "caption": null,
+      "sourcePage": null,
+      "copyrightBasis": "none"
+    },
+    "hint": "Add all three consecutive CPU bursts from $t = 0$.",
+    "explanation": "Without idle gaps, the completion time of $J_3$ is $3 + 7 + 11 = 21$.",
+    "detailedSolution": {
+      "approachSummary": "Without idle gaps, the completion time of $J_3$ is $3 + 7 + 11 = 21$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute prefix sum",
+          "content": "$$C_3 = 3 + 7 + 11 = 21$$"
+        }
+      ],
+      "commonPitfalls": [
+        "Returning waiting time ($10$) instead of completion time ($21$)."
+      ],
+      "referenceResponse": 21,
+      "derivedAnswerMatchesReference": true
+    },
+    "difficulty": {
+      "level": "medium",
+      "score": 3,
+      "estimatedSeconds": 150,
+      "rationale": "1-mark NAT; NAT format eliminates guessing."
+    },
+    "answerSeparation": {
+      "officialKeyVerified": true,
+      "officialKeySource": "official_text_layer",
+      "communitySupportUsed": false,
+      "eligibleForOfficialScore": true,
+      "displayBadge": "Official GATE Answer Key"
+    },
+    "clearanceGate": {
+      "permissionStatus": "non_infringing_original_recreation",
+      "permissionReference": "local-mock-pipeline-fixture-v1",
+      "sourceTextBasis": "original_authored",
+      "diagramBasis": "none",
+      "explanationBasis": "original_authored_verified",
+      "approvedForProductionMerge": false
+    }
+  },
+  {
+    "overlayVersion": "1.0.0",
+    "questionId": "gate-2026-cs1-q01",
+    "statement": {
+      "markdown": "Mock Problem (1-Mark MCQ): Choose the grammatically consistent completion: \"Neither the cache controller nor the prefetch buffers _____ reset during $t = 0$.\"",
+      "sourceMode": "original_rewritten_problem",
+      "hasCodeBlock": false,
+      "hasTable": false
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "was"
+      },
+      {
+        "id": "B",
+        "text": "were"
+      },
+      {
+        "id": "C",
+        "text": "has been"
+      },
+      {
+        "id": "D",
+        "text": "is being"
+      }
+    ],
+    "katexValidation": {
+      "engine": "katex",
+      "delimitersNormalized": true,
+      "errorCount": 0,
+      "validatedAt": "2026-12-18T01:55:30.014569+00:00"
+    },
+    "diagram": {
+      "required": false,
+      "dependencyType": "none",
+      "renderMode": "none",
+      "assetPath": null,
+      "inlineSvg": null,
+      "altText": null,
+      "caption": null,
+      "sourcePage": null,
+      "copyrightBasis": "none"
+    },
+    "hint": "In `neither X nor Y`, the verb agrees with the closer noun phrase `buffers`.",
+    "explanation": "Because the nearer subject `buffers` is plural, the plural past auxiliary `were` is required.",
+    "detailedSolution": {
+      "approachSummary": "Because the nearer subject `buffers` is plural, the plural past auxiliary `were` is required.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify agreement rule",
+          "content": "With correlative `neither ... nor`, verb number matches the closer subject."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Select verb form",
+          "content": "The closer noun `buffers` is plural, giving option **B** (`were`)."
+        }
+      ],
+      "commonPitfalls": [
+        "Matching the verb to the singular first noun (`controller`) instead of the closer plural noun."
+      ],
+      "referenceResponse": "B",
+      "derivedAnswerMatchesReference": true
+    },
+    "difficulty": {
+      "level": "easy",
+      "score": 2,
+      "estimatedSeconds": 90,
+      "rationale": "1-mark MCQ."
+    },
+    "answerSeparation": {
+      "officialKeyVerified": true,
+      "officialKeySource": "official_text_layer",
+      "communitySupportUsed": false,
+      "eligibleForOfficialScore": true,
+      "displayBadge": "Official GATE Answer Key"
+    },
+    "clearanceGate": {
+      "permissionStatus": "non_infringing_original_recreation",
+      "permissionReference": "local-mock-pipeline-fixture-v1",
+      "sourceTextBasis": "original_authored",
+      "diagramBasis": "none",
+      "explanationBasis": "original_authored_verified",
+      "approvedForProductionMerge": false
+    }
+  }
+]

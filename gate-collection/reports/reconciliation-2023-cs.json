@@ -1,0 +1,231 @@
+{
+  "paper": "GATE 2023 CS",
+  "setLabel": "Standard Set",
+  "expectedCount": 65,
+  "actualCount": 65,
+  "totalMarks": 100,
+  "summary": {
+    "total": 65,
+    "type_MCQ": 34,
+    "section_GA": 10,
+    "reconciled_non_quarantined": 48,
+    "quarantined": 17,
+    "section_CS": 55,
+    "type_MSQ": 15,
+    "type_NAT": 16
+  },
+  "validations": {
+    "allKeysParsedFromPdf": true,
+    "allPaperQuestionsFoundInPdf": true,
+    "allOptionOrdersValid": true,
+    "allNatRangesValid": true,
+    "totalMarksEquals100": true
+  },
+  "typeDiscrepanciesOfficialVsArchive": [],
+  "scoringBoundaryItems": [
+    {
+      "officialNumber": 2,
+      "type": "MCQ",
+      "raw": "MTA",
+      "issues": [
+        "scoring_boundary_marks_to_all"
+      ]
+    },
+    {
+      "officialNumber": 27,
+      "type": "MSQ",
+      "raw": "A, C, D or C, D",
+      "issues": [
+        "scoring_boundary_multiple_msq_alternatives"
+      ]
+    },
+    {
+      "officialNumber": 30,
+      "type": "NAT",
+      "raw": "2 to 2 OR 4 to 4",
+      "issues": [
+        "scoring_boundary_multiple_nat_ranges"
+      ]
+    }
+  ],
+  "diagramExtractionRequired": [
+    {
+      "officialNumber": 5,
+      "paperPage": 3,
+      "rasterImages": [
+        "p4:xref1031"
+      ],
+      "thirdPartyImageRefs": []
+    },
+    {
+      "officialNumber": 10,
+      "paperPage": 7,
+      "rasterImages": [
+        "p7:xref1046"
+      ],
+      "thirdPartyImageRefs": [
+        "/wp-content/uploads/GATE/CS/20231/q65.jpg"
+      ]
+    }
+  ],
+  "quarantinedCount": 17,
+  "quarantinedItems": [
+    {
+      "officialNumber": 2,
+      "paperPage": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "scoring_boundary_marks_to_all"
+      ]
+    },
+    {
+      "officialNumber": 3,
+      "paperPage": 2,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ]
+    },
+    {
+      "officialNumber": 5,
+      "paperPage": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 10,
+      "paperPage": 7,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "raster_diagram_extraction_required"
+      ]
+    },
+    {
+      "officialNumber": 14,
+      "paperPage": 11,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 15,
+      "paperPage": 12,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ]
+    },
+    {
+      "officialNumber": 19,
+      "paperPage": 16,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 21,
+      "paperPage": 19,
+      "type": "MCQ",
+      "marks": 1,
+      "reasons": [
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 27,
+      "paperPage": 25,
+      "type": "MSQ",
+      "marks": 1,
+      "reasons": [
+        "scoring_boundary_multiple_msq_alternatives"
+      ]
+    },
+    {
+      "officialNumber": 30,
+      "paperPage": 28,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity",
+        "scoring_boundary_multiple_nat_ranges",
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 31,
+      "paperPage": 29,
+      "type": "NAT",
+      "marks": 1,
+      "reasons": [
+        "identity_unresolved_low_tfidf_similarity"
+      ]
+    },
+    {
+      "officialNumber": 37,
+      "paperPage": 37,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 40,
+      "paperPage": 41,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 43,
+      "paperPage": 45,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 44,
+      "paperPage": 46,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 47,
+      "paperPage": 50,
+      "type": "MCQ",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ]
+    },
+    {
+      "officialNumber": 62,
+      "paperPage": 65,
+      "type": "NAT",
+      "marks": 2,
+      "reasons": [
+        "vector_diagram_detected"
+      ]
+    }
+  ],
+  "redistributionPermissionStatus": "unresolved",
+  "outputCanonicalPath": "metadata/canonical-2023-cs.json"
+}

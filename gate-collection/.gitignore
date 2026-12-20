@@ -1,0 +1,5 @@
+# Exclude manually extracted bulk archive and newly downloaded source documents pending redistribution review
+bulk-archive/
+documents/
+cache/
+__pycache__/
